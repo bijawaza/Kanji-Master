@@ -1,6 +1,11 @@
 "use client";
 
+import Image, { type StaticImageData } from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
+import numbersThumbnail from "../data/thumbnail/数字.png";
+import calendarThumbnail from "../data/thumbnail/カレンダー.png";
+import peopleThumbnail from "../data/thumbnail/人.png";
+import natureThumbnail from "../data/thumbnail/自然.png";
 
 export type KanjiExample = {
   sentence: string;
@@ -143,6 +148,7 @@ type TopicMeta = {
   icon: string;
   title: string;
   description: string;
+  thumbnail?: StaticImageData;
 };
 
 type TopicGroup = TopicMeta & {
@@ -170,21 +176,25 @@ const TOPIC_META: Record<string, TopicMeta> = {
     icon: "123",
     title: "すうじ",
     description: "Số và cách đếm",
+    thumbnail: numbersThumbnail,
   },
   "人（ひと）": {
     icon: "HITO",
     title: "人",
     description: "Người, quốc tịch và cách đếm người",
+    thumbnail: peopleThumbnail,
   },
   "カレンダー": {
     icon: "CAL",
     title: "カレンダー",
     description: "Tháng, ngày và cách đọc lịch",
+    thumbnail: calendarThumbnail,
   },
   "しぜん": {
     icon: "NAT",
     title: "しぜん",
     description: "Thiên nhiên và cảnh vật cơ bản",
+    thumbnail: natureThumbnail,
   },
 };
 
@@ -1354,7 +1364,18 @@ export default function KanjiMasterApp({
                       className="topic"
                       onClick={() => openTopic(topic.key)}
                     >
-                      <div className="icon">{topic.icon}</div>
+                      <div className="icon" aria-hidden="true">
+                        {topic.thumbnail ? (
+                          <Image
+                            src={topic.thumbnail}
+                            alt=""
+                            className="topic-thumbnail"
+                            sizes="96px"
+                          />
+                        ) : (
+                          topic.icon
+                        )}
+                      </div>
                       <h3>{topic.title}</h3>
                       <p>{topic.description}</p>
                       <div className="topic-meta">

@@ -123,8 +123,7 @@ type ActivePage =
   | "topic"
   | "detail"
   | "quiz"
-  | "passage"
-  | "news";
+  | "passage";
 
 type TopicTab = "kanji" | "lessons";
 type PracticeMode = "sequential" | "shuffle";
@@ -979,13 +978,6 @@ export default function KanjiMasterApp({
               </button>
             ))}
           </div>
-          <button
-            className={activePage === "news" ? "active" : ""}
-            data-go="news"
-            onClick={() => openPage("news")}
-          >
-            ▤ Tin tức
-          </button>
         </div>
       </aside>
 
@@ -1340,40 +1332,6 @@ export default function KanjiMasterApp({
             </section>
           ) : null}
 
-          {activePage === "news" ? (
-            <section className="page active">
-              <div className="back-row">
-                <button className="btn" onClick={() => openPage("dashboard")}>
-                  ← Quay lại
-                </button>
-              </div>
-              <h1 className="title">Học Kanji qua tin tức</h1>
-              <p className="sub">
-                Ngoài các cấp độ JLPT, học những Kanji thực tế qua các tin tức dễ đọc.
-              </p>
-              <div className="panel">
-                <div style={{ fontWeight: 800 }}>Tin tức dễ đọc hôm nay</div>
-                <div style={{ color: "#777", marginTop: 6 }}>2026/08/27</div>
-                <div className="question" style={{ fontSize: 20, marginTop: 18 }}>
-                  <ruby className="kanji-word">
-                    日本<rt>にほん</rt>
-                  </ruby>
-                  では、
-                  <ruby className="kanji-word">
-                    新しい<rt>あたらしい</rt>
-                  </ruby>
-                  サービスが始まりました。多くの
-                  <ruby className="kanji-word">
-                    人<rt>ひと</rt>
-                  </ruby>
-                  が利用しています。
-                </div>
-                <button className="btn primary" onClick={startRandomPractice}>
-                  Luyện tập với đoạn văn này
-                </button>
-              </div>
-            </section>
-          ) : null}
         </div>
       </main>
 
@@ -1385,14 +1343,6 @@ export default function KanjiMasterApp({
         >
           ⌂<br />
           <small>Học</small>
-        </button>
-        <button
-          className={activePage === "news" ? "active" : ""}
-          data-go="news"
-          onClick={() => openPage("news")}
-        >
-          ▤<br />
-          <small>Tin tức</small>
         </button>
       </nav>
     </div>

@@ -87,6 +87,16 @@ export type SupplementarySection = {
   description?: string;
   items?: SupplementarySectionItem[];
   calendar?: CalendarContent;
+  examples?: KanjiExample[];
+  exercises?: Exercise[];
+};
+
+export type SupplementaryTab = {
+  id: string;
+  title: string;
+  kind: "section" | "quiz";
+  section_id?: string;
+  description?: string;
 };
 
 export type SupplementaryLesson = {
@@ -96,6 +106,7 @@ export type SupplementaryLesson = {
   title: string;
   description?: string;
   sections?: SupplementarySection[];
+  tabs?: SupplementaryTab[];
   examples?: KanjiExample[];
   exercises?: Exercise[];
 };
@@ -122,11 +133,11 @@ type ActivePage =
   | "dashboard"
   | "topic"
   | "detail"
-  | "quiz"
-  | "passage";
+  | "quiz";
 
-type TopicTab = "kanji" | "lessons";
+type TopicTab = string;
 type PracticeMode = "sequential" | "shuffle";
+type PracticeSource = "kanji" | "supplementary";
 
 type TopicMeta = {
   icon: string;
@@ -298,6 +309,37 @@ function buildPracticeQuestions(items: KanjiItem[]): PracticeQuestion[] {
       ),
     )
     .filter((q) => q.answers.length && q.correct);
+}
+
+function buildSupplementaryPracticeQuestions(
+  section: SupplementarySection | null,
+  fallbackLabel: string,
+): PracticeQuestion[] {
+  if (!section) return [];
+
+  const pseudoItem: KanjiItem = {
+    kanji: fallbackLabel || section.title || "補助",
+    han_viet: section.title || fallbackLabel || "Bài bổ sung",
+  };
+
+  return (section.exercises || [])
+    .flatMap((exercise) =>
+      (exercise.questions || []).map((question) =>
+        parseExerciseQuestion(pseudoItem, exercise, question),
+      ),
+    )
+    .filter((q) => q.answers.length && q.correct);
+}
+
+function buildSupplementaryLessonPracticeQuestions(
+  lesson: SupplementaryLesson | null,
+  fallbackLabel: string,
+): PracticeQuestion[] {
+  if (!lesson) return [];
+
+  return (lesson.sections || []).flatMap((section) =>
+    buildSupplementaryPracticeQuestions(section, fallbackLabel),
+  );
 }
 
 function getDefaultQuestionPool(
@@ -572,35 +614,64 @@ export default function KanjiMasterApp({
     [selectedTopicKey, topicGroups],
   );
 
-  const topicItems = selectedTopic?.items || [];
-  const topicLessons = useMemo(
-    () =>
-      supplementaryLessons.flatMap<LessonEntry>((lesson) => {
-        const topic = String(lesson.topic || "").trim();
-        if (topic !== (selectedTopic?.key || "")) return [];
+  const [activePage, setActivePage] = useState<ActivePage>("dashboard");
+  const [topicTab, setTopicTab] = useState<TopicTab>("kanji");
 
-        return (lesson.sections || []).map((section) => ({
-          id: `${lesson.id}:${section.id}`,
-          topic,
-          title: section.title || lesson.title,
-          description: section.description || lesson.description,
-          section,
-          examples: lesson.examples || [],
-          exercises: lesson.exercises || [],
-        }));
-      }),
+  const topicItems = selectedTopic?.items || [];
+  const selectedSupplementaryLesson = useMemo(
+    () =>
+      supplementaryLessons.find(
+        (lesson) => String(lesson.topic || "").trim() === (selectedTopic?.key || ""),
+      ) || null,
     [selectedTopic?.key, supplementaryLessons],
   );
+
+  const supplementaryTabs = selectedSupplementaryLesson?.tabs || [];
+  const selectedSupplementaryTab =
+    supplementaryTabs.find((tab) => tab.id === topicTab) || supplementaryTabs[0] || null;
+  const selectedSupplementarySection =
+    selectedSupplementaryTab?.kind === "section" && selectedSupplementaryTab.section_id
+      ? selectedSupplementaryLesson?.sections?.find(
+          (section) => section.id === selectedSupplementaryTab.section_id,
+        ) || null
+      : null;
 
   const practiceQuestions = useMemo(
     () => buildPracticeQuestions(topicItems),
     [topicItems],
   );
+  const supplementaryPracticeQuestions = useMemo(
+    () => {
+      const fallbackLabel = selectedTopic?.title || selectedTopic?.key || "";
+      if (selectedSupplementaryTab?.kind === "quiz") {
+        return [
+          ...practiceQuestions,
+          ...buildSupplementaryLessonPracticeQuestions(
+            selectedSupplementaryLesson,
+            fallbackLabel,
+          ),
+        ];
+      }
 
-  const [activePage, setActivePage] = useState<ActivePage>("dashboard");
-  const [topicTab, setTopicTab] = useState<TopicTab>("kanji");
+      return buildSupplementaryPracticeQuestions(
+        selectedSupplementarySection,
+        fallbackLabel,
+      );
+    },
+    [
+      practiceQuestions,
+      selectedSupplementaryLesson,
+      selectedSupplementarySection,
+      selectedSupplementaryTab,
+      selectedTopic?.key,
+      selectedTopic?.title,
+    ],
+  );
+
   const [currentKanji, setCurrentKanji] = useState<KanjiItem | null>(topicItems[0] || null);
   const [practiceScopeKanji, setPracticeScopeKanji] = useState<KanjiItem | null>(null);
+  const [practiceSource, setPracticeSource] = useState<PracticeSource>("kanji");
+  const [practiceSupplementaryTabId, setPracticeSupplementaryTabId] = useState<string>("");
   const [practiceMode, setPracticeMode] = useState<PracticeMode>("sequential");
   const [practiceSequence, setPracticeSequence] = useState<PracticeQuestion[]>([]);
   const [practicePointer, setPracticePointer] = useState<number>(0);
@@ -608,7 +679,6 @@ export default function KanjiMasterApp({
   const [duoAnswered, setDuoAnswered] = useState<boolean>(false);
   const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
   const [choiceOrder, setChoiceOrder] = useState<string[]>([]);
-  const [selectedLessonId, setSelectedLessonId] = useState<string>("");
   const [selectedCalendarMonth, setSelectedCalendarMonth] = useState<number | null>(null);
   const [selectedCalendarDay, setSelectedCalendarDay] = useState<number | null>(null);
 
@@ -638,22 +708,43 @@ export default function KanjiMasterApp({
     }
   }, [practiceScopeKanji, topicItems]);
 
-  useEffect(() => {
-    if (!topicLessons.length) {
-      setSelectedLessonId("");
-      return;
-    }
-
-    if (!selectedLessonId || !topicLessons.some((lesson) => lesson.id === selectedLessonId)) {
-      setSelectedLessonId(topicLessons[0].id);
-    }
-  }, [selectedLessonId, topicLessons]);
-
-  const selectedLesson =
-    topicLessons.find((lesson) => lesson.id === selectedLessonId) || topicLessons[0] || null;
-
   const selectedCalendarSection =
-    selectedLesson?.section.content_kind === "calendar" ? selectedLesson.section : null;
+    selectedSupplementarySection?.content_kind === "calendar"
+      ? selectedSupplementarySection
+      : null;
+
+  const supplementaryPracticeExercises =
+    selectedSupplementaryLesson?.sections?.flatMap((section) => section.exercises || []) ||
+    selectedSupplementaryLesson?.exercises ||
+    [];
+
+  function renderExamples(examples: KanjiExample[] | undefined) {
+    if (!examples?.length) return null;
+
+    return (
+      <div className="examples-section card">
+        <div className="section-head" style={{ marginTop: 0 }}>
+          <h2>Ví dụ</h2>
+          <span>Ôn theo ngữ cảnh</span>
+        </div>
+        <div className="example-list">
+          {examples.map((example, index) => (
+            <div key={`${example.sentence}-${index}`} className="example">
+              <div
+                className="jp"
+                dangerouslySetInnerHTML={{
+                  __html: formatFurigana(example.sentence),
+                }}
+              />
+              <div className="vi">
+                <b>Tiếng Việt:</b> {example.meaning_vi || ""}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  }
 
   useEffect(() => {
     const months = selectedCalendarSection?.calendar?.month_labels || [];
@@ -691,6 +782,11 @@ export default function KanjiMasterApp({
 
   useEffect(() => {
     if (activePage !== "quiz") return;
+    if (practiceSource === "supplementary") {
+      initializePracticeSession(supplementaryPracticeQuestions, practiceMode);
+      return;
+    }
+
     const initial = makeInitialQuestion(
       practiceQuestions,
       practiceScopeKanji,
@@ -709,7 +805,24 @@ export default function KanjiMasterApp({
     setSelectedAnswer(null);
     setDuoAnswered(false);
     setChoiceOrder(shuffle(initial.answers));
-  }, [activePage, practiceQuestions, practiceScopeKanji, practiceMode]);
+  }, [
+    activePage,
+    practiceQuestions,
+    practiceScopeKanji,
+    practiceMode,
+    practiceSource,
+    supplementaryPracticeQuestions,
+  ]);
+
+  useEffect(() => {
+    if (activePage !== "topic" || selectedSupplementaryTab?.kind !== "quiz") return;
+
+    setPracticeSource("supplementary");
+    setPracticeSupplementaryTabId(selectedSupplementaryTab.id);
+    setPracticeScopeKanji(null);
+    setPracticeMode("sequential");
+    initializePracticeSession(supplementaryPracticeQuestions, "sequential");
+  }, [activePage, selectedSupplementaryTab, supplementaryPracticeQuestions]);
 
   const countLabel = `${topicItems.length} chữ`;
   const selectedLevelMeta =
@@ -737,91 +850,7 @@ export default function KanjiMasterApp({
     setPracticeSequence([]);
     setPracticePointer(0);
     setTopicTab("kanji");
-    setSelectedLessonId("");
     setActivePage("topic");
-  }
-
-  function openLesson(lessonId: string) {
-    const nextLesson =
-      topicLessons.find((lesson) => lesson.id === lessonId) || topicLessons[0] || null;
-    if (!nextLesson) return;
-    setSelectedLessonId(nextLesson.id);
-    setActivePage("passage");
-  }
-
-  function renderLessonContent(lesson: LessonEntry | null) {
-    if (!lesson) return null;
-
-    return (
-      <>
-        {lesson.section.content_kind === "calendar" ? (
-          <CalendarLesson
-            section={lesson.section}
-            selectedMonth={selectedCalendarMonth}
-            selectedDay={selectedCalendarDay}
-            onSelectMonth={setSelectedCalendarMonth}
-            onSelectDay={setSelectedCalendarDay}
-          />
-        ) : (
-          <div className="panel lesson-panel">
-            <div className="section-head" style={{ marginTop: 0 }}>
-              <h2>{lesson.section.title}</h2>
-              {lesson.section.description ? <span>{lesson.section.description}</span> : null}
-            </div>
-            <div className="lesson-item-list">
-              {(lesson.section.items || []).map((item, index) => (
-                <div key={`${lesson.section.id}-${index}`} className="lesson-item">
-                  <div className="lesson-item-main">
-                    <div className="lesson-item-text">{item.text}</div>
-                    {item.reading?.length ? (
-                      <div className="lesson-item-reading">{item.reading.join("・")}</div>
-                    ) : null}
-                  </div>
-                  {item.note_vi ? <div className="lesson-item-note">{item.note_vi}</div> : null}
-                </div>
-              ))}
-            </div>
-          </div>
-        )}
-
-        {lesson.examples.length ? (
-          <div className="examples-section card">
-            <div className="section-head" style={{ marginTop: 0 }}>
-              <h2>Ví dụ</h2>
-              <span>Ôn theo ngữ cảnh</span>
-            </div>
-            <div className="example-list">
-              {lesson.examples.map((example, index) => (
-                <div key={`${example.sentence}-${index}`} className="example">
-                  <div
-                    className="jp"
-                    dangerouslySetInnerHTML={{
-                      __html: formatFurigana(example.sentence),
-                    }}
-                  />
-                  <div className="vi">
-                    <b>Tiếng Việt:</b> {example.meaning_vi || ""}
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        ) : null}
-
-        <div className="panel quiz">
-          <div className="question" style={{ fontSize: 20 }}>
-            {lesson.section.content_kind === "calendar"
-              ? "Chọn tháng và ngày trên lịch để xem cách đọc tương ứng."
-              : "Ôn lại các cách diễn đạt thường dùng trong bài bổ sung này."}
-          </div>
-          <div className="actionbar">
-            <button className="btn primary" onClick={startRandomPractice}>
-              Luyện tập chủ đề này
-            </button>
-          </div>
-        </div>
-      </>
-    );
   }
 
   function openPage(id: ActivePage) {
@@ -843,6 +872,139 @@ export default function KanjiMasterApp({
     setTopicTab(tab);
   }
 
+  function renderSupplementaryTabContent() {
+    if (!selectedSupplementaryLesson || !selectedSupplementaryTab) return null;
+
+    if (selectedSupplementaryTab.kind === "quiz") {
+      return (
+        <>
+          {renderQuizHeader(false)}
+          {renderQuizInterface()}
+        </>
+      );
+    }
+
+    if (selectedSupplementarySection?.content_kind === "calendar") {
+      return (
+        <>
+          <CalendarLesson
+            section={selectedSupplementarySection}
+            selectedMonth={selectedCalendarMonth}
+            selectedDay={selectedCalendarDay}
+            onSelectMonth={setSelectedCalendarMonth}
+            onSelectDay={setSelectedCalendarDay}
+          />
+          <div className="panel quiz">
+            <div className="question" style={{ fontSize: 20 }}>
+              Bấm luyện tập để bắt đầu làm từng câu.
+            </div>
+            <div className="actionbar">
+              <button className="btn primary" onClick={() => startSupplementaryPractice("sequential")}>
+                Luyện tập
+              </button>
+            </div>
+          </div>
+          {renderExamples(selectedSupplementarySection?.examples)}
+        </>
+      );
+    }
+
+    function practiceCta() {
+      return (
+      <div className="actionbar" style={{ marginTop: 16 }}>
+        <button className="btn primary" onClick={() => startSupplementaryPractice("sequential")}>
+          Luyện tập
+        </button>
+      </div>
+      );
+    }
+
+    if (selectedSupplementaryTab.id === "numbers") {
+      return (
+        <>
+          <div className="panel lesson-panel">
+            <div className="section-head" style={{ marginTop: 0 }}>
+              <h2>{selectedSupplementarySection?.title || selectedSupplementaryTab.title}</h2>
+              {selectedSupplementarySection?.description ? (
+                <span>{selectedSupplementarySection.description}</span>
+              ) : null}
+            </div>
+            <div className="lesson-item-list">
+              {(selectedSupplementarySection?.items || []).map((item, index) => (
+                <div
+                  key={`${selectedSupplementarySection?.id || selectedSupplementaryTab.id}-${index}`}
+                  className="lesson-item"
+                >
+                  <div className="lesson-item-main">
+                    <div className="lesson-item-text">{item.text}</div>
+                    {item.reading?.length ? (
+                      <div className="lesson-item-reading">{item.reading.join("・")}</div>
+                    ) : null}
+                  </div>
+                  {item.note_vi ? <div className="lesson-item-note">{item.note_vi}</div> : null}
+                </div>
+              ))}
+            </div>
+            {practiceCta()}
+          </div>
+
+          <div className="examples-section card">
+            <div className="section-head" style={{ marginTop: 0 }}>
+              <h2>Ví dụ</h2>
+              <span>Ôn theo ngữ cảnh</span>
+            </div>
+            <div className="example-list">
+              {(selectedSupplementarySection?.examples || []).map((example, index) => (
+                <div key={`${example.sentence}-${index}`} className="example">
+                  <div
+                    className="jp"
+                    dangerouslySetInnerHTML={{
+                      __html: formatFurigana(example.sentence),
+                    }}
+                  />
+                  <div className="vi">
+                    <b>Tiếng Việt:</b> {example.meaning_vi || ""}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </>
+      );
+    }
+
+    return (
+      <>
+        <div className="panel lesson-panel">
+          <div className="section-head" style={{ marginTop: 0 }}>
+            <h2>{selectedSupplementarySection?.title || selectedSupplementaryTab.title}</h2>
+            {selectedSupplementarySection?.description ? (
+              <span>{selectedSupplementarySection.description}</span>
+            ) : null}
+          </div>
+          <div className="lesson-item-list">
+            {(selectedSupplementarySection?.items || []).map((item, index) => (
+              <div
+                key={`${selectedSupplementarySection?.id || selectedSupplementaryTab.id}-${index}`}
+                className="lesson-item"
+              >
+                <div className="lesson-item-main">
+                  <div className="lesson-item-text">{item.text}</div>
+                  {item.reading?.length ? (
+                    <div className="lesson-item-reading">{item.reading.join("・")}</div>
+                  ) : null}
+                </div>
+                {item.note_vi ? <div className="lesson-item-note">{item.note_vi}</div> : null}
+              </div>
+            ))}
+          </div>
+        </div>
+        {renderExamples(selectedSupplementarySection?.examples)}
+        {practiceCta()}
+      </>
+    );
+  }
+
   function preparePracticeSequence(
     nextScope = practiceScopeKanji,
     nextMode = practiceMode,
@@ -859,6 +1021,26 @@ export default function KanjiMasterApp({
     setDuoAnswered(false);
     setSelectedAnswer(null);
     setChoiceOrder(shuffle(question.answers));
+  }
+
+  function initializePracticeSession(
+    pool: PracticeQuestion[],
+    mode: PracticeMode,
+  ) {
+    if (!pool.length) {
+      setPracticeSequence([]);
+      setPracticePointer(0);
+      setActivePracticeQuestion(null);
+      setChoiceOrder([]);
+      setSelectedAnswer(null);
+      setDuoAnswered(false);
+      return;
+    }
+
+    const sequence = mode === "shuffle" ? shuffle(pool) : [...pool];
+    setPracticeSequence(sequence);
+    setPracticePointer(0);
+    renderPracticeQuestion(sequence[0] || pool[0]);
   }
 
   function loadRandomQuiz(
@@ -885,7 +1067,9 @@ export default function KanjiMasterApp({
   }
 
   function startRandomPractice() {
+    setPracticeSource("kanji");
     setPracticeScopeKanji(null);
+    setPracticeSupplementaryTabId("");
     setPracticeMode("sequential");
     setPracticeSequence([]);
     setPracticePointer(0);
@@ -893,15 +1077,40 @@ export default function KanjiMasterApp({
   }
 
   function startKanjiPractice() {
+    setPracticeSource("kanji");
+    setPracticeSupplementaryTabId("");
     setPracticeScopeKanji(currentKanji || topicItems[0] || null);
     setPracticeMode("sequential");
     setPracticeSequence([]);
     setPracticePointer(0);
+    initializePracticeSession(
+      getDefaultQuestionPool(practiceQuestions, currentKanji || topicItems[0] || null),
+      "sequential",
+    );
     openPage("quiz");
+  }
+
+  function startSupplementaryPractice(mode: PracticeMode) {
+    setPracticeSource("supplementary");
+    setPracticeSupplementaryTabId(
+      selectedSupplementaryTab?.id || selectedSupplementarySection?.id || "",
+    );
+    setPracticeScopeKanji(null);
+    setPracticeMode(mode);
+    openPage("quiz");
+    initializePracticeSession(
+      supplementaryPracticeQuestions,
+      mode,
+    );
   }
 
   function onSetPracticeMode(mode: PracticeMode) {
     if (mode !== practiceMode) setPracticeMode(mode);
+    if (practiceSource === "supplementary") {
+      initializePracticeSession(supplementaryPracticeQuestions, mode);
+      return;
+    }
+
     setPracticeSequence([]);
     setPracticePointer(0);
   }
@@ -914,10 +1123,14 @@ export default function KanjiMasterApp({
   }
 
   function nextDuo() {
-    if (practiceScopeKanji) {
+    if (practiceScopeKanji || practiceSource === "supplementary") {
       const sequence = practiceSequence.length
         ? practiceSequence
-        : preparePracticeSequence();
+        : practiceSource === "supplementary"
+          ? (practiceMode === "shuffle"
+              ? shuffle(supplementaryPracticeQuestions)
+              : [...supplementaryPracticeQuestions])
+          : preparePracticeSequence();
 
       if (!sequence.length) return;
 
@@ -950,9 +1163,96 @@ export default function KanjiMasterApp({
 
   const feedback = getFeedback();
 
-  const showQuizModeControls = Boolean(practiceScopeKanji);
+  const showQuizModeControls = Boolean(practiceScopeKanji || practiceSource === "supplementary");
 
   const currentExamples = currentKanji?.examples || [];
+
+  function renderQuizHeader(showBackButton: boolean) {
+    return (
+      <div className="back-row detail-header">
+        {showBackButton ? (
+          <button className="btn" onClick={() => openPage("topic")}>
+            ← Quay lại
+          </button>
+        ) : (
+          <div style={{ width: 108 }} aria-hidden="true" />
+        )}
+        <h1 className="title detail-title">Bài luyện tập</h1>
+      </div>
+    );
+  }
+
+  function renderQuizInterface() {
+    return (
+      <>
+        {showQuizModeControls ? (
+          <div style={{ display: "flex", gap: 8, marginBottom: 12, flexWrap: "wrap" }}>
+            <button
+              className={`btn ${practiceMode === "sequential" ? "primary" : ""}`}
+              id="modeSequential"
+              onClick={() => onSetPracticeMode("sequential")}
+            >
+              Lần lượt
+            </button>
+            <button
+              className={`btn ${practiceMode === "shuffle" ? "primary" : ""}`}
+              id="modeShuffle"
+              onClick={() => onSetPracticeMode("shuffle")}
+            >
+              Ngẫu nhiên
+            </button>
+          </div>
+        ) : null}
+
+        <div className="duo-shell">
+          <div className="duo-card">
+            <div
+              className="duo-word"
+              dangerouslySetInnerHTML={{
+                __html: activePracticeQuestion?.wordHtml || "",
+              }}
+            />
+            <div className="duo-list">
+              {choiceOrder.map((answer) => {
+                const isSelected = selectedAnswer === answer;
+                const isCorrect = duoAnswered && answer === activePracticeQuestion?.correct;
+                const isWrong =
+                  duoAnswered && isSelected && answer !== activePracticeQuestion?.correct;
+
+                return (
+                  <button
+                    key={answer}
+                    className={`duo-choice ${isSelected ? "selected" : ""} ${isCorrect ? "correct" : ""} ${isWrong ? "wrong" : ""}`}
+                    onClick={() => chooseDuo(answer)}
+                    dangerouslySetInnerHTML={{
+                      __html: formatFurigana(answer, true),
+                    }}
+                    disabled={duoAnswered}
+                  />
+                );
+              })}
+            </div>
+
+            {feedback ? (
+              <div
+                id="duoFeedback"
+                className={`duo-feedback ${feedback.ok ? "ok" : "no"}`}
+                dangerouslySetInnerHTML={{ __html: feedback.html }}
+              />
+            ) : (
+              <div id="duoFeedback" className="duo-feedback" />
+            )}
+
+            <div className="duo-actions">
+              <button className="btn primary" id="duoNext" onClick={nextDuo}>
+                Câu tiếp theo
+              </button>
+            </div>
+          </div>
+        </div>
+      </>
+    );
+  }
 
   return (
     <div className="app">
@@ -1054,18 +1354,18 @@ export default function KanjiMasterApp({
                 >
                   Danh sách Kanji
                 </button>
-                <button
-                  className={`topic-tab ${topicTab === "lessons" ? "active" : ""}`}
-                  role="tab"
-                  aria-selected={topicTab === "lessons"}
-                  aria-controls="tab-lessons"
-                  onClick={() => switchTopicTab("lessons")}
-                >
-                  Bài bổ sung
-                </button>
-                <button className="topic-tab" role="tab" onClick={startRandomPractice}>
-                  Bài tập
-                </button>
+                {supplementaryTabs.map((tab) => (
+                  <button
+                    key={tab.id}
+                    className={`topic-tab ${topicTab === tab.id ? "active" : ""}`}
+                    role="tab"
+                    aria-selected={topicTab === tab.id}
+                    aria-controls={`tab-${tab.id}`}
+                    onClick={() => switchTopicTab(tab.id)}
+                  >
+                    {tab.title}
+                  </button>
+                ))}
               </div>
 
               <div
@@ -1092,44 +1392,16 @@ export default function KanjiMasterApp({
                 </div>
               </div>
 
-              <div
-                id="tab-lessons"
-                className={`topic-section ${topicTab === "lessons" ? "active" : ""}`}
-                role="tabpanel"
-              >
-                {topicLessons.length ? (
-                  topicLessons.map((lesson) => (
-                    <div
-                      key={lesson.id}
-                      className="resource"
-                      onClick={() => setSelectedLessonId(lesson.id)}
-                    >
-                      <div className="resource-main">
-                        <div className="resource-icon">
-                          {lesson.section.content_kind === "calendar" ? "📅" : "＋"}
-                        </div>
-                        <div>
-                          <h4>{lesson.title}</h4>
-                          <p>{lesson.description || "Bài bổ sung theo chủ đề."}</p>
-                        </div>
-                      </div>
-                      <span>›</span>
-                    </div>
-                  ))
-                ) : (
-                  <div className="resource">
-                    <div className="resource-main">
-                      <div className="resource-icon">∅</div>
-                      <div>
-                        <h4>Chưa có bài bổ sung</h4>
-                        <p>Chủ đề này hiện chưa có dữ liệu bài bổ sung.</p>
-                      </div>
-                    </div>
-                  </div>
-                )}
-
-                {selectedLesson ? renderLessonContent(selectedLesson) : null}
-              </div>
+              {supplementaryTabs.map((tab) => (
+                <div
+                  key={tab.id}
+                  id={`tab-${tab.id}`}
+                  className={`topic-section ${topicTab === tab.id ? "active" : ""}`}
+                  role="tabpanel"
+                >
+                  {topicTab === tab.id ? renderSupplementaryTabContent() : null}
+                </div>
+              ))}
             </section>
           ) : null}
 
@@ -1242,93 +1514,8 @@ export default function KanjiMasterApp({
 
           {activePage === "quiz" ? (
             <section className="page active">
-              <div className="back-row detail-header">
-                <button className="btn" onClick={() => openPage("topic")}>
-                  ← Quay lại
-                </button>
-                <h1 className="title detail-title">Bài luyện tập</h1>
-              </div>
-
-              {showQuizModeControls ? (
-                <div style={{ display: "flex", gap: 8, marginBottom: 12, flexWrap: "wrap" }}>
-                  <button
-                    className={`btn ${practiceMode === "sequential" ? "primary" : ""}`}
-                    id="modeSequential"
-                    onClick={() => onSetPracticeMode("sequential")}
-                  >
-                    Lần lượt
-                  </button>
-                  <button
-                    className={`btn ${practiceMode === "shuffle" ? "primary" : ""}`}
-                    id="modeShuffle"
-                    onClick={() => onSetPracticeMode("shuffle")}
-                  >
-                    Ngẫu nhiên
-                  </button>
-                </div>
-              ) : null}
-
-              <div className="duo-shell">
-                <div className="duo-card">
-                  <div
-                    className="duo-word"
-                    dangerouslySetInnerHTML={{
-                      __html: activePracticeQuestion?.wordHtml || "",
-                    }}
-                  />
-                  <div className="duo-list">
-                    {choiceOrder.map((answer) => {
-                      const isSelected = selectedAnswer === answer;
-                      const isCorrect = duoAnswered && answer === activePracticeQuestion?.correct;
-                      const isWrong =
-                        duoAnswered && isSelected && answer !== activePracticeQuestion?.correct;
-
-                      return (
-                        <button
-                          key={answer}
-                          className={`duo-choice ${isSelected ? "selected" : ""} ${isCorrect ? "correct" : ""} ${isWrong ? "wrong" : ""}`}
-                          onClick={() => chooseDuo(answer)}
-                          dangerouslySetInnerHTML={{
-                            __html: formatFurigana(answer, true),
-                          }}
-                          disabled={duoAnswered}
-                        />
-                      );
-                    })}
-                  </div>
-
-                  {feedback ? (
-                    <div
-                      id="duoFeedback"
-                      className={`duo-feedback ${feedback.ok ? "ok" : "no"}`}
-                      dangerouslySetInnerHTML={{ __html: feedback.html }}
-                    />
-                  ) : (
-                    <div id="duoFeedback" className="duo-feedback" />
-                  )}
-
-                  <div className="duo-actions">
-                    <button className="btn primary" id="duoNext" onClick={nextDuo}>
-                      Câu tiếp theo
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </section>
-          ) : null}
-
-          {activePage === "passage" ? (
-            <section className="page active">
-              <div className="back-row">
-                <button className="btn" onClick={() => openPage("topic")}>
-                  ← Quay lại
-                </button>
-              </div>
-              <h1 className="title">{selectedLesson?.title || "Bài bổ sung"}</h1>
-              <p className="sub">
-                {selectedLesson?.description || "Ôn lại nội dung bổ sung theo chủ đề."}
-              </p>
-              {renderLessonContent(selectedLesson)}
+              {renderQuizHeader(true)}
+              {renderQuizInterface()}
             </section>
           ) : null}
 

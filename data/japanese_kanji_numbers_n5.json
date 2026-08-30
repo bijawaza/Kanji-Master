@@ -7457,7 +7457,26 @@
       "type": "supplementary",
       "topic": "すうじ",
       "title": "Cách đọc số và ngày tháng",
-      "description": "Bài bổ sung giúp luyện cách đọc số, tháng, ngày và năm trong tiếng Nhật.",
+      "description": "Bộ học liệu luyện cách đọc số, tháng, ngày và năm trong tiếng Nhật.",
+      "tabs": [
+        {
+          "id": "numbers",
+          "title": "Cách đọc số",
+          "kind": "section",
+          "section_id": "number_reading"
+        },
+        {
+          "id": "calendar",
+          "title": "Ngày tháng",
+          "kind": "section",
+          "section_id": "calendar_reading"
+        },
+        {
+          "id": "practice",
+          "title": "Bài tập",
+          "kind": "quiz"
+        }
+      ],
       "scope_kanji": [
         "一",
         "七",
@@ -7514,6 +7533,85 @@
                 "はっせん"
               ],
               "note_vi": "Biến âm."
+            }
+          ],
+          "examples": [
+            {
+              "sentence": "この ノートは 三百円（さんびゃくえん）です。",
+              "meaning_vi": "Cuốn sổ này giá 300 yên."
+            },
+            {
+              "sentence": "バス代は 六百円（ろっぴゃくえん）です。",
+              "meaning_vi": "Tiền xe buýt là 600 yên."
+            },
+            {
+              "sentence": "この 本は 八千円（はっせんえん）しました。",
+              "meaning_vi": "Cuốn sách này đã có giá 8000 yên."
+            }
+          ],
+          "exercises": [
+            {
+              "id": 1,
+              "instruction": "Chọn cách đọc đúng",
+              "questions": [
+                {
+                  "id": 1,
+                  "question": "三百",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "さんびゃく"
+                    },
+                    {
+                      "id": "b",
+                      "text": "さんぱく"
+                    },
+                    {
+                      "id": "c",
+                      "text": "さんひゃく"
+                    }
+                  ],
+                  "answer": "a. さんびゃく"
+                },
+                {
+                  "id": 2,
+                  "question": "六百",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "ろくひゃく"
+                    },
+                    {
+                      "id": "b",
+                      "text": "ろっぴゃく"
+                    },
+                    {
+                      "id": "c",
+                      "text": "ろくびゃく"
+                    }
+                  ],
+                  "answer": "b. ろっぴゃく"
+                },
+                {
+                  "id": 3,
+                  "question": "八千",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "はっせん"
+                    },
+                    {
+                      "id": "b",
+                      "text": "はちせん"
+                    },
+                    {
+                      "id": "c",
+                      "text": "はっぜん"
+                    }
+                  ],
+                  "answer": "a. はっせん"
+                }
+              ]
             }
           ]
         },
@@ -7811,7 +7909,86 @@
                 "reading"
               ]
             }
-          }
+          },
+          "examples": [
+            {
+              "sentence": "今日（きょう）は 八月二十九日（はちがつ にじゅうくにち）です。",
+              "meaning_vi": "Hôm nay là ngày 29 tháng 8."
+            },
+            {
+              "sentence": "誕生日（たんじょうび）は 四月七日（しがつ なのか）です。",
+              "meaning_vi": "Sinh nhật là ngày 7 tháng 4."
+            },
+            {
+              "sentence": "来年（らいねん）は 二千二十七年（にせんにじゅうななねん）です。",
+              "meaning_vi": "Năm sau là năm 2027."
+            }
+          ],
+          "exercises": [
+            {
+              "id": 2,
+              "instruction": "Chọn cách đọc đúng cho ngày tháng",
+              "questions": [
+                {
+                  "id": 1,
+                  "question": "八月二十九日",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "はちがつ にじゅうきゅうにち"
+                    },
+                    {
+                      "id": "b",
+                      "text": "はちがつ にじゅうくにち"
+                    },
+                    {
+                      "id": "c",
+                      "text": "はちげつ にじゅうくにち"
+                    }
+                  ],
+                  "answer": "b. はちがつ にじゅうくにち"
+                },
+                {
+                  "id": 2,
+                  "question": "四月七日",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "よんがつ ななにち"
+                    },
+                    {
+                      "id": "b",
+                      "text": "しがつ なのか"
+                    },
+                    {
+                      "id": "c",
+                      "text": "しがつ しちにち"
+                    }
+                  ],
+                  "answer": "b. しがつ なのか"
+                },
+                {
+                  "id": 3,
+                  "question": "二千二十六年八月二十九日",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "にせんにじゅうろくねん はちがつ にじゅうくにち"
+                    },
+                    {
+                      "id": "b",
+                      "text": "にせんにじゅうろくとし はちがつ にじゅうくにち"
+                    },
+                    {
+                      "id": "c",
+                      "text": "にせんにじゅうろくねん はちげつ にじゅうきゅうにち"
+                    }
+                  ],
+                  "answer": "a. にせんにじゅうろくねん はちがつ にじゅうくにち"
+                }
+              ]
+            }
+          ]
         }
       ],
       "examples": [

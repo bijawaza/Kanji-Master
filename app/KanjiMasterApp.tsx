@@ -212,6 +212,11 @@ function getCalendarReferenceYear(
   );
 }
 
+function getDaysInMonth(year: number, month: number): number {
+  if (!month || month < 1 || month > 12) return 31;
+  return new Date(year, month, 0).getDate();
+}
+
 function escapeHtml(text: string): string {
   return String(text ?? "").replace(/[&<>"']/g, (c) =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c] ?? c,
@@ -497,6 +502,10 @@ function CalendarLesson({
   const dateExamples = calendar?.date_examples || [];
   const activeMonth = months.find((item) => item.month === selectedMonth) || months[0] || null;
   const referenceYear = getCalendarReferenceYear(dateExamples, activeMonth?.month || null);
+  const daysInActiveMonth = activeMonth
+    ? getDaysInMonth(referenceYear, activeMonth.month)
+    : 31;
+  const visibleDays = days.filter((day) => day.day <= daysInActiveMonth);
   const firstWeekday = activeMonth
     ? new Date(referenceYear, activeMonth.month - 1, 1).getDay()
     : 0;
@@ -505,7 +514,7 @@ function CalendarLesson({
       id: `empty-${index}`,
       empty: true as const,
     })),
-    ...days.map((day) => ({
+    ...visibleDays.map((day) => ({
       id: `day-${day.day}`,
       empty: false as const,
       day,
@@ -762,6 +771,28 @@ export default function KanjiMasterApp({
     setSelectedCalendarMonth(months[0]?.month || null);
     setSelectedCalendarDay(days[0]?.day || null);
   }, [selectedCalendarSection?.id]);
+
+  useEffect(() => {
+    const calendar = selectedCalendarSection?.calendar;
+    if (!calendar || !selectedCalendarMonth) return;
+
+    const referenceYear = getCalendarReferenceYear(
+      calendar.date_examples || [],
+      selectedCalendarMonth,
+    );
+    const maxDay = getDaysInMonth(referenceYear, selectedCalendarMonth);
+    const validDays = (calendar.day_readings || []).filter((day) => day.day <= maxDay);
+    const firstValidDay = validDays[0]?.day || null;
+
+    if (selectedCalendarDay === null) {
+      if (firstValidDay !== null) setSelectedCalendarDay(firstValidDay);
+      return;
+    }
+
+    if (selectedCalendarDay > maxDay) {
+      setSelectedCalendarDay(maxDay);
+    }
+  }, [selectedCalendarDay, selectedCalendarMonth, selectedCalendarSection]);
 
   useEffect(() => {
     const onClick = (e: MouseEvent) => {

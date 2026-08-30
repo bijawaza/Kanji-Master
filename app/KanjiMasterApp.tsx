@@ -1,0 +1,1400 @@
+"use client";
+
+import { useEffect, useMemo, useRef, useState } from "react";
+
+export type KanjiExample = {
+  sentence: string;
+  meaning_vi?: string;
+  vocabulary?: string[];
+};
+
+export type ExerciseOption = {
+  id?: string;
+  text: string;
+};
+
+export type ExerciseQuestion = {
+  id?: string | number;
+  question: string;
+  options?: ExerciseOption[];
+  answer?: string;
+};
+
+export type Exercise = {
+  id?: string | number;
+  instruction?: string;
+  questions?: ExerciseQuestion[];
+};
+
+export type KanjiItem = {
+  kanji: string;
+  han_viet?: string;
+  kun_reading?: string[];
+  on_reading?: string[];
+  topic?: string;
+  jlpt?: string;
+  jlpt_level?: string;
+  level?: string;
+  examples?: KanjiExample[];
+  exercises?: Exercise[];
+};
+
+export type SupplementarySectionItem = {
+  text: string;
+  reading?: string[];
+  note_vi?: string;
+};
+
+export type CalendarMonthLabel = {
+  month: number;
+  text: string;
+  reading: string;
+  special?: boolean;
+};
+
+export type CalendarDayReading = {
+  day: number;
+  text: string;
+  reading: string;
+  special?: boolean;
+  meaning_vi?: string;
+};
+
+export type CalendarDateExample = {
+  id: string;
+  iso_date?: string;
+  year?: number;
+  month: number;
+  day: number;
+  text: string;
+  reading: string;
+  meaning_vi?: string;
+};
+
+export type CalendarContent = {
+  locale?: string;
+  week_start?: string;
+  month_labels?: CalendarMonthLabel[];
+  day_readings?: CalendarDayReading[];
+  date_examples?: CalendarDateExample[];
+};
+
+export type SupplementarySection = {
+  id: string;
+  type?: string;
+  content_kind?: string;
+  title: string;
+  description?: string;
+  items?: SupplementarySectionItem[];
+  calendar?: CalendarContent;
+};
+
+export type SupplementaryLesson = {
+  id: string;
+  type?: string;
+  topic?: string;
+  title: string;
+  description?: string;
+  sections?: SupplementarySection[];
+  examples?: KanjiExample[];
+  exercises?: Exercise[];
+};
+
+export type LearningData = {
+  items?: KanjiItem[];
+  supplementary_lessons?: SupplementaryLesson[];
+  level?: string;
+};
+
+type PracticeQuestion = {
+  kanji: string;
+  prompt: string;
+  wordText: string;
+  wordHtml: string;
+  answers: string[];
+  correct: string;
+  answerDisplay: string;
+  reading: string;
+  meaning: string;
+};
+
+type ActivePage =
+  | "dashboard"
+  | "topic"
+  | "detail"
+  | "quiz"
+  | "passage"
+  | "news";
+
+type TopicTab = "kanji" | "lessons";
+type PracticeMode = "sequential" | "shuffle";
+
+type TopicMeta = {
+  icon: string;
+  title: string;
+  description: string;
+};
+
+type TopicGroup = TopicMeta & {
+  key: string;
+  items: KanjiItem[];
+};
+
+type LevelKey = "N5" | "N4" | "N3" | "N2" | "N1";
+
+type LevelMeta = {
+  key: LevelKey;
+  description: string;
+};
+
+const JLPT_LEVELS: LevelMeta[] = [
+  { key: "N5", description: "Nhập môn, kanji cơ bản" },
+  { key: "N4", description: "Nền tảng mở rộng" },
+  { key: "N3", description: "Trung cấp" },
+  { key: "N2", description: "Trung cao cấp" },
+  { key: "N1", description: "Nâng cao" },
+];
+
+const TOPIC_META: Record<string, TopicMeta> = {
+  "すうじ": {
+    icon: "123",
+    title: "すうじ",
+    description: "Số và cách đếm",
+  },
+};
+
+function getTopicMeta(topic: string): TopicMeta {
+  return (
+    TOPIC_META[topic] || {
+      icon: "📘",
+      title: topic,
+      description: "Chủ đề đang có dữ liệu.",
+    }
+  );
+}
+
+function getItemLevel(item: KanjiItem): LevelKey {
+  const raw = String(item.jlpt || item.jlpt_level || item.level || "N5")
+    .trim()
+    .toUpperCase();
+
+  return JLPT_LEVELS.find((level) => level.key === raw)?.key || "N5";
+}
+
+function getCalendarReferenceYear(
+  dateExamples: CalendarDateExample[],
+  month: number | null,
+): number {
+  return (
+    dateExamples.find((example) => example.month === month && example.year)?.year ||
+    dateExamples.find((example) => example.year)?.year ||
+    new Date().getFullYear()
+  );
+}
+
+function escapeHtml(text: string): string {
+  return String(text ?? "").replace(/[&<>"']/g, (c) =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c] ?? c,
+  );
+}
+
+function hasKanji(text: string): boolean {
+  return /[一-龯々〆ヵヶ]/.test(String(text ?? ""));
+}
+
+function formatFurigana(text: string, show = false): string {
+  const cls = show ? "kanji-word show-furigana" : "kanji-word";
+  return escapeHtml(text).replace(
+    /([一-龯々〆ヵヶ][一-龯々〆ヵヶぁ-んァ-ンー]*)（([^）]+)）/g,
+    `<ruby class="${cls}">$1<rt>$2</rt></ruby>`,
+  );
+}
+
+function renderWordWithFallback(text: string, reading = ""): string {
+  const raw = String(text ?? "");
+  if (/（[^）]+）/.test(raw)) return formatFurigana(raw, true);
+
+  const cleanReading = String(reading ?? "").trim();
+  if (
+    hasKanji(raw) &&
+    cleanReading &&
+    !/\s/.test(raw) &&
+    !/[。！？]/.test(raw)
+  ) {
+    return `<ruby class="kanji-word show-furigana">${escapeHtml(raw)}<rt>${escapeHtml(cleanReading)}</rt></ruby>`;
+  }
+
+  return formatFurigana(raw, true);
+}
+
+function readings(item: KanjiItem): string {
+  return [...(item.on_reading || []), ...(item.kun_reading || [])]
+    .filter(Boolean)
+    .join("・") || "ー";
+}
+
+function normalizeAnswerLabel(answer: string): string {
+  return String(answer || "").trim().replace(/^[A-Ca-c]\.\s*/, "");
+}
+
+function shuffle<T>(items: T[]): T[] {
+  return [...items].sort(() => Math.random() - 0.5);
+}
+
+function parseExerciseQuestion(
+  item: KanjiItem,
+  exercise: Exercise,
+  question: ExerciseQuestion,
+): PracticeQuestion {
+  const instruction = String(exercise.instruction || "");
+  const isReadingQuestion = /Chọn cách đọc đúng/i.test(instruction);
+  const rawQuestion = String(question.question || "");
+  let answers = (question.options || []).map((o) => o.text).filter(Boolean);
+  let word = rawQuestion;
+
+  const inline = rawQuestion.match(
+    /^(.*?)\s+a\.\s+(.+?)\s+b\.\s+(.+?)\s+c\.\s+(.+)$/i,
+  );
+
+  if (inline) {
+    word = inline[1];
+    answers = [inline[2], inline[3], inline[4]];
+  } else if (rawQuestion.trim().toUpperCase() === "A.") {
+    word = `Chọn câu đúng với ${item.kanji}`;
+  }
+
+  const answerKey = String(question.answer || "").trim().match(/^([A-Ca-c])/);
+  let correct = normalizeAnswerLabel(question.answer || "");
+
+  if (answerKey && answers.length) {
+    const found = answers.find(
+      (_answer, idx) => String.fromCharCode(97 + idx) === answerKey[1].toLowerCase(),
+    );
+    if (found) correct = found;
+  }
+
+  const answerDisplay = inline ? `${word}（${correct}）` : correct;
+  const wordHtml = isReadingQuestion ? escapeHtml(word) : renderWordWithFallback(word, correct);
+
+  return {
+    kanji: item.kanji,
+    prompt: instruction || "Chọn đáp án đúng.",
+    wordText: word,
+    wordHtml,
+    answers,
+    correct,
+    answerDisplay,
+    reading: readings(item),
+    meaning: item.han_viet || item.kanji,
+  };
+}
+
+function buildPracticeQuestions(items: KanjiItem[]): PracticeQuestion[] {
+  return items
+    .flatMap((item) =>
+      (item.exercises || []).flatMap((exercise) =>
+        (exercise.questions || []).map((question) =>
+          parseExerciseQuestion(item, exercise, question),
+        ),
+      ),
+    )
+    .filter((q) => q.answers.length && q.correct);
+}
+
+function getDefaultQuestionPool(
+  practiceQuestions: PracticeQuestion[],
+  practiceScopeKanji: KanjiItem | null,
+): PracticeQuestion[] {
+  if (practiceScopeKanji) {
+    const filtered = practiceQuestions.filter(
+      (q) => q.kanji === practiceScopeKanji.kanji,
+    );
+    if (filtered.length) return filtered;
+  }
+  return practiceQuestions;
+}
+
+function makeInitialQuestion(
+  practiceQuestions: PracticeQuestion[],
+  practiceScopeKanji: KanjiItem | null,
+  practiceMode: PracticeMode,
+): PracticeQuestion | null {
+  const pool = getDefaultQuestionPool(practiceQuestions, practiceScopeKanji);
+  if (!pool.length) return null;
+
+  if (practiceScopeKanji) {
+    const sequence = practiceMode === "shuffle" ? shuffle(pool) : [...pool];
+    return sequence[0] || null;
+  }
+
+  return pool[Math.floor(Math.random() * pool.length)] || null;
+}
+
+function KanjiStrokeAnimator({ kanji }: { kanji: string }) {
+  const hostRef = useRef<HTMLDivElement | null>(null);
+  const [svgMarkup, setSvgMarkup] = useState<string>("");
+  const [status, setStatus] = useState<"idle" | "loading" | "ready" | "error">("idle");
+  const strokePalette = ["#e76f51", "#f4a261", "#e9c46a", "#2a9d8f", "#4d96ff", "#7b6dff", "#d66efd"];
+
+  useEffect(() => {
+    let cancelled = false;
+
+    async function loadSvg() {
+      if (!kanji) {
+        setSvgMarkup("");
+        setStatus("idle");
+        return;
+      }
+
+      setStatus("loading");
+
+      try {
+        const res = await fetch(`/api/kanjivg/${encodeURIComponent(kanji)}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const text = await res.text();
+        if (cancelled) return;
+        setSvgMarkup(text);
+        setStatus("ready");
+      } catch {
+        if (cancelled) return;
+        setSvgMarkup("");
+        setStatus("error");
+      }
+    }
+
+    void loadSvg();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [kanji]);
+
+  useEffect(() => {
+    const host = hostRef.current;
+    if (!host || !svgMarkup || status !== "ready") return;
+
+    const svg = host.querySelector("svg");
+    if (!svg) return;
+
+    svg.setAttribute("class", "stroke-svg");
+    svg.setAttribute("aria-hidden", "true");
+
+    const shapes = Array.from(
+      svg.querySelectorAll('g[id^="kvg:StrokePaths"] path, g[id^="kvg:StrokePaths"] line, g[id^="kvg:StrokePaths"] polyline, g[id^="kvg:StrokePaths"] polygon, g[id^="kvg:StrokePaths"] rect, g[id^="kvg:StrokePaths"] circle, g[id^="kvg:StrokePaths"] ellipse'),
+    ) as SVGGeometryElement[];
+
+    shapes.forEach((shape, index) => {
+      shape.style.fill = "none";
+      shape.style.stroke = strokePalette[index % strokePalette.length];
+      shape.style.strokeWidth = "5";
+      shape.style.strokeLinecap = "round";
+      shape.style.strokeLinejoin = "round";
+      shape.style.opacity = "1";
+    });
+  }, [svgMarkup, status]);
+
+  return (
+    <div className="stroke-shell">
+      <div className="stroke-toolbar">
+        <div className="stroke-title">Cách viết</div>
+      </div>
+      <div className="stroke-stage">
+        <div
+          ref={hostRef}
+          className="stroke-host"
+          dangerouslySetInnerHTML={svgMarkup ? { __html: svgMarkup } : undefined}
+        />
+        {status === "loading" ? <div className="stroke-state">Đang tải KanjiVG...</div> : null}
+        {status === "error" ? <div className="stroke-state">Không tải được nét viết.</div> : null}
+        {status === "idle" ? <div className="stroke-state">Chọn một kanji để xem cách viết.</div> : null}
+      </div>
+    </div>
+  );
+}
+
+type KanjiMasterAppProps = {
+  items: KanjiItem[];
+  supplementaryLessons?: SupplementaryLesson[];
+};
+
+type LessonEntry = {
+  id: string;
+  topic: string;
+  title: string;
+  description?: string;
+  section: SupplementarySection;
+  examples: KanjiExample[];
+  exercises: Exercise[];
+};
+
+function CalendarLesson({
+  section,
+  selectedMonth,
+  selectedDay,
+  onSelectMonth,
+  onSelectDay,
+}: {
+  section: SupplementarySection;
+  selectedMonth: number | null;
+  selectedDay: number | null;
+  onSelectMonth: (month: number) => void;
+  onSelectDay: (day: number) => void;
+}) {
+  const calendar = section.calendar;
+  const months = calendar?.month_labels || [];
+  const days = calendar?.day_readings || [];
+  const dateExamples = calendar?.date_examples || [];
+  const activeMonth = months.find((item) => item.month === selectedMonth) || months[0] || null;
+  const referenceYear = getCalendarReferenceYear(dateExamples, activeMonth?.month || null);
+  const firstWeekday = activeMonth
+    ? new Date(referenceYear, activeMonth.month - 1, 1).getDay()
+    : 0;
+  const calendarCells = [
+    ...Array.from({ length: firstWeekday }, (_, index) => ({
+      id: `empty-${index}`,
+      empty: true as const,
+    })),
+    ...days.map((day) => ({
+      id: `day-${day.day}`,
+      empty: false as const,
+      day,
+    })),
+  ];
+
+  return (
+    <div className="lesson-calendar card">
+      <div className="lesson-calendar-head">
+        <div>
+          <h3>{section.title}</h3>
+          {section.description ? <p>{section.description}</p> : null}
+        </div>
+      </div>
+
+      <div className="calendar-layout">
+        <div className="calendar-panel">
+          <div className="calendar-label">Tháng</div>
+          <div className="calendar-month-grid">
+            {months.map((month) => (
+              <button
+                key={month.month}
+                type="button"
+                className={`calendar-chip ${selectedMonth === month.month ? "active" : ""} ${
+                  month.special ? "special" : ""
+                }`}
+                onClick={() => onSelectMonth(month.month)}
+              >
+                <span>{month.text}</span>
+                <small>{month.reading}</small>
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="calendar-panel">
+          <div className="calendar-month-banner">
+            <div className="calendar-month-banner-main">{activeMonth?.text || "一月"}</div>
+            <div className="calendar-month-banner-reading">{activeMonth?.reading || "いちがつ"}</div>
+          </div>
+          <div className="calendar-weekdays">
+            {["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"].map((label) => (
+              <div key={label} className="calendar-weekday">
+                {label}
+              </div>
+            ))}
+          </div>
+          <div className="calendar-day-grid">
+            {calendarCells.map((cell) =>
+              cell.empty ? (
+                <div key={cell.id} className="calendar-day empty" aria-hidden="true" />
+              ) : (
+                <button
+                  key={cell.id}
+                  type="button"
+                  className={`calendar-day ${selectedDay === cell.day.day ? "active" : ""} ${
+                    cell.day.special ? "special" : ""
+                  }`}
+                  onClick={() => onSelectDay(cell.day.day)}
+                >
+                  <span className="calendar-day-number">{cell.day.day}</span>
+                  <small className="calendar-day-reading">{cell.day.reading}</small>
+                </button>
+              ),
+            )}
+          </div>
+        </div>
+      </div>
+
+    </div>
+  );
+}
+
+export default function KanjiMasterApp({
+  items,
+  supplementaryLessons = [],
+}: KanjiMasterAppProps) {
+  const [selectedLevel, setSelectedLevel] = useState<LevelKey>("N5");
+
+  const levelItems = useMemo(
+    () => (items || []).filter((item) => getItemLevel(item) === selectedLevel),
+    [items, selectedLevel],
+  );
+
+  const topicGroups = useMemo(
+    () =>
+      levelItems.reduce<TopicGroup[]>((groups, item) => {
+        const topic = String(item.topic || "").trim();
+        if (!topic) return groups;
+
+        const existing = groups.find((group) => group.key === topic);
+        if (existing) {
+          existing.items.push(item);
+          return groups;
+        }
+
+        groups.push({
+          key: topic,
+          items: [item],
+          ...getTopicMeta(topic),
+        });
+        return groups;
+      }, []),
+    [levelItems],
+  );
+
+  const [selectedTopicKey, setSelectedTopicKey] = useState<string>(
+    topicGroups[0]?.key || "",
+  );
+
+  const selectedTopic = useMemo(
+    () =>
+      topicGroups.find((group) => group.key === selectedTopicKey) ||
+      topicGroups[0] ||
+      null,
+    [selectedTopicKey, topicGroups],
+  );
+
+  const topicItems = selectedTopic?.items || [];
+  const topicLessons = useMemo(
+    () =>
+      supplementaryLessons.flatMap<LessonEntry>((lesson) => {
+        const topic = String(lesson.topic || "").trim();
+        if (topic !== (selectedTopic?.key || "")) return [];
+
+        return (lesson.sections || []).map((section) => ({
+          id: `${lesson.id}:${section.id}`,
+          topic,
+          title: section.title || lesson.title,
+          description: section.description || lesson.description,
+          section,
+          examples: lesson.examples || [],
+          exercises: lesson.exercises || [],
+        }));
+      }),
+    [selectedTopic?.key, supplementaryLessons],
+  );
+
+  const practiceQuestions = useMemo(
+    () => buildPracticeQuestions(topicItems),
+    [topicItems],
+  );
+
+  const [activePage, setActivePage] = useState<ActivePage>("dashboard");
+  const [topicTab, setTopicTab] = useState<TopicTab>("kanji");
+  const [currentKanji, setCurrentKanji] = useState<KanjiItem | null>(topicItems[0] || null);
+  const [practiceScopeKanji, setPracticeScopeKanji] = useState<KanjiItem | null>(null);
+  const [practiceMode, setPracticeMode] = useState<PracticeMode>("sequential");
+  const [practiceSequence, setPracticeSequence] = useState<PracticeQuestion[]>([]);
+  const [practicePointer, setPracticePointer] = useState<number>(0);
+  const [activePracticeQuestion, setActivePracticeQuestion] = useState<PracticeQuestion | null>(null);
+  const [duoAnswered, setDuoAnswered] = useState<boolean>(false);
+  const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
+  const [choiceOrder, setChoiceOrder] = useState<string[]>([]);
+  const [selectedLessonId, setSelectedLessonId] = useState<string>("");
+  const [selectedCalendarMonth, setSelectedCalendarMonth] = useState<number | null>(null);
+  const [selectedCalendarDay, setSelectedCalendarDay] = useState<number | null>(null);
+
+  useEffect(() => {
+    if (!selectedTopicKey && topicGroups[0]?.key) {
+      setSelectedTopicKey(topicGroups[0].key);
+    }
+  }, [selectedTopicKey, topicGroups]);
+
+  useEffect(() => {
+    if (!topicItems.length) {
+      setCurrentKanji(null);
+      return;
+    }
+
+    if (!currentKanji || !topicItems.some((item) => item.kanji === currentKanji.kanji)) {
+      setCurrentKanji(topicItems[0]);
+    }
+  }, [currentKanji, topicItems]);
+
+  useEffect(() => {
+    if (
+      practiceScopeKanji &&
+      !topicItems.some((item) => item.kanji === practiceScopeKanji.kanji)
+    ) {
+      setPracticeScopeKanji(null);
+    }
+  }, [practiceScopeKanji, topicItems]);
+
+  useEffect(() => {
+    if (!topicLessons.length) {
+      setSelectedLessonId("");
+      return;
+    }
+
+    if (!selectedLessonId || !topicLessons.some((lesson) => lesson.id === selectedLessonId)) {
+      setSelectedLessonId(topicLessons[0].id);
+    }
+  }, [selectedLessonId, topicLessons]);
+
+  const selectedLesson =
+    topicLessons.find((lesson) => lesson.id === selectedLessonId) || topicLessons[0] || null;
+
+  const selectedCalendarSection =
+    selectedLesson?.section.content_kind === "calendar" ? selectedLesson.section : null;
+
+  useEffect(() => {
+    const months = selectedCalendarSection?.calendar?.month_labels || [];
+    const days = selectedCalendarSection?.calendar?.day_readings || [];
+    setSelectedCalendarMonth(months[0]?.month || null);
+    setSelectedCalendarDay(days[0]?.day || null);
+  }, [selectedCalendarSection?.id]);
+
+  useEffect(() => {
+    const onClick = (e: MouseEvent) => {
+      const target = e.target as HTMLElement | null;
+      const word = target?.closest(".kanji-word") as HTMLElement | null;
+      if (!word) return;
+      word.classList.toggle("show-furigana");
+    };
+
+    document.addEventListener("click", onClick);
+    return () => document.removeEventListener("click", onClick);
+  }, []);
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, [activePage]);
+
+  useEffect(() => {
+    if (!practiceSequence.length) return;
+    const nextQuestion = practiceSequence[practicePointer] || practiceSequence[0] || null;
+    if (nextQuestion) {
+      setActivePracticeQuestion(nextQuestion);
+      setSelectedAnswer(null);
+      setDuoAnswered(false);
+      setChoiceOrder(shuffle(nextQuestion.answers));
+    }
+  }, [practicePointer, practiceSequence]);
+
+  useEffect(() => {
+    if (activePage !== "quiz") return;
+    const initial = makeInitialQuestion(
+      practiceQuestions,
+      practiceScopeKanji,
+      practiceMode,
+    );
+
+    if (!initial) {
+      setActivePracticeQuestion(null);
+      setChoiceOrder([]);
+      setSelectedAnswer(null);
+      setDuoAnswered(false);
+      return;
+    }
+
+    setActivePracticeQuestion(initial);
+    setSelectedAnswer(null);
+    setDuoAnswered(false);
+    setChoiceOrder(shuffle(initial.answers));
+  }, [activePage, practiceQuestions, practiceScopeKanji, practiceMode]);
+
+  const countLabel = `${topicItems.length} chữ`;
+  const selectedLevelMeta =
+    JLPT_LEVELS.find((level) => level.key === selectedLevel) || JLPT_LEVELS[0];
+
+  function chooseLevel(level: LevelKey) {
+    setSelectedLevel(level);
+    setSelectedTopicKey("");
+    setCurrentKanji(null);
+    setPracticeScopeKanji(null);
+    setPracticeSequence([]);
+    setPracticePointer(0);
+    setTopicTab("kanji");
+    setActivePage("dashboard");
+  }
+
+  function openTopic(topicKey: string) {
+    const nextTopic =
+      topicGroups.find((group) => group.key === topicKey) || topicGroups[0] || null;
+    if (!nextTopic) return;
+
+    setSelectedTopicKey(nextTopic.key);
+    setCurrentKanji(nextTopic.items[0] || null);
+    setPracticeScopeKanji(null);
+    setPracticeSequence([]);
+    setPracticePointer(0);
+    setTopicTab("kanji");
+    setSelectedLessonId("");
+    setActivePage("topic");
+  }
+
+  function openLesson(lessonId: string) {
+    const nextLesson =
+      topicLessons.find((lesson) => lesson.id === lessonId) || topicLessons[0] || null;
+    if (!nextLesson) return;
+    setSelectedLessonId(nextLesson.id);
+    setActivePage("passage");
+  }
+
+  function renderLessonContent(lesson: LessonEntry | null) {
+    if (!lesson) return null;
+
+    return (
+      <>
+        {lesson.section.content_kind === "calendar" ? (
+          <CalendarLesson
+            section={lesson.section}
+            selectedMonth={selectedCalendarMonth}
+            selectedDay={selectedCalendarDay}
+            onSelectMonth={setSelectedCalendarMonth}
+            onSelectDay={setSelectedCalendarDay}
+          />
+        ) : (
+          <div className="panel lesson-panel">
+            <div className="section-head" style={{ marginTop: 0 }}>
+              <h2>{lesson.section.title}</h2>
+              {lesson.section.description ? <span>{lesson.section.description}</span> : null}
+            </div>
+            <div className="lesson-item-list">
+              {(lesson.section.items || []).map((item, index) => (
+                <div key={`${lesson.section.id}-${index}`} className="lesson-item">
+                  <div className="lesson-item-main">
+                    <div className="lesson-item-text">{item.text}</div>
+                    {item.reading?.length ? (
+                      <div className="lesson-item-reading">{item.reading.join("・")}</div>
+                    ) : null}
+                  </div>
+                  {item.note_vi ? <div className="lesson-item-note">{item.note_vi}</div> : null}
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {lesson.examples.length ? (
+          <div className="examples-section card">
+            <div className="section-head" style={{ marginTop: 0 }}>
+              <h2>Ví dụ</h2>
+              <span>Ôn theo ngữ cảnh</span>
+            </div>
+            <div className="example-list">
+              {lesson.examples.map((example, index) => (
+                <div key={`${example.sentence}-${index}`} className="example">
+                  <div
+                    className="jp"
+                    dangerouslySetInnerHTML={{
+                      __html: formatFurigana(example.sentence),
+                    }}
+                  />
+                  <div className="vi">
+                    <b>Tiếng Việt:</b> {example.meaning_vi || ""}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        ) : null}
+
+        <div className="panel quiz">
+          <div className="question" style={{ fontSize: 20 }}>
+            {lesson.section.content_kind === "calendar"
+              ? "Chọn tháng và ngày trên lịch để xem cách đọc tương ứng."
+              : "Ôn lại các cách diễn đạt thường dùng trong bài bổ sung này."}
+          </div>
+          <div className="actionbar">
+            <button className="btn primary" onClick={startRandomPractice}>
+              Luyện tập chủ đề này
+            </button>
+          </div>
+        </div>
+      </>
+    );
+  }
+
+  function openPage(id: ActivePage) {
+    if (id === "detail" && !currentKanji && topicItems[0]) {
+      setCurrentKanji(topicItems[0]);
+    }
+
+    setActivePage(id);
+  }
+
+  function selectKanji(index: number) {
+    const item = topicItems[index] || topicItems[0];
+    if (!item) return;
+    setCurrentKanji(item);
+    openPage("detail");
+  }
+
+  function switchTopicTab(tab: TopicTab) {
+    setTopicTab(tab);
+  }
+
+  function preparePracticeSequence(
+    nextScope = practiceScopeKanji,
+    nextMode = practiceMode,
+  ): PracticeQuestion[] {
+    const pool = getDefaultQuestionPool(practiceQuestions, nextScope);
+    const sequence = nextScope ? (nextMode === "shuffle" ? shuffle(pool) : [...pool]) : [];
+    setPracticeSequence(sequence);
+    setPracticePointer(0);
+    return sequence;
+  }
+
+  function renderPracticeQuestion(question: PracticeQuestion) {
+    setActivePracticeQuestion(question);
+    setDuoAnswered(false);
+    setSelectedAnswer(null);
+    setChoiceOrder(shuffle(question.answers));
+  }
+
+  function loadRandomQuiz(
+    nextScope = practiceScopeKanji,
+    nextMode = practiceMode,
+  ) {
+    const pool = getDefaultQuestionPool(practiceQuestions, nextScope);
+
+    if (!pool.length) {
+      setActivePracticeQuestion(null);
+      setChoiceOrder([]);
+      setSelectedAnswer(null);
+      setDuoAnswered(false);
+      return;
+    }
+
+    if (nextScope) {
+      const sequence = preparePracticeSequence(nextScope, nextMode);
+      renderPracticeQuestion(sequence[0] || pool[0]);
+      return;
+    }
+
+    renderPracticeQuestion(pool[Math.floor(Math.random() * pool.length)]);
+  }
+
+  function startRandomPractice() {
+    setPracticeScopeKanji(null);
+    setPracticeMode("sequential");
+    setPracticeSequence([]);
+    setPracticePointer(0);
+    openPage("quiz");
+  }
+
+  function startKanjiPractice() {
+    setPracticeScopeKanji(currentKanji || topicItems[0] || null);
+    setPracticeMode("sequential");
+    setPracticeSequence([]);
+    setPracticePointer(0);
+    openPage("quiz");
+  }
+
+  function onSetPracticeMode(mode: PracticeMode) {
+    if (mode !== practiceMode) setPracticeMode(mode);
+    setPracticeSequence([]);
+    setPracticePointer(0);
+  }
+
+  function chooseDuo(answer: string) {
+    if (duoAnswered || !activePracticeQuestion) return;
+
+    setSelectedAnswer(answer);
+    setDuoAnswered(true);
+  }
+
+  function nextDuo() {
+    if (practiceScopeKanji) {
+      const sequence = practiceSequence.length
+        ? practiceSequence
+        : preparePracticeSequence();
+
+      if (!sequence.length) return;
+
+      const nextPointer = (practicePointer + 1) % sequence.length;
+      setPracticePointer(nextPointer);
+      const nextQuestion = sequence[nextPointer] || sequence[0];
+      if (nextQuestion) renderPracticeQuestion(nextQuestion);
+      return;
+    }
+
+    loadRandomQuiz();
+  }
+
+  function getFeedback(): { ok: boolean; html: string } | null {
+    if (!duoAnswered || !activePracticeQuestion || !selectedAnswer) return null;
+
+    const ok = selectedAnswer === activePracticeQuestion.correct;
+    const answer = formatFurigana(
+      activePracticeQuestion.answerDisplay || activePracticeQuestion.correct,
+      true,
+    );
+
+    return {
+      ok,
+      html: ok
+        ? `Chính xác! ${answer}.`
+        : `Chưa đúng. Đáp án đúng là ${answer}.`,
+    };
+  }
+
+  const feedback = getFeedback();
+
+  const showQuizModeControls = Boolean(practiceScopeKanji);
+
+  const currentExamples = currentKanji?.examples || [];
+
+  return (
+    <div className="app">
+      <aside className="side">
+        <div className="brand">✦ Kanji Master</div>
+        <div className="nav">
+          <button
+            className={activePage === "dashboard" ? "active" : ""}
+            data-go="dashboard"
+            onClick={() => openPage("dashboard")}
+          >
+            ⌂ Học tập
+          </button>
+          <div className="sidebar-levels" aria-label="Chọn cấp độ JLPT">
+            {JLPT_LEVELS.map((level) => (
+              <button
+                key={level.key}
+                type="button"
+                className={`sidebar-level ${selectedLevel === level.key ? "active" : ""}`}
+                onClick={() => chooseLevel(level.key)}
+              >
+                <span className="sidebar-level-key">{level.key}</span>
+              </button>
+            ))}
+          </div>
+          <button
+            className={activePage === "news" ? "active" : ""}
+            data-go="news"
+            onClick={() => openPage("news")}
+          >
+            ▤ Tin tức
+          </button>
+        </div>
+      </aside>
+
+      <main className="main">
+        <header>
+          <div>
+            <div className="brand-mini">✦ Kanji Master</div>
+          </div>
+        </header>
+
+        <div className="content">
+          {activePage === "dashboard" ? (
+            <section className="page active">
+              <h1 className="title">Học Kanji theo JLPT</h1>
+              <p className="sub">
+                Chọn cấp độ và học Kanji theo từng chủ đề, bài bổ sung và bài tập.
+              </p>
+
+              <div className="section-head">
+                <h2>{`Chủ đề ${selectedLevel}`}</h2>
+                <span>Chọn chủ đề</span>
+              </div>
+              <div className="topics">
+                {topicGroups.length ? (
+                  topicGroups.map((topic) => (
+                    <div
+                      key={topic.key}
+                      className="topic"
+                      onClick={() => openTopic(topic.key)}
+                    >
+                      <div className="icon">{topic.icon}</div>
+                      <h3>{topic.title}</h3>
+                      <p>{topic.description}</p>
+                      <div className="topic-meta">
+                        <span>{`${topic.items.length} chữ`}</span>
+                        <span>Có dữ liệu</span>
+                      </div>
+                    </div>
+                  ))
+                ) : (
+                  <div className="topic">
+                    <div className="icon">∅</div>
+                    <h3>{selectedLevel}</h3>
+                    <p>Chưa có chủ đề nào có dữ liệu ở cấp độ này.</p>
+                    <div className="topic-meta">
+                      <span>0 chữ</span>
+                      <span>Chưa có dữ liệu</span>
+                    </div>
+                  </div>
+                )}
+              </div>
+            </section>
+          ) : null}
+
+          {activePage === "topic" ? (
+            <section className="page active">
+              <div className="back-row detail-header">
+                <button className="btn" onClick={() => openPage("dashboard")}>
+                  ← Quay lại
+                </button>
+                <h1 className="title detail-title">{`${selectedLevel} · ${selectedTopic?.title || "Chủ đề"}`}</h1>
+              </div>
+              <p className="sub page-sub-center">
+                {selectedTopic?.description || "Học Kanji theo chủ đề đang có dữ liệu."}
+              </p>
+
+              <div className="topic-tabs" role="tablist" aria-label="Nội dung học chủ đề">
+                <button
+                  className={`topic-tab ${topicTab === "kanji" ? "active" : ""}`}
+                  role="tab"
+                  aria-selected={topicTab === "kanji"}
+                  aria-controls="tab-kanji"
+                  onClick={() => switchTopicTab("kanji")}
+                >
+                  Danh sách Kanji
+                </button>
+                <button
+                  className={`topic-tab ${topicTab === "lessons" ? "active" : ""}`}
+                  role="tab"
+                  aria-selected={topicTab === "lessons"}
+                  aria-controls="tab-lessons"
+                  onClick={() => switchTopicTab("lessons")}
+                >
+                  Bài bổ sung
+                </button>
+                <button className="topic-tab" role="tab" onClick={startRandomPractice}>
+                  Bài tập
+                </button>
+              </div>
+
+              <div
+                id="tab-kanji"
+                className={`topic-section ${topicTab === "kanji" ? "active" : ""}`}
+                role="tabpanel"
+              >
+                <div className="section-head" style={{ marginTop: 2 }}>
+                  <h2>Kanji trong chủ đề này</h2>
+                  <span>{countLabel}</span>
+                </div>
+                <div className="kanji-list">
+                  {topicItems.map((item, index) => (
+                    <button
+                      key={`${item.kanji}-${index}`}
+                      className="kanji-card"
+                      type="button"
+                      onClick={() => selectKanji(index)}
+                    >
+                      <span className="k">{item.kanji}</span>
+                      <span>{readings(item)}</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div
+                id="tab-lessons"
+                className={`topic-section ${topicTab === "lessons" ? "active" : ""}`}
+                role="tabpanel"
+              >
+                {topicLessons.length ? (
+                  topicLessons.map((lesson) => (
+                    <div
+                      key={lesson.id}
+                      className="resource"
+                      onClick={() => setSelectedLessonId(lesson.id)}
+                    >
+                      <div className="resource-main">
+                        <div className="resource-icon">
+                          {lesson.section.content_kind === "calendar" ? "📅" : "＋"}
+                        </div>
+                        <div>
+                          <h4>{lesson.title}</h4>
+                          <p>{lesson.description || "Bài bổ sung theo chủ đề."}</p>
+                        </div>
+                      </div>
+                      <span>›</span>
+                    </div>
+                  ))
+                ) : (
+                  <div className="resource">
+                    <div className="resource-main">
+                      <div className="resource-icon">∅</div>
+                      <div>
+                        <h4>Chưa có bài bổ sung</h4>
+                        <p>Chủ đề này hiện chưa có dữ liệu bài bổ sung.</p>
+                      </div>
+                    </div>
+                  </div>
+                )}
+
+                {selectedLesson ? renderLessonContent(selectedLesson) : null}
+              </div>
+            </section>
+          ) : null}
+
+          {activePage === "detail" ? (
+            <section className="page active">
+              <div className="back-row detail-header">
+                <button className="btn" onClick={() => openPage("topic")}>
+                  ← Quay lại
+                </button>
+                <h1 className="title detail-title">Chi tiết Kanji</h1>
+              </div>
+              <div className="kanji-detail-panel card">
+                <div className="kanji-hero">
+                  <div className="kanji-hero-top">
+                    <div className="kanji-badge">Hán tự</div>
+                    <div className="kanji-badges">
+                      <span className="tag">{selectedLevelMeta.key}</span>
+                      <span className="tag">{selectedTopic?.title || "Chủ đề"}</span>
+                    </div>
+                  </div>
+                  <div className="kanji-hero-main">
+                    <div className="kanji-hero-glyph">{currentKanji?.kanji || "日"}</div>
+                  </div>
+                </div>
+
+                <div className="kanji-detail-content">
+                  <div className="meta-inline">
+                    <div className="meta-pair">
+                      <span className="meta-key">JLPT</span>
+                      <span className="meta-value">{selectedLevelMeta.key}</span>
+                    </div>
+                    <div className="meta-pair">
+                      <span className="meta-key">Hán Việt</span>
+                      <span className="meta-value">{currentKanji?.han_viet || "ー"}</span>
+                    </div>
+                  </div>
+
+                  <div className="detail-reading-list">
+                    <div className="reading-stack">
+                      <div className="reading-section">
+                        <div className="info-label">Kunyomi</div>
+                        <div className="reading-list">
+                          {currentKanji?.kun_reading?.length ? (
+                            currentKanji.kun_reading.map((reading) => (
+                              <span key={reading} className="reading-pill kunyomi">
+                                {reading}
+                              </span>
+                            ))
+                          ) : (
+                            <span className="muted-line">ー</span>
+                          )}
+                        </div>
+                      </div>
+
+                      <div className="reading-section">
+                        <div className="info-label">Onyomi</div>
+                        <div className="reading-list">
+                          {currentKanji?.on_reading?.length ? (
+                            currentKanji.on_reading.map((reading) => (
+                              <span key={reading} className="reading-pill onyomi">
+                                {reading}
+                              </span>
+                            ))
+                          ) : (
+                            <span className="muted-line">ー</span>
+                          )}
+                        </div>
+                      </div>
+                    </div>
+
+                    <div className="reading-section stroke-reading-section">
+                      <KanjiStrokeAnimator kanji={currentKanji?.kanji || ""} />
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+              <div className="actionbar">
+                <button className="btn primary" onClick={startKanjiPractice}>
+                  Luyện tập Kanji này
+                </button>
+              </div>
+
+              <div className="examples-section card">
+                <div className="section-head" style={{ marginTop: 0 }}>
+                  <h2>Ví dụ</h2>
+                  <span>Học theo ngữ cảnh</span>
+                </div>
+                <div className="example-list">
+                  {currentExamples.map((example, index) => (
+                    <div key={`${example.sentence}-${index}`} className="example">
+                      <div className="example-head">
+                        <div
+                          className="jp"
+                          dangerouslySetInnerHTML={{
+                            __html: formatFurigana(example.sentence),
+                          }}
+                        />
+                      </div>
+                      <div className="vi">
+                        <b>Tiếng Việt:</b> {example.meaning_vi || ""}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </section>
+          ) : null}
+
+          {activePage === "quiz" ? (
+            <section className="page active">
+              <div className="back-row detail-header">
+                <button className="btn" onClick={() => openPage("topic")}>
+                  ← Quay lại
+                </button>
+                <h1 className="title detail-title">Bài luyện tập</h1>
+              </div>
+
+              {showQuizModeControls ? (
+                <div style={{ display: "flex", gap: 8, marginBottom: 12, flexWrap: "wrap" }}>
+                  <button
+                    className={`btn ${practiceMode === "sequential" ? "primary" : ""}`}
+                    id="modeSequential"
+                    onClick={() => onSetPracticeMode("sequential")}
+                  >
+                    Lần lượt
+                  </button>
+                  <button
+                    className={`btn ${practiceMode === "shuffle" ? "primary" : ""}`}
+                    id="modeShuffle"
+                    onClick={() => onSetPracticeMode("shuffle")}
+                  >
+                    Ngẫu nhiên
+                  </button>
+                </div>
+              ) : null}
+
+              <div className="duo-shell">
+                <div className="duo-card">
+                  <div
+                    className="duo-word"
+                    dangerouslySetInnerHTML={{
+                      __html: activePracticeQuestion?.wordHtml || "",
+                    }}
+                  />
+                  <div className="duo-list">
+                    {choiceOrder.map((answer) => {
+                      const isSelected = selectedAnswer === answer;
+                      const isCorrect = duoAnswered && answer === activePracticeQuestion?.correct;
+                      const isWrong =
+                        duoAnswered && isSelected && answer !== activePracticeQuestion?.correct;
+
+                      return (
+                        <button
+                          key={answer}
+                          className={`duo-choice ${isSelected ? "selected" : ""} ${isCorrect ? "correct" : ""} ${isWrong ? "wrong" : ""}`}
+                          onClick={() => chooseDuo(answer)}
+                          dangerouslySetInnerHTML={{
+                            __html: formatFurigana(answer, true),
+                          }}
+                          disabled={duoAnswered}
+                        />
+                      );
+                    })}
+                  </div>
+
+                  {feedback ? (
+                    <div
+                      id="duoFeedback"
+                      className={`duo-feedback ${feedback.ok ? "ok" : "no"}`}
+                      dangerouslySetInnerHTML={{ __html: feedback.html }}
+                    />
+                  ) : (
+                    <div id="duoFeedback" className="duo-feedback" />
+                  )}
+
+                  <div className="duo-actions">
+                    <button className="btn primary" id="duoNext" onClick={nextDuo}>
+                      Câu tiếp theo
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </section>
+          ) : null}
+
+          {activePage === "passage" ? (
+            <section className="page active">
+              <div className="back-row">
+                <button className="btn" onClick={() => openPage("topic")}>
+                  ← Quay lại
+                </button>
+              </div>
+              <h1 className="title">{selectedLesson?.title || "Bài bổ sung"}</h1>
+              <p className="sub">
+                {selectedLesson?.description || "Ôn lại nội dung bổ sung theo chủ đề."}
+              </p>
+              {renderLessonContent(selectedLesson)}
+            </section>
+          ) : null}
+
+          {activePage === "news" ? (
+            <section className="page active">
+              <div className="back-row">
+                <button className="btn" onClick={() => openPage("dashboard")}>
+                  ← Quay lại
+                </button>
+              </div>
+              <h1 className="title">Học Kanji qua tin tức</h1>
+              <p className="sub">
+                Ngoài các cấp độ JLPT, học những Kanji thực tế qua các tin tức dễ đọc.
+              </p>
+              <div className="panel">
+                <div style={{ fontWeight: 800 }}>Tin tức dễ đọc hôm nay</div>
+                <div style={{ color: "#777", marginTop: 6 }}>2026/08/27</div>
+                <div className="question" style={{ fontSize: 20, marginTop: 18 }}>
+                  <ruby className="kanji-word">
+                    日本<rt>にほん</rt>
+                  </ruby>
+                  では、
+                  <ruby className="kanji-word">
+                    新しい<rt>あたらしい</rt>
+                  </ruby>
+                  サービスが始まりました。多くの
+                  <ruby className="kanji-word">
+                    人<rt>ひと</rt>
+                  </ruby>
+                  が利用しています。
+                </div>
+                <button className="btn primary" onClick={startRandomPractice}>
+                  Luyện tập với đoạn văn này
+                </button>
+              </div>
+            </section>
+          ) : null}
+        </div>
+      </main>
+
+      <nav className="mobile-nav">
+        <button
+          className={activePage === "dashboard" ? "active" : ""}
+          data-go="dashboard"
+          onClick={() => openPage("dashboard")}
+        >
+          ⌂<br />
+          <small>Học</small>
+        </button>
+        <button
+          className={activePage === "news" ? "active" : ""}
+          data-go="news"
+          onClick={() => openPage("news")}
+        >
+          ▤<br />
+          <small>Tin tức</small>
+        </button>
+      </nav>
+    </div>
+  );
+}

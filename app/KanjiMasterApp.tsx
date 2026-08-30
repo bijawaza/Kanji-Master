@@ -1377,7 +1377,8 @@ export default function KanjiMasterApp({
                             src={topic.thumbnail}
                             alt=""
                             className="topic-thumbnail"
-                            sizes="96px"
+                            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
+                            quality={90}
                           />
                         ) : (
                           topic.icon

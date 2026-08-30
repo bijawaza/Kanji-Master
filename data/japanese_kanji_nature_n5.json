@@ -1,0 +1,4881 @@
+{
+  "version": "1.0",
+  "language": "ja",
+  "content_type": "kanji",
+  "items": [
+    {
+      "kanji": "山",
+      "han_viet": "Sơn",
+      "kun_reading": [
+        "やま"
+      ],
+      "on_reading": [
+        "サン",
+        "ザン"
+      ],
+      "topic": "しぜん",
+      "examples": [
+        {
+          "sentence": "あの 山（やま）は とても 高 いです。",
+          "meaning_vi": "Ngọn núi kia rất cao.",
+          "vocabulary": [
+            "山（やま）= núi"
+          ]
+        },
+        {
+          "sentence": "日曜日 に 山登り（やまのぼり）をします。",
+          "meaning_vi": "Chủ nhật tôi đi leo núi.",
+          "vocabulary": [
+            "山登り（やまのぼり）= leo núi"
+          ]
+        },
+        {
+          "sentence": "富士山（ふじさん）は 日本 で 一番 高 い 山 です。",
+          "meaning_vi": "Núi Phú Sĩ là ngọn núi cao nhất Nhật Bản.",
+          "vocabulary": [
+            "富士山（ふじさん）= núi Phú Sĩ"
+          ]
+        },
+        {
+          "sentence": "日本 には 火山（かざん）が たくさん あります。",
+          "meaning_vi": "Ở Nhật Bản có nhiều núi lửa.",
+          "vocabulary": [
+            "火山（かざん）= núi lửa"
+          ]
+        },
+        {
+          "sentence": "山道（やまみち）を ゆっくり 歩 きます。",
+          "meaning_vi": "Tôi đi bộ chậm rãi trên đường núi.",
+          "vocabulary": [
+            "山道（やまみち）= đường núi"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 山",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "やま"
+                },
+                {
+                  "id": "b",
+                  "text": "さん"
+                },
+                {
+                  "id": "c",
+                  "text": "ざん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 山登り",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "さんのぼり"
+                },
+                {
+                  "id": "b",
+                  "text": "やまのぼり"
+                },
+                {
+                  "id": "c",
+                  "text": "ざんのぼり"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 富士山",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ふじやま"
+                },
+                {
+                  "id": "b",
+                  "text": "ふじざん"
+                },
+                {
+                  "id": "c",
+                  "text": "ふじさん"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 火山",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かざん"
+                },
+                {
+                  "id": "b",
+                  "text": "かさん"
+                },
+                {
+                  "id": "c",
+                  "text": "ひやま"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 山道",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "さんみち"
+                },
+                {
+                  "id": "b",
+                  "text": "やまみち"
+                },
+                {
+                  "id": "c",
+                  "text": "ざんどう"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 山（さん）は とても 高 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 山（やま）は とても 高 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 山（ざん）は とても 高 いです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日曜日 に 山登り（やまのぼり）をします。"
+                },
+                {
+                  "id": "B",
+                  "text": "日曜日 に 山登り（さんのぼり）をします。"
+                },
+                {
+                  "id": "C",
+                  "text": "日曜日 に 山登り（ざんのぼり）をします。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "富士山（ふじざん）は 日本 で 一番 高 い 山 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "富士山（ふじやま）は 日本 で 一番 高 い 山 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "富士山（ふじさん）は 日本 で 一番 高 い 山 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本 には 火山（かさん）が たくさん あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本 には 火山（かざん）が たくさん あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本 には 火山（ひやま）が たくさん あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "山道（やまみち）を ゆっくり 歩 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "山道（さんみち）を ゆっくり 歩 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "山道（ざんみち）を ゆっくり 歩 きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "山（ざん）に 雪 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "山（さん）に 雪 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "山（やま）に 雪 が あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "友達 と 山登り（さんのぼり）に 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "友達 と 山登り（やまのぼり）に 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "友達 と 山登り（ざんのぼり）に 行 きました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "富士山（ふじさん）の 写真 を 撮 りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "富士山（ふじざん）の 写真 を 撮 りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "富士山（ふじやま）の 写真 を 撮 りました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 火山（かざん）は 有名 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 火山（かさん）は 有名 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 火山（ひやま）は 有名 です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 山道（さんみち）は 長 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 山道（ざんみち）は 長 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 山道（やまみち）は 長 いです。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "川",
+      "han_viet": "Xuyên",
+      "kun_reading": [
+        "かわ",
+        "(-がわ)"
+      ],
+      "on_reading": [
+        "セン"
+      ],
+      "topic": "しぜん",
+      "examples": [
+        {
+          "sentence": "この 川（かわ）は とても 長 いです。",
+          "meaning_vi": "Con sông này rất dài.",
+          "vocabulary": [
+            "川（かわ）= sông"
+          ]
+        },
+        {
+          "sentence": "川辺（かわべ）を ゆっくり 歩 きます。",
+          "meaning_vi": "Tôi đi bộ thong thả bên bờ sông.",
+          "vocabulary": [
+            "川辺（かわべ）= bờ sông, ven sông"
+          ]
+        },
+        {
+          "sentence": "多摩川（たまがわ）は 東京 を 流 れています。",
+          "meaning_vi": "Sông Tama chảy qua Tokyo.",
+          "vocabulary": [
+            "多摩川（たまがわ）= sông Tama"
+          ]
+        },
+        {
+          "sentence": "この 地域 には 河川（かせん）が 多 いです。",
+          "meaning_vi": "Khu vực này có nhiều sông ngòi.",
+          "vocabulary": [
+            "河川（かせん）= sông ngòi"
+          ]
+        },
+        {
+          "sentence": "川下（かわしも）に 小 さい 村 があります。",
+          "meaning_vi": "Có một ngôi làng nhỏ ở hạ lưu sông.",
+          "vocabulary": [
+            "川下（かわしも）= hạ lưu, phía xuôi dòng"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 川",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かわ"
+                },
+                {
+                  "id": "b",
+                  "text": "がわ"
+                },
+                {
+                  "id": "c",
+                  "text": "せん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 川辺",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "せんべ"
+                },
+                {
+                  "id": "b",
+                  "text": "かわべ"
+                },
+                {
+                  "id": "c",
+                  "text": "がわべ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 多摩川",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たません"
+                },
+                {
+                  "id": "b",
+                  "text": "たまかわ"
+                },
+                {
+                  "id": "c",
+                  "text": "たまがわ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 河川",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かせん"
+                },
+                {
+                  "id": "b",
+                  "text": "かかわ"
+                },
+                {
+                  "id": "c",
+                  "text": "かがわ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 川下",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "せんした"
+                },
+                {
+                  "id": "b",
+                  "text": "かわしも"
+                },
+                {
+                  "id": "c",
+                  "text": "がわした"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 川（せん）は とても 長 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 川（かわ）は とても 長 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 川（がわ）は とても 長 いです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "川辺（かわべ）を ゆっくり 歩 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "川辺（がわべ）を ゆっくり 歩 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "川辺（せんべ）を ゆっくり 歩 きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "多摩川（たまかわ）は 東京 を 流 れています。"
+                },
+                {
+                  "id": "B",
+                  "text": "多摩川（たません）は 東京 を 流 れています。"
+                },
+                {
+                  "id": "C",
+                  "text": "多摩川（たまがわ）は 東京 を 流 れています。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 地域 には 河川（かかわ）が 多 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 地域 には 河川（かせん）が 多 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 地域 には 河川（かがわ）が 多 いです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "川下（かわしも）に 小 さい 村 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "川下（がわしも）に 小 さい 村 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "川下（せんした）に 小 さい 村 があります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "川（がわ）で 魚 を 見 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "川（せん）で 魚 を 見 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "川（かわ）で 魚 を 見 ました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "川辺（せんべ）で 写真 を 撮 りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "川辺（かわべ）で 写真 を 撮 りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "川辺（がわべ）で 写真 を 撮 りました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "多摩川（たまがわ）の 近 くに 住 んでいます。"
+                },
+                {
+                  "id": "B",
+                  "text": "多摩川（たまかわ）の 近 くに 住 んでいます。"
+                },
+                {
+                  "id": "C",
+                  "text": "多摩川（たません）の 近 くに 住 んでいます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本 には 河川（かがわ）が たくさん あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本 には 河川（かかわ）が たくさん あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本 には 河川（かせん）が たくさん あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "川下（せんした）へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "川下（かわしも）へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "川下（がわしも）へ 行 きます。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "田",
+      "han_viet": "Điền",
+      "kun_reading": [
+        "た",
+        "(-だ)"
+      ],
+      "on_reading": [
+        "デン"
+      ],
+      "topic": "しぜん",
+      "examples": [
+        {
+          "sentence": "この 田（た）で 米 を 作 っています。",
+          "meaning_vi": "Người ta đang trồng lúa ở cánh đồng này.",
+          "vocabulary": [
+            "田（た）= ruộng, cánh đồng"
+          ]
+        },
+        {
+          "sentence": "家 の 近 くに 田んぼ（たんぼ）が あります。",
+          "meaning_vi": "Gần nhà có một cánh đồng lúa.",
+          "vocabulary": [
+            "田んぼ（たんぼ）= ruộng lúa"
+          ]
+        },
+        {
+          "sentence": "水田（すいでん）に 水 を 入 れます。",
+          "meaning_vi": "Người ta cho nước vào ruộng lúa.",
+          "vocabulary": [
+            "水田（すいでん）= ruộng lúa nước"
+          ]
+        },
+        {
+          "sentence": "山 の 下 に 棚田（たなだ）が 広 がっています。",
+          "meaning_vi": "Những thửa ruộng bậc thang trải rộng dưới chân núi.",
+          "vocabulary": [
+            "棚田（たなだ）= ruộng bậc thang"
+          ]
+        },
+        {
+          "sentence": "田中（たなか）さんは 私 の 先生 です。",
+          "meaning_vi": "Anh/chị Tanaka là giáo viên của tôi.",
+          "vocabulary": [
+            "田中（たなか）= Tanaka"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 田",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "た"
+                },
+                {
+                  "id": "b",
+                  "text": "だ"
+                },
+                {
+                  "id": "c",
+                  "text": "でん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 田んぼ",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "でんぼ"
+                },
+                {
+                  "id": "b",
+                  "text": "たんぼ"
+                },
+                {
+                  "id": "c",
+                  "text": "だんぼ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 水田",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "すいた"
+                },
+                {
+                  "id": "b",
+                  "text": "すいだ"
+                },
+                {
+                  "id": "c",
+                  "text": "すいでん"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 棚田",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たなだ"
+                },
+                {
+                  "id": "b",
+                  "text": "たなでん"
+                },
+                {
+                  "id": "c",
+                  "text": "たなた"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 田中",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "でんなか"
+                },
+                {
+                  "id": "b",
+                  "text": "たなか"
+                },
+                {
+                  "id": "c",
+                  "text": "だなか"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 田（でん）で 米 を 作 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 田（た）で 米 を 作 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 田（だ）で 米 を 作 っています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "家 の 近 くに 田んぼ（たんぼ）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "家 の 近 くに 田んぼ（でんぼ）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "家 の 近 くに 田んぼ（だんぼ）が あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "水田（すいた）に 水 を 入 れます。"
+                },
+                {
+                  "id": "B",
+                  "text": "水田（すいだ）に 水 を 入 れます。"
+                },
+                {
+                  "id": "C",
+                  "text": "水田（すいでん）に 水 を 入 れます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "山 の 下 に 棚田（たなでん）が 広 がっています。"
+                },
+                {
+                  "id": "B",
+                  "text": "山 の 下 に 棚田（たなだ）が 広 がっています。"
+                },
+                {
+                  "id": "C",
+                  "text": "山 の 下 に 棚田（たなた）が 広 がっています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "田中（たなか）さんは 私 の 先生 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "田中（だなか）さんは 私 の 先生 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "田中（でんなか）さんは 私 の 先生 です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "春 に 田（だ）で 仕事 をします。"
+                },
+                {
+                  "id": "B",
+                  "text": "春 に 田（でん）で 仕事 をします。"
+                },
+                {
+                  "id": "C",
+                  "text": "春 に 田（た）で 仕事 をします。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 田んぼ（でんぼ）は とても 広 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 田んぼ（たんぼ）は とても 広 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 田んぼ（だんぼ）は とても 広 いです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "水田（すいでん）の 近 くに 川 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "水田（すいた）の 近 くに 川 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "水田（すいだ）の 近 くに 川 があります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 山 には 棚田（たなた）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 山 には 棚田（たなでん）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 山 には 棚田（たなだ）が あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "田中（でんなか）さんと 駅 で 会 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "田中（たなか）さんと 駅 で 会 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "田中（だなか）さんと 駅 で 会 いました。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "石",
+      "han_viet": "Thạch",
+      "kun_reading": [
+        "いし"
+      ],
+      "on_reading": [
+        "セキ"
+      ],
+      "topic": "しぜん",
+      "examples": [
+        {
+          "sentence": "川 の 近 くに 大 きい 石（いし）が あります。",
+          "meaning_vi": "Gần sông có một hòn đá lớn.",
+          "vocabulary": [
+            "石（いし）= đá, hòn đá"
+          ]
+        },
+        {
+          "sentence": "この 石（いし）は とても 重 いです。",
+          "meaning_vi": "Hòn đá này rất nặng.",
+          "vocabulary": [
+            "石（いし）= đá, hòn đá"
+          ]
+        },
+        {
+          "sentence": "この 建物 は 石造（せきぞう）です。",
+          "meaning_vi": "Tòa nhà này được xây bằng đá.",
+          "vocabulary": [
+            "石造（せきぞう）= xây bằng đá, kiến trúc bằng đá"
+          ]
+        },
+        {
+          "sentence": "この 指輪 には 宝石（ほうせき）が ついています。",
+          "meaning_vi": "Chiếc nhẫn này có gắn đá quý.",
+          "vocabulary": [
+            "宝石（ほうせき）= đá quý"
+          ]
+        },
+        {
+          "sentence": "庭 に 石橋（いしばし）が あります。",
+          "meaning_vi": "Trong vườn có một cây cầu đá.",
+          "vocabulary": [
+            "石橋（いしばし）= cầu đá"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 石",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いし"
+                },
+                {
+                  "id": "b",
+                  "text": "せき"
+                },
+                {
+                  "id": "c",
+                  "text": "しゃく"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 石造",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いしぞう"
+                },
+                {
+                  "id": "b",
+                  "text": "せきぞう"
+                },
+                {
+                  "id": "c",
+                  "text": "しゃくぞう"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 宝石",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ほういし"
+                },
+                {
+                  "id": "b",
+                  "text": "ほうしゃく"
+                },
+                {
+                  "id": "c",
+                  "text": "ほうせき"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 石橋",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いしばし"
+                },
+                {
+                  "id": "b",
+                  "text": "せきばし"
+                },
+                {
+                  "id": "c",
+                  "text": "いしはし"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 石造り",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いしづくり"
+                },
+                {
+                  "id": "b",
+                  "text": "せきづくり"
+                },
+                {
+                  "id": "c",
+                  "text": "しゃくづくり"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "川 の 近 くに 大 きい 石（せき）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "川 の 近 くに 大 きい 石（いし）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "川 の 近 くに 大 きい 石（しゃく）が あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 石（いし）は とても 重 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 石（せき）は とても 重 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 石（しゃく）は とても 重 いです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 建物 は 石造（いしぞう）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 建物 は 石造（しゃくぞう）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 建物 は 石造（せきぞう）です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 指輪 には 宝石（ほういし）が ついています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 指輪 には 宝石（ほうせき）が ついています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 指輪 には 宝石（ほうしゃく）が ついています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "庭 に 石橋（いしばし）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "庭 に 石橋（せきばし）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "庭 に 石橋（いしはし）が あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "道 に 石（せき）が たくさん あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "道 に 石（しゃく）が たくさん あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "道 に 石（いし）が たくさん あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 家 は 石造り（せきづくり）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 家 は 石造り（いしづくり）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 家 は 石造り（しゃくづくり）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "宝石（ほうせき）を 店 で 見 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "宝石（ほういし）を 店 で 見 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "宝石（ほうしゃく）を 店 で 見 ました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "石橋（せきばし）の 下 に 川 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "石橋（いしはし）の 下 に 川 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "石橋（いしばし）の 下 に 川 があります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "小 さい 石（しゃく）を 拾 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "小 さい 石（いし）を 拾 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "小 さい 石（せき）を 拾 いました。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "花",
+      "han_viet": "Hoa",
+      "kun_reading": [
+        "はな"
+      ],
+      "on_reading": [
+        "カ"
+      ],
+      "topic": "しぜん",
+      "examples": [
+        {
+          "sentence": "庭 に きれいな 花（はな）が 咲 いています。",
+          "meaning_vi": "Trong vườn có những bông hoa đẹp đang nở.",
+          "vocabulary": [
+            "花（はな）= hoa"
+          ]
+        },
+        {
+          "sentence": "春 に 花見（はなみ）をします。",
+          "meaning_vi": "Vào mùa xuân, tôi đi ngắm hoa.",
+          "vocabulary": [
+            "花見（はなみ）= ngắm hoa"
+          ]
+        },
+        {
+          "sentence": "夏 に 花火（はなび）を 見 ました。",
+          "meaning_vi": "Vào mùa hè, tôi đã xem pháo hoa.",
+          "vocabulary": [
+            "花火（はなび）= pháo hoa"
+          ]
+        },
+        {
+          "sentence": "母 に 花束（はなたば）を あげました。",
+          "meaning_vi": "Tôi đã tặng mẹ một bó hoa.",
+          "vocabulary": [
+            "花束（はなたば）= bó hoa"
+          ]
+        },
+        {
+          "sentence": "公園 の 花壇（かだん）に 花（はな）が たくさん 咲 いています。",
+          "meaning_vi": "Có rất nhiều hoa đang nở trong bồn hoa ở công viên.",
+          "vocabulary": [
+            "花壇（かだん）= bồn hoa, luống hoa",
+            "花（はな）= hoa"
+          ]
+        },
+        {
+          "sentence": "姉 は 生花（いけばな）を 習 っています。",
+          "meaning_vi": "Chị gái tôi đang học nghệ thuật cắm hoa Nhật Bản.",
+          "vocabulary": [
+            "生花（いけばな）= nghệ thuật cắm hoa Nhật Bản, ikebana"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 花",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はな"
+                },
+                {
+                  "id": "b",
+                  "text": "か"
+                },
+                {
+                  "id": "c",
+                  "text": "ばな"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 花見",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かみ"
+                },
+                {
+                  "id": "b",
+                  "text": "はなみ"
+                },
+                {
+                  "id": "c",
+                  "text": "ばなみ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 花火",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はなび"
+                },
+                {
+                  "id": "b",
+                  "text": "かび"
+                },
+                {
+                  "id": "c",
+                  "text": "はなひ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 花束",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かたば"
+                },
+                {
+                  "id": "b",
+                  "text": "はなたば"
+                },
+                {
+                  "id": "c",
+                  "text": "ばなたば"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "5. 花壇",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はなだん"
+                },
+                {
+                  "id": "b",
+                  "text": "ばなだん"
+                },
+                {
+                  "id": "c",
+                  "text": "かだん"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "庭 に きれいな 花（か）が 咲 いています。"
+                },
+                {
+                  "id": "B",
+                  "text": "庭 に きれいな 花（はな）が 咲 いています。"
+                },
+                {
+                  "id": "C",
+                  "text": "庭 に きれいな 花（ばな）が 咲 いています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "春 に 花見（はなみ）をします。"
+                },
+                {
+                  "id": "B",
+                  "text": "春 に 花見（かみ）をします。"
+                },
+                {
+                  "id": "C",
+                  "text": "春 に 花見（ばなみ）をします。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "夏 に 花火（はなひ）を 見 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "夏 に 花火（かび）を 見 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "夏 に 花火（はなび）を 見 ました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "母 に 花束（かたば）を あげました。"
+                },
+                {
+                  "id": "B",
+                  "text": "母 に 花束（はなたば）を あげました。"
+                },
+                {
+                  "id": "C",
+                  "text": "母 に 花束（ばなたば）を あげました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "公園 に 花壇（かだん）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "公園 に 花壇（はなだん）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "公園 に 花壇（ばなだん）が あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 花（ばな）は 白 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 花（か）は 白 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 花（はな）は 白 いです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "家族 と 花見（かみ）に 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "家族 と 花見（はなみ）に 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "家族 と 花見（ばなみ）に 行 きました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "花壇（はなだん）に 赤 い 花（はな）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "花壇（ばなだん）に 赤 い 花（か）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "花壇（かだん）に 赤 い 花（はな）が あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 9,
+              "question": "花屋 で 生花（　　　）を 買 いました。\nNghĩa: Tôi đã mua hoa tươi ở cửa hàng hoa.",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "せいか"
+                },
+                {
+                  "id": "B",
+                  "text": "いけばな"
+                },
+                {
+                  "id": "C",
+                  "text": "はな"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "姉 は 生花（　　　）を 習 っています。\nNghĩa: Chị gái tôi đang học nghệ thuật cắm hoa.",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "せいか"
+                },
+                {
+                  "id": "B",
+                  "text": "いけばな"
+                },
+                {
+                  "id": "C",
+                  "text": "はな"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "竹",
+      "han_viet": "Trúc",
+      "kun_reading": [
+        "たけ"
+      ],
+      "on_reading": [
+        "チク"
+      ],
+      "topic": "しぜん",
+      "examples": [
+        {
+          "sentence": "庭 に 竹（たけ）が あります。",
+          "meaning_vi": "Trong vườn có cây tre.",
+          "vocabulary": [
+            "竹（たけ）= tre, cây tre"
+          ]
+        },
+        {
+          "sentence": "この 箸 は 竹製（ちくせい）です。",
+          "meaning_vi": "Đôi đũa này được làm bằng tre.",
+          "vocabulary": [
+            "竹製（ちくせい）= làm bằng tre"
+          ]
+        },
+        {
+          "sentence": "山 の 近 くに 竹林（ちくりん）が あります。",
+          "meaning_vi": "Gần núi có một rừng tre.",
+          "vocabulary": [
+            "竹林（ちくりん）= rừng tre"
+          ]
+        },
+        {
+          "sentence": "春 に 竹の子（たけのこ）を 食 べます。",
+          "meaning_vi": "Vào mùa xuân, tôi ăn măng tre.",
+          "vocabulary": [
+            "竹の子（たけのこ）= măng tre"
+          ]
+        },
+        {
+          "sentence": "七夕 に 竹（たけ）を 飾 ります。",
+          "meaning_vi": "Vào lễ Tanabata, người ta trang trí cây tre.",
+          "vocabulary": [
+            "竹（たけ）= tre, cây tre"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 竹",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たけ"
+                },
+                {
+                  "id": "b",
+                  "text": "ちく"
+                },
+                {
+                  "id": "c",
+                  "text": "だけ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 竹製",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たけせい"
+                },
+                {
+                  "id": "b",
+                  "text": "ちくせい"
+                },
+                {
+                  "id": "c",
+                  "text": "だけせい"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 竹林",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ちくりん"
+                },
+                {
+                  "id": "b",
+                  "text": "たけばやし"
+                },
+                {
+                  "id": "c",
+                  "text": "ちくばやし"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 竹の子",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ちくのこ"
+                },
+                {
+                  "id": "b",
+                  "text": "たけのこ"
+                },
+                {
+                  "id": "c",
+                  "text": "だけのこ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "5. 竹製品",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たけせいひん"
+                },
+                {
+                  "id": "b",
+                  "text": "だけせいひん"
+                },
+                {
+                  "id": "c",
+                  "text": "ちくせいひん"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "庭 に 竹（ちく）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "庭 に 竹（たけ）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "庭 に 竹（だけ）が あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 箸 は 竹製（ちくせい）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 箸 は 竹製（たけせい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 箸 は 竹製（だけせい）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "山 の 近 くに 竹林（たけりん）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "山 の 近 くに 竹林（ちくばやし）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "山 の 近 くに 竹林（ちくりん）が あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "春 に 竹の子（ちくのこ）を 食 べます。"
+                },
+                {
+                  "id": "B",
+                  "text": "春 に 竹の子（たけのこ）を 食 べます。"
+                },
+                {
+                  "id": "C",
+                  "text": "春 に 竹の子（だけのこ）を 食 べます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "七夕 に 竹（たけ）を 飾 ります。"
+                },
+                {
+                  "id": "B",
+                  "text": "七夕 に 竹（ちく）を 飾 ります。"
+                },
+                {
+                  "id": "C",
+                  "text": "七夕 に 竹（だけ）を 飾 ります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 竹（だけ）は とても 高 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 竹（ちく）は とても 高 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 竹（たけ）は とても 高 いです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "竹林（ちくりん）を 歩 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "竹林（たけりん）を 歩 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "竹林（ちくばやし）を 歩 きました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "竹製（たけせい）の 箸 を 買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "竹製（ちくせい）の 箸 を 買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "竹製（だけせい）の 箸 を 買 いました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "竹の子（だけのこ）は 春 の 食 べ物 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "竹の子（たけのこ）は 春 の 食 べ物 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "竹の子（ちくのこ）は 春 の 食 べ物 です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 店 では 竹製品（たけせいひん）を 売 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 店 では 竹製品（だけせいひん）を 売 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 店 では 竹製品（ちくせいひん）を 売 っています。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "雨",
+      "han_viet": "Vũ",
+      "kun_reading": [
+        "あめ",
+        "あま"
+      ],
+      "on_reading": [
+        "ウ"
+      ],
+      "topic": "しぜん",
+      "examples": [
+        {
+          "sentence": "今日 は 雨（あめ）が 降 っています。",
+          "meaning_vi": "Hôm nay trời đang mưa.",
+          "vocabulary": [
+            "雨（あめ）= mưa"
+          ]
+        },
+        {
+          "sentence": "昨日 は 大雨（おおあめ）でした。",
+          "meaning_vi": "Hôm qua có mưa lớn.",
+          "vocabulary": [
+            "大雨（おおあめ）= mưa lớn"
+          ]
+        },
+        {
+          "sentence": "雨具（あまぐ）を 持 って 行 きます。",
+          "meaning_vi": "Tôi mang theo đồ đi mưa.",
+          "vocabulary": [
+            "雨具（あまぐ）= đồ đi mưa"
+          ]
+        },
+        {
+          "sentence": "雨水（あまみず）を 集 めて 花 に 使 います。",
+          "meaning_vi": "Tôi thu nước mưa để tưới hoa.",
+          "vocabulary": [
+            "雨水（あまみず）= nước mưa"
+          ]
+        },
+        {
+          "sentence": "この 地域 では 豪雨（ごうう）が 多 いです。",
+          "meaning_vi": "Khu vực này thường có mưa rất lớn.",
+          "vocabulary": [
+            "豪雨（ごうう）= mưa lớn, mưa dữ dội"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 雨",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あめ"
+                },
+                {
+                  "id": "b",
+                  "text": "あま"
+                },
+                {
+                  "id": "c",
+                  "text": "う"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 大雨",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おおあま"
+                },
+                {
+                  "id": "b",
+                  "text": "おおあめ"
+                },
+                {
+                  "id": "c",
+                  "text": "だいう"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 雨具",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あめぐ"
+                },
+                {
+                  "id": "b",
+                  "text": "うぐ"
+                },
+                {
+                  "id": "c",
+                  "text": "あまぐ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 雨水",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あまみず"
+                },
+                {
+                  "id": "b",
+                  "text": "あめみず"
+                },
+                {
+                  "id": "c",
+                  "text": "うすい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 豪雨",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ごうあめ"
+                },
+                {
+                  "id": "b",
+                  "text": "ごうう"
+                },
+                {
+                  "id": "c",
+                  "text": "ごうあま"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 は 雨（あま）が 降 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 は 雨（あめ）が 降 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 は 雨（う）が 降 っています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "昨日 は 大雨（おおあめ）でした。"
+                },
+                {
+                  "id": "B",
+                  "text": "昨日 は 大雨（おおあま）でした。"
+                },
+                {
+                  "id": "C",
+                  "text": "昨日 は 大雨（だいう）でした。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "雨具（あめぐ）を 持 って 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "雨具（うぐ）を 持 って 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "雨具（あまぐ）を 持 って 行 きます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "雨水（あめみず）を 集 めて 花 に 使 います。"
+                },
+                {
+                  "id": "B",
+                  "text": "雨水（あまみず）を 集 めて 花 に 使 います。"
+                },
+                {
+                  "id": "C",
+                  "text": "雨水（うみず）を 集 めて 花 に 使 います。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 地域 では 豪雨（ごうう）が 多 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 地域 では 豪雨（ごうあめ）が 多 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 地域 では 豪雨（ごうあま）が 多 いです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "朝 から 雨（う）が 降 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "朝 から 雨（あま）が 降 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "朝 から 雨（あめ）が 降 っています。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "明日 は 大雨（おおあま）に なりそうです。"
+                },
+                {
+                  "id": "B",
+                  "text": "明日 は 大雨（おおあめ）に なりそうです。"
+                },
+                {
+                  "id": "C",
+                  "text": "明日 は 大雨（だいう）に なりそうです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "雨具（あまぐ）は 玄関 に あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "雨具（あめぐ）は 玄関 に あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "雨具（うぐ）は 玄関 に あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "庭 に 雨水（うみず）が たまっています。"
+                },
+                {
+                  "id": "B",
+                  "text": "庭 に 雨水（あめみず）が たまっています。"
+                },
+                {
+                  "id": "C",
+                  "text": "庭 に 雨水（あまみず）が たまっています。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "昨夜 は 豪雨（ごうあめ）が 続 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "昨夜 は 豪雨（ごうう）が 続 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "昨夜 は 豪雨（ごうあま）が 続 きました。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "林",
+      "han_viet": "Lâm",
+      "kun_reading": [
+        "はやし",
+        "(-ばやし)"
+      ],
+      "on_reading": [
+        "リン"
+      ],
+      "topic": "しぜん",
+      "examples": [
+        {
+          "sentence": "家 の 近 くに 林（はやし）が あります。",
+          "meaning_vi": "Gần nhà có một khu rừng nhỏ.",
+          "vocabulary": [
+            "林（はやし）= rừng nhỏ, lùm cây"
+          ]
+        },
+        {
+          "sentence": "林道（りんどう）を ゆっくり 歩 きます。",
+          "meaning_vi": "Tôi đi bộ chậm rãi trên con đường trong rừng.",
+          "vocabulary": [
+            "林道（りんどう）= đường xuyên rừng, đường rừng"
+          ]
+        },
+        {
+          "sentence": "山 に 竹林（ちくりん）が 広 がっています。",
+          "meaning_vi": "Một rừng tre trải rộng trên núi.",
+          "vocabulary": [
+            "竹林（ちくりん）= rừng tre"
+          ]
+        },
+        {
+          "sentence": "この 地域 には 山林（さんりん）が 多 いです。",
+          "meaning_vi": "Khu vực này có nhiều rừng núi.",
+          "vocabulary": [
+            "山林（さんりん）= rừng núi"
+          ]
+        },
+        {
+          "sentence": "林業（りんぎょう）は 木 を 育 てる 仕事 です。",
+          "meaning_vi": "Lâm nghiệp là công việc trồng và chăm sóc cây.",
+          "vocabulary": [
+            "林業（りんぎょう）= lâm nghiệp"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 林",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はやし"
+                },
+                {
+                  "id": "b",
+                  "text": "りん"
+                },
+                {
+                  "id": "c",
+                  "text": "もり"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 林道",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はやしどう"
+                },
+                {
+                  "id": "b",
+                  "text": "りんどう"
+                },
+                {
+                  "id": "c",
+                  "text": "りんみち"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 竹林",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たけばやし"
+                },
+                {
+                  "id": "b",
+                  "text": "ちくはやし"
+                },
+                {
+                  "id": "c",
+                  "text": "ちくりん"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 山林",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "さんりん"
+                },
+                {
+                  "id": "b",
+                  "text": "やまはやし"
+                },
+                {
+                  "id": "c",
+                  "text": "さんはやし"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 林業",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はやしぎょう"
+                },
+                {
+                  "id": "b",
+                  "text": "りんぎょう"
+                },
+                {
+                  "id": "c",
+                  "text": "りんごう"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "家 の 近 くに 林（りん）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "家 の 近 くに 林（はやし）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "家 の 近 くに 林（もり）が あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "林道（りんどう）を ゆっくり 歩 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "林道（はやしどう）を ゆっくり 歩 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "林道（りんみち）を ゆっくり 歩 きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "山 に 竹林（たけばやし）が 広 がっています。"
+                },
+                {
+                  "id": "B",
+                  "text": "山 に 竹林（ちくはやし）が 広 がっています。"
+                },
+                {
+                  "id": "C",
+                  "text": "山 に 竹林（ちくりん）が 広 がっています。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 地域 には 山林（やまはやし）が 多 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 地域 には 山林（さんりん）が 多 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 地域 には 山林（さんはやし）が 多 いです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "林業（りんぎょう）は 木 を 育 てる 仕事 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "林業（はやしぎょう）は 木 を 育 てる 仕事 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "林業（りんごう）は 木 を 育 てる 仕事 です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "林（もり）の 中 を 歩 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "林（りん）の 中 を 歩 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "林（はやし）の 中 を 歩 きました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 林道（りんみち）は 山 まで 続 いています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 林道（りんどう）は 山 まで 続 いています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 林道（はやしどう）は 山 まで 続 いています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "竹林（ちくりん）で 写真 を 撮 りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "竹林（たけばやし）で 写真 を 撮 りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "竹林（ちくはやし）で 写真 を 撮 りました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "山林（さんはやし）を 守 ることは 大切 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "山林（やまはやし）を 守 ることは 大切 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "山林（さんりん）を 守 ることは 大切 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父 は 林業（りんぎょう）の 仕事 をしています。"
+                },
+                {
+                  "id": "B",
+                  "text": "父 は 林業（はやしぎょう）の 仕事 をしています。"
+                },
+                {
+                  "id": "C",
+                  "text": "父 は 林業（りんごう）の 仕事 をしています。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "森",
+      "han_viet": "Sâm",
+      "kun_reading": [
+        "もり"
+      ],
+      "on_reading": [
+        "シン"
+      ],
+      "topic": "しぜん",
+      "examples": [
+        {
+          "sentence": "この 森（もり）には 動物 が たくさん います。",
+          "meaning_vi": "Trong khu rừng này có rất nhiều động vật.",
+          "vocabulary": [
+            "森（もり）= rừng"
+          ]
+        },
+        {
+          "sentence": "森（もり）の 中 を ゆっくり 歩 きました。",
+          "meaning_vi": "Tôi đã đi bộ chậm rãi trong rừng.",
+          "vocabulary": [
+            "森（もり）= rừng"
+          ]
+        },
+        {
+          "sentence": "日本 は 森林（しんりん）が 多 い 国 です。",
+          "meaning_vi": "Nhật Bản là đất nước có nhiều rừng.",
+          "vocabulary": [
+            "森林（しんりん）= rừng, rừng cây"
+          ]
+        },
+        {
+          "sentence": "森林（しんりん）を 守 ることは 大切 です。",
+          "meaning_vi": "Việc bảo vệ rừng rất quan trọng.",
+          "vocabulary": [
+            "森林（しんりん）= rừng, rừng cây"
+          ]
+        },
+        {
+          "sentence": "森林公園（しんりんこうえん）で 自転車 に 乗 りました。",
+          "meaning_vi": "Tôi đã đi xe đạp trong công viên rừng.",
+          "vocabulary": [
+            "森林公園（しんりんこうえん）= công viên rừng"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 森",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "もり"
+                },
+                {
+                  "id": "b",
+                  "text": "しん"
+                },
+                {
+                  "id": "c",
+                  "text": "りん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 森林",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "もりばやし"
+                },
+                {
+                  "id": "b",
+                  "text": "しんりん"
+                },
+                {
+                  "id": "c",
+                  "text": "しんばやし"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 森林公園",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しんりんこうえん"
+                },
+                {
+                  "id": "b",
+                  "text": "もりこうえん"
+                },
+                {
+                  "id": "c",
+                  "text": "しんこうえん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 森林",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しんばやし"
+                },
+                {
+                  "id": "b",
+                  "text": "もりりん"
+                },
+                {
+                  "id": "c",
+                  "text": "しんりん"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 森",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しん"
+                },
+                {
+                  "id": "b",
+                  "text": "もり"
+                },
+                {
+                  "id": "c",
+                  "text": "はやし"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 森（しん）には 動物 が たくさん います。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 森（もり）には 動物 が たくさん います。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 森（りん）には 動物 が たくさん います。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "森（もり）の 中 を ゆっくり 歩 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "森（しん）の 中 を ゆっくり 歩 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "森（りん）の 中 を ゆっくり 歩 きました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本 は 森林（もりばやし）が 多 い 国 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本 は 森林（しんばやし）が 多 い 国 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本 は 森林（しんりん）が 多 い 国 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "森林（もりりん）を 守 ることは 大切 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "森林（しんりん）を 守 ることは 大切 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "森林（しんばやし）を 守 ることは 大切 です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "森林公園（しんりんこうえん）で 自転車 に 乗 りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "森林公園（もりこうえん）で 自転車 に 乗 りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "森林公園（しんこうえん）で 自転車 に 乗 りました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "朝、森（しん）で 鳥 の 声 を 聞 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "朝、森（りん）で 鳥 の 声 を 聞 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "朝、森（もり）で 鳥 の 声 を 聞 きました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 森林（しんばやし）には 古 い 木 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 森林（しんりん）には 古 い 木 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 森林（もりりん）には 古 い 木 が あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "森（もり）の 近 くに 川 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "森（しん）の 近 くに 川 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "森（りん）の 近 くに 川 があります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "森林公園（もりこうえん）で 花 を 見 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "森林公園（しんこうえん）で 花 を 見 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "森林公園（しんりんこうえん）で 花 を 見 ました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 地域 には 森林（しんりん）が 広 がっています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 地域 には 森林（しんばやし）が 広 がっています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 地域 には 森林（もりばやし）が 広 がっています。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "畑",
+      "han_viet": "",
+      "kun_reading": [
+        "はたけ",
+        "（ばたけ）",
+        "はた"
+      ],
+      "on_reading": [],
+      "topic": "しぜん",
+      "examples": [
+        {
+          "sentence": "家 の 近 くに 畑（はたけ）が あります。",
+          "meaning_vi": "Gần nhà có một cánh đồng.",
+          "vocabulary": [
+            "畑（はたけ）= ruộng, cánh đồng"
+          ]
+        },
+        {
+          "sentence": "畑（はたけ）で 野菜 を 作 っています。",
+          "meaning_vi": "Người ta đang trồng rau ở ngoài ruộng.",
+          "vocabulary": [
+            "畑（はたけ）= ruộng, cánh đồng"
+          ]
+        },
+        {
+          "sentence": "春 に 花畑（はなばたけ）へ 行 きました。",
+          "meaning_vi": "Vào mùa xuân, tôi đã đi đến cánh đồng hoa.",
+          "vocabulary": [
+            "花畑（はなばたけ）= cánh đồng hoa"
+          ]
+        },
+        {
+          "sentence": "この 畑（はたけ）で じゃがいもを 育 てています。",
+          "meaning_vi": "Khoai tây được trồng ở cánh đồng này.",
+          "vocabulary": [
+            "畑（はたけ）= ruộng, cánh đồng"
+          ]
+        },
+        {
+          "sentence": "山 の 下 に 茶畑（ちゃばたけ）が 広 がっています。",
+          "meaning_vi": "Những đồi/cánh đồng chè trải rộng dưới chân núi.",
+          "vocabulary": [
+            "茶畑（ちゃばたけ）= đồi chè, cánh đồng chè"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 畑",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はたけ"
+                },
+                {
+                  "id": "b",
+                  "text": "ばたけ"
+                },
+                {
+                  "id": "c",
+                  "text": "はだけ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 花畑",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はなはたけ"
+                },
+                {
+                  "id": "b",
+                  "text": "はなばたけ"
+                },
+                {
+                  "id": "c",
+                  "text": "はなだけ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 茶畑",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ちゃばたけ"
+                },
+                {
+                  "id": "b",
+                  "text": "ちゃはたけ"
+                },
+                {
+                  "id": "c",
+                  "text": "ちゃだけ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 畑",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ばたけ"
+                },
+                {
+                  "id": "b",
+                  "text": "はだけ"
+                },
+                {
+                  "id": "c",
+                  "text": "はたけ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 花畑",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はなだけ"
+                },
+                {
+                  "id": "b",
+                  "text": "はなばたけ"
+                },
+                {
+                  "id": "c",
+                  "text": "はなはたけ"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "家 の 近 くに 畑（ばたけ）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "家 の 近 くに 畑（はたけ）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "家 の 近 くに 畑（はだけ）が あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "畑（はたけ）で 野菜 を 作 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "畑（ばたけ）で 野菜 を 作 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "畑（はだけ）で 野菜 を 作 っています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "春 に 花畑（はなはたけ）へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "春 に 花畑（はなだけ）へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "春 に 花畑（はなばたけ）へ 行 きました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 畑（ばたけ）で じゃがいもを 育 てています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 畑（はたけ）で じゃがいもを 育 てています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 畑（はだけ）で じゃがいもを 育 てています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "山 の 下 に 茶畑（ちゃばたけ）が 広 がっています。"
+                },
+                {
+                  "id": "B",
+                  "text": "山 の 下 に 茶畑（ちゃはたけ）が 広 がっています。"
+                },
+                {
+                  "id": "C",
+                  "text": "山 の 下 に 茶畑（ちゃだけ）が 広 がっています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎朝 畑（はだけ）へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎朝 畑（ばたけ）へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎朝 畑（はたけ）へ 行 きます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "花畑（はなばたけ）で 写真 を 撮 りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "花畑（はなはたけ）で 写真 を 撮 りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "花畑（はなだけ）で 写真 を 撮 りました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父 は 畑（ばたけ）で 仕事 をしています。"
+                },
+                {
+                  "id": "B",
+                  "text": "父 は 畑（はたけ）で 仕事 をしています。"
+                },
+                {
+                  "id": "C",
+                  "text": "父 は 畑（はだけ）で 仕事 をしています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 茶畑（ちゃだけ）は とても 広 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 茶畑（ちゃはたけ）は とても 広 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 茶畑（ちゃばたけ）は とても 広 いです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "畑（はたけ）で トマトを 育 てています。"
+                },
+                {
+                  "id": "B",
+                  "text": "畑（ばたけ）で トマトを 育 てています。"
+                },
+                {
+                  "id": "C",
+                  "text": "畑（はだけ）で トマトを 育 てています。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "岩",
+      "han_viet": "Nham",
+      "kun_reading": [
+        "いわ"
+      ],
+      "on_reading": [
+        "ガン"
+      ],
+      "topic": "しぜん",
+      "examples": [
+        {
+          "sentence": "海 の 近 くに 大 きな 岩（いわ）が あります。",
+          "meaning_vi": "Gần biển có một tảng đá lớn.",
+          "vocabulary": [
+            "岩（いわ）= tảng đá, đá lớn"
+          ]
+        },
+        {
+          "sentence": "あの 岩山（いわやま）は とても 高 いです。",
+          "meaning_vi": "Ngọn núi đá kia rất cao.",
+          "vocabulary": [
+            "岩山（いわやま）= núi đá"
+          ]
+        },
+        {
+          "sentence": "海 の 岩場（いわば）で 魚 を 見 ました。",
+          "meaning_vi": "Tôi đã nhìn thấy cá ở vùng đá ven biển.",
+          "vocabulary": [
+            "岩場（いわば）= khu vực nhiều đá, bãi đá"
+          ]
+        },
+        {
+          "sentence": "山 で 大 きな 岩石（がんせき）を 見 つけました。",
+          "meaning_vi": "Tôi đã tìm thấy một khối đá lớn trên núi.",
+          "vocabulary": [
+            "岩石（がんせき）= đá, nham thạch"
+          ]
+        },
+        {
+          "sentence": "この 山 には 火山岩（かざんがん）が たくさん あります。",
+          "meaning_vi": "Trên ngọn núi này có nhiều đá núi lửa.",
+          "vocabulary": [
+            "火山岩（かざんがん）= đá núi lửa"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 岩",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いわ"
+                },
+                {
+                  "id": "b",
+                  "text": "がん"
+                },
+                {
+                  "id": "c",
+                  "text": "せき"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 岩山",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "がんざん"
+                },
+                {
+                  "id": "b",
+                  "text": "いわやま"
+                },
+                {
+                  "id": "c",
+                  "text": "いわざん"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 岩場",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いわば"
+                },
+                {
+                  "id": "b",
+                  "text": "がんば"
+                },
+                {
+                  "id": "c",
+                  "text": "いわじょう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 岩石",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いわせき"
+                },
+                {
+                  "id": "b",
+                  "text": "がんいし"
+                },
+                {
+                  "id": "c",
+                  "text": "がんせき"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 火山岩",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かざんいわ"
+                },
+                {
+                  "id": "b",
+                  "text": "かざんがん"
+                },
+                {
+                  "id": "c",
+                  "text": "かさんがん"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "海 の 近 くに 大 きな 岩（がん）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "海 の 近 くに 大 きな 岩（いわ）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "海 の 近 くに 大 きな 岩（せき）が あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 岩山（いわやま）は とても 高 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 岩山（がんざん）は とても 高 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 岩山（いわざん）は とても 高 いです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "海 の 岩場（がんば）で 魚 を 見 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "海 の 岩場（いわじょう）で 魚 を 見 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "海 の 岩場（いわば）で 魚 を 見 ました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "山 で 大 きな 岩石（いわせき）を 見 つけました。"
+                },
+                {
+                  "id": "B",
+                  "text": "山 で 大 きな 岩石（がんせき）を 見 つけました。"
+                },
+                {
+                  "id": "C",
+                  "text": "山 で 大 きな 岩石（がんいし）を 見 つけました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 山 には 火山岩（かざんがん）が たくさん あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 山 には 火山岩（かざんいわ）が たくさん あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 山 には 火山岩（かさんがん）が たくさん あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "川 の 中 に 岩（せき）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "川 の 中 に 岩（がん）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "川 の 中 に 岩（いわ）が あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "岩場（いわば）を ゆっくり 歩 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "岩場（がんば）を ゆっくり 歩 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "岩場（いわじょう）を ゆっくり 歩 きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "遠 くに 岩山（がんざん）が 見 えます。"
+                },
+                {
+                  "id": "B",
+                  "text": "遠 くに 岩山（いわやま）が 見 えます。"
+                },
+                {
+                  "id": "C",
+                  "text": "遠 くに 岩山（いわざん）が 見 えます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 岩石（いわせき）は とても 硬 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 岩石（がんいし）は とても 硬 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 岩石（がんせき）は とても 硬 いです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "火山岩（かざんがん）を 調 べています。"
+                },
+                {
+                  "id": "B",
+                  "text": "火山岩（かざんいわ）を 調 べています。"
+                },
+                {
+                  "id": "C",
+                  "text": "火山岩（かさんがん）を 調 べています。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "音",
+      "han_viet": "Âm",
+      "kun_reading": [
+        "おと",
+        "ね"
+      ],
+      "on_reading": [
+        "オン"
+      ],
+      "topic": "しぜん",
+      "examples": [
+        {
+          "sentence": "外 から 大 きな 音（おと）が 聞 こえます。",
+          "meaning_vi": "Tôi nghe thấy một âm thanh lớn từ bên ngoài.",
+          "vocabulary": [
+            "音（おと）= âm thanh, tiếng động"
+          ]
+        },
+        {
+          "sentence": "この 部屋 は 防音（ぼうおん）が しっかりしています。",
+          "meaning_vi": "Căn phòng này được cách âm tốt.",
+          "vocabulary": [
+            "防音（ぼうおん）= cách âm"
+          ]
+        },
+        {
+          "sentence": "音楽（おんがく）を 聞 きながら 勉強 します。",
+          "meaning_vi": "Tôi vừa nghe nhạc vừa học.",
+          "vocabulary": [
+            "音楽（おんがく）= âm nhạc"
+          ]
+        },
+        {
+          "sentence": "この 漢字 の 発音（はつおん）は 難 しいです。",
+          "meaning_vi": "Cách phát âm của chữ Kanji này khó.",
+          "vocabulary": [
+            "発音（はつおん）= phát âm, cách phát âm"
+          ]
+        },
+        {
+          "sentence": "この ピアノの 音色（ねいろ）は とても きれいです。",
+          "meaning_vi": "Âm sắc của cây đàn piano này rất đẹp.",
+          "vocabulary": [
+            "音色（ねいろ）= âm sắc, chất âm"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 音",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おと"
+                },
+                {
+                  "id": "b",
+                  "text": "おん"
+                },
+                {
+                  "id": "c",
+                  "text": "ね"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 音楽",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おとがく"
+                },
+                {
+                  "id": "b",
+                  "text": "おんがく"
+                },
+                {
+                  "id": "c",
+                  "text": "ねがく"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 防音",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ぼうおと"
+                },
+                {
+                  "id": "b",
+                  "text": "ぼうね"
+                },
+                {
+                  "id": "c",
+                  "text": "ぼうおん"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 発音",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はつおん"
+                },
+                {
+                  "id": "b",
+                  "text": "はつおと"
+                },
+                {
+                  "id": "c",
+                  "text": "はつね"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 音色",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おといろ"
+                },
+                {
+                  "id": "b",
+                  "text": "ねいろ"
+                },
+                {
+                  "id": "c",
+                  "text": "おんいろ"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "外 から 大 きな 音（おん）が 聞 こえます。"
+                },
+                {
+                  "id": "B",
+                  "text": "外 から 大 きな 音（おと）が 聞 こえます。"
+                },
+                {
+                  "id": "C",
+                  "text": "外 から 大 きな 音（ね）が 聞 こえます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 音楽（おんがく）を 聞 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 音楽（おとがく）を 聞 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 音楽（ねがく）を 聞 きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 部屋 は 防音（ぼうおと）が しっかりしています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 部屋 は 防音（ぼうね）が しっかりしています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 部屋 は 防音（ぼうおん）が しっかりしています。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 漢字 の 発音（はつね）は 難 しいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 漢字 の 発音（はつおん）は 難 しいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 漢字 の 発音（はつおと）は 難 しいです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この ピアノの 音色（ねいろ）は とても きれいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この ピアノの 音色（おといろ）は とても きれいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この ピアノの 音色（おんいろ）は とても きれいです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ドアを 閉 める 音（ね）が 聞 こえました。"
+                },
+                {
+                  "id": "B",
+                  "text": "ドアを 閉 める 音（おん）が 聞 こえました。"
+                },
+                {
+                  "id": "C",
+                  "text": "ドアを 閉 める 音（おと）が 聞 こえました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本 の 音楽（おとがく）が 好 きです。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本 の 音楽（おんがく）が 好 きです。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本 の 音楽（ねがく）が 好 きです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 の 発音（はつおん）を よく 聞 いてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 の 発音（はつおと）を よく 聞 いてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 の 発音（はつね）を よく 聞 いてください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 楽器 の 音色（おんいろ）は 美 しいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 楽器 の 音色（ねいろ）は 美 しいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 楽器 の 音色（おといろ）は 美 しいです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 部屋 は 防音（ぼうね）なので、外 の 音（おと）が 聞 こえません。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 部屋 は 防音（ぼうおと）なので、外 の 音（おん）が 聞 こえません。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 部屋 は 防音（ぼうおん）なので、外 の 音（おと）が 聞 こえません。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "明",
+      "han_viet": "Minh",
+      "kun_reading": [
+        "あか - るい",
+        "あ - ける"
+      ],
+      "on_reading": [
+        "メイ"
+      ],
+      "topic": "しぜん",
+      "examples": [
+        {
+          "sentence": "この 部屋 は 明るい（あかるい）です。",
+          "meaning_vi": "Căn phòng này sáng.",
+          "vocabulary": [
+            "明るい（あかるい）= sáng, tươi sáng"
+          ]
+        },
+        {
+          "sentence": "朝 に なって、空 が 明けました（あけました）。",
+          "meaning_vi": "Trời đã sáng khi buổi sáng đến.",
+          "vocabulary": [
+            "明ける（あける）= trời sáng, kết thúc một khoảng thời gian"
+          ]
+        },
+        {
+          "sentence": "電気 を つけると、部屋 が 明るく（あかるく）なります。",
+          "meaning_vi": "Khi bật đèn, căn phòng trở nên sáng hơn.",
+          "vocabulary": [
+            "明るい（あかるい）= sáng"
+          ]
+        },
+        {
+          "sentence": "説明（せつめい）を よく 聞 いてください。",
+          "meaning_vi": "Hãy nghe kỹ phần giải thích.",
+          "vocabulary": [
+            "説明（せつめい）= giải thích, lời giải thích"
+          ]
+        },
+        {
+          "sentence": "明日（あした）は 学校 へ 行 きます。",
+          "meaning_vi": "Ngày mai tôi sẽ đi học.",
+          "vocabulary": [
+            "明日（あした）= ngày mai"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 明るい",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あかるい"
+                },
+                {
+                  "id": "b",
+                  "text": "あけるい"
+                },
+                {
+                  "id": "c",
+                  "text": "めいるい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 明ける",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あかける"
+                },
+                {
+                  "id": "b",
+                  "text": "あける"
+                },
+                {
+                  "id": "c",
+                  "text": "めいける"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 説明",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "せつあか"
+                },
+                {
+                  "id": "b",
+                  "text": "せつあ"
+                },
+                {
+                  "id": "c",
+                  "text": "せつめい"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 明日",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あした"
+                },
+                {
+                  "id": "b",
+                  "text": "あかひ"
+                },
+                {
+                  "id": "c",
+                  "text": "めいにち"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 明るく",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あけるく"
+                },
+                {
+                  "id": "b",
+                  "text": "あかるく"
+                },
+                {
+                  "id": "c",
+                  "text": "めいるく"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 部屋 は 明るい（めいるい）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 部屋 は 明るい（あかるい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 部屋 は 明るい（あけるい）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "朝 に なって、空 が 明けました（あけました）。"
+                },
+                {
+                  "id": "B",
+                  "text": "朝 に なって、空 が 明けました（あかけました）。"
+                },
+                {
+                  "id": "C",
+                  "text": "朝 に なって、空 が 明けました（めいけました）。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "説明（せつあ）を よく 聞 いてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "説明（せつあか）を よく 聞 いてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "説明（せつめい）を よく 聞 いてください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "明日（めいにち）は 学校 へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "明日（あした）は 学校 へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "明日（あかひ）は 学校 へ 行 きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "電気 を つけると、部屋 が 明るく（あかるく）なります。"
+                },
+                {
+                  "id": "B",
+                  "text": "電気 を つけると、部屋 が 明るく（あけるく）なります。"
+                },
+                {
+                  "id": "C",
+                  "text": "電気 を つけると、部屋 が 明るく（めいるく）なります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "外 が 明るく（めいるく）なりました。"
+                },
+                {
+                  "id": "B",
+                  "text": "外 が 明るく（あけるく）なりました。"
+                },
+                {
+                  "id": "C",
+                  "text": "外 が 明るく（あかるく）なりました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 が 文法 を 説明（せつあか）しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 が 文法 を 説明（せつめい）しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 が 文法 を 説明（せつあ）しました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "明日（あした）、友達 と 映画 を 見 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "明日（めいにち）、友達 と 映画 を 見 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "明日（あかひ）、友達 と 映画 を 見 ます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "夜 が 明ける（あかける）まで 待 ちました。"
+                },
+                {
+                  "id": "B",
+                  "text": "夜 が 明ける（めいける）まで 待 ちました。"
+                },
+                {
+                  "id": "C",
+                  "text": "夜 が 明ける（あける）まで 待 ちました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "明るい（あけるい）場所 で 本 を 読 みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "明るい（あかるい）場所 で 本 を 読 みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "明るい（めいるい）場所 で 本 を 読 みます。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "暗",
+      "han_viet": "Ám",
+      "kun_reading": [
+        "くら - い"
+      ],
+      "on_reading": [
+        "アン"
+      ],
+      "topic": "しぜん",
+      "examples": [
+        {
+          "sentence": "この 部屋 は 暗い（くらい）です。",
+          "meaning_vi": "Căn phòng này tối.",
+          "vocabulary": [
+            "暗い（くらい）= tối, u ám"
+          ]
+        },
+        {
+          "sentence": "外 が 暗く（くらく）なりました。",
+          "meaning_vi": "Bên ngoài đã tối.",
+          "vocabulary": [
+            "暗い（くらい）= tối"
+          ]
+        },
+        {
+          "sentence": "新 しい 単語 を 暗記（あんき）します。",
+          "meaning_vi": "Tôi học thuộc những từ mới.",
+          "vocabulary": [
+            "暗記（あんき）= học thuộc, ghi nhớ"
+          ]
+        },
+        {
+          "sentence": "この 暗号（あんごう）を 入 れてください。",
+          "meaning_vi": "Hãy nhập mã này.",
+          "vocabulary": [
+            "暗号（あんごう）= mật mã, mã"
+          ]
+        },
+        {
+          "sentence": "暗室（あんしつ）には 光 が 入 りません。",
+          "meaning_vi": "Ánh sáng không lọt vào phòng tối.",
+          "vocabulary": [
+            "暗室（あんしつ）= phòng tối"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 暗い",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "くらい"
+                },
+                {
+                  "id": "b",
+                  "text": "あんい"
+                },
+                {
+                  "id": "c",
+                  "text": "くろい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 暗記",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "くらき"
+                },
+                {
+                  "id": "b",
+                  "text": "あんき"
+                },
+                {
+                  "id": "c",
+                  "text": "あんぎ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 暗号",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あんごう"
+                },
+                {
+                  "id": "b",
+                  "text": "くらごう"
+                },
+                {
+                  "id": "c",
+                  "text": "あんこう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 暗室",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "くらしつ"
+                },
+                {
+                  "id": "b",
+                  "text": "あんじつ"
+                },
+                {
+                  "id": "c",
+                  "text": "あんしつ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 暗く",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あんく"
+                },
+                {
+                  "id": "b",
+                  "text": "くらく"
+                },
+                {
+                  "id": "c",
+                  "text": "くろく"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 部屋 は 暗い（あんい）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 部屋 は 暗い（くらい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 部屋 は 暗い（くろい）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "外 が 暗く（くらく）なりました。"
+                },
+                {
+                  "id": "B",
+                  "text": "外 が 暗く（あんく）なりました。"
+                },
+                {
+                  "id": "C",
+                  "text": "外 が 暗く（くろく）なりました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "新 しい 単語 を 暗記（くらき）します。"
+                },
+                {
+                  "id": "B",
+                  "text": "新 しい 単語 を 暗記（あんぎ）します。"
+                },
+                {
+                  "id": "C",
+                  "text": "新 しい 単語 を 暗記（あんき）します。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 暗号（くらごう）を 入 れてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 暗号（あんごう）を 入 れてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 暗号（あんこう）を 入 れてください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "暗室（あんしつ）には 光 が 入 りません。"
+                },
+                {
+                  "id": "B",
+                  "text": "暗室（くらしつ）には 光 が 入 りません。"
+                },
+                {
+                  "id": "C",
+                  "text": "暗室（あんじつ）には 光 が 入 りません。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "夜 の 道 は 暗い（くろい）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "夜 の 道 は 暗い（あんい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "夜 の 道 は 暗い（くらい）です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "漢字 を 暗記（あんぎ）しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "漢字 を 暗記（あんき）しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "漢字 を 暗記（くらき）しています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "パソコンに 暗号（あんごう）を 入 れました。"
+                },
+                {
+                  "id": "B",
+                  "text": "パソコンに 暗号（あんこう）を 入 れました。"
+                },
+                {
+                  "id": "C",
+                  "text": "パソコンに 暗号（くらごう）を 入 れました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "空 が 暗く（あんく）なって、雨 が 降 り 始 めました。"
+                },
+                {
+                  "id": "B",
+                  "text": "空 が 暗く（くろく）なって、雨 が 降 り 始 めました。"
+                },
+                {
+                  "id": "C",
+                  "text": "空 が 暗く（くらく）なって、雨 が 降 り 始 めました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 暗室（くらしつ）で 写真 を 作 ります。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 暗室（あんしつ）で 写真 を 作 ります。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 暗室（あんじつ）で 写真 を 作 ります。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "level": "N5"
+}

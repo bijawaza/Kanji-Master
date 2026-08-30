@@ -181,6 +181,11 @@ const TOPIC_META: Record<string, TopicMeta> = {
     title: "カレンダー",
     description: "Tháng, ngày và cách đọc lịch",
   },
+  "しぜん": {
+    icon: "NAT",
+    title: "しぜん",
+    description: "Thiên nhiên và cảnh vật cơ bản",
+  },
 };
 
 function getTopicMeta(topic: string): TopicMeta {

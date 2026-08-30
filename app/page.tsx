@@ -1,14 +1,94 @@
 import type { LearningData } from "./KanjiMasterApp";
 import KanjiMasterApp from "./KanjiMasterApp";
-import kanjiData from "../data/japanese_kanji_numbers_n5.json";
+import numbersData from "../data/japanese_kanji_numbers_n5.json";
+import calendarData from "../data/japanese_kanji_calendar_n5.json";
 
-const data = kanjiData as LearningData;
+const baseData = numbersData as LearningData;
+const extraCalendarData = calendarData as LearningData;
+const baseSupplementaryLesson = baseData.supplementary_lessons?.[0];
+const numberSection = baseSupplementaryLesson?.sections?.find(
+  (section) => section.id === "number_reading",
+);
+const calendarSection = baseSupplementaryLesson?.sections?.find(
+  (section) => section.id === "calendar_reading",
+);
+
+const mergedData: LearningData = {
+  ...baseData,
+  items: [
+    ...(baseData.items || []),
+    ...((extraCalendarData.items || []).map((item) => ({
+      ...item,
+      topic: "カレンダー",
+      jlpt: item.jlpt || item.jlpt_level || item.level || extraCalendarData.level || "N5",
+    })) || []),
+  ],
+  supplementary_lessons: [
+    ...(numberSection
+      ? [
+          {
+            ...(baseSupplementaryLesson || {}),
+            id: "number_reading_only",
+            topic: "すうじ",
+            title: "Cách đọc số",
+            description: "Bộ học liệu luyện cách đọc số và các biến âm thường gặp.",
+            tabs: [
+              {
+                id: "numbers",
+                title: "Cách đọc số",
+                kind: "section" as const,
+                section_id: "number_reading",
+              },
+              {
+                id: "practice",
+                title: "Bài tập",
+                kind: "quiz" as const,
+              },
+            ],
+            sections: [numberSection],
+            examples: numberSection.examples || [],
+            exercises: numberSection.exercises || [],
+          },
+        ]
+      : []),
+    ...(calendarSection
+      ? [
+          {
+            ...(baseSupplementaryLesson || {}),
+            id: "calendar_reading_only",
+            topic: "カレンダー",
+            title: "Cách đọc ngày tháng",
+            description: "Bộ học liệu luyện tháng, ngày, năm và cách đọc theo lịch.",
+            tabs: [
+              {
+                id: "calendar",
+                title: "Ngày tháng",
+                kind: "section" as const,
+                section_id: "calendar_reading",
+              },
+              {
+                id: "practice",
+                title: "Bài tập",
+                kind: "quiz" as const,
+              },
+            ],
+            sections: [calendarSection],
+            examples: calendarSection.examples || [],
+            exercises: [
+              ...(baseSupplementaryLesson?.exercises || []),
+              ...(calendarSection.exercises || []),
+            ],
+          },
+        ]
+      : []),
+  ],
+};
 
 export default function Page() {
   return (
     <KanjiMasterApp
-      items={data.items || []}
-      supplementaryLessons={data.supplementary_lessons || []}
+      items={mergedData.items || []}
+      supplementaryLessons={mergedData.supplementary_lessons || []}
     />
   );
 }

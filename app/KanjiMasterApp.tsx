@@ -171,6 +171,11 @@ const TOPIC_META: Record<string, TopicMeta> = {
     title: "すうじ",
     description: "Số và cách đếm",
   },
+  "カレンダー": {
+    icon: "CAL",
+    title: "カレンダー",
+    description: "Tháng, ngày và cách đọc lịch",
+  },
 };
 
 function getTopicMeta(topic: string): TopicMeta {

@@ -1,0 +1,3170 @@
+{
+  "version": 1,
+  "language": "vi",
+  "content_type": "japanese_kanji_learning",
+  "items": [
+    {
+      "kanji": "月",
+      "han_viet": "Nguyệt",
+      "kun_reading": [
+        "つき"
+      ],
+      "on_reading": [
+        "ゲツ",
+        "ガツ"
+      ],
+      "topic": "カレンダー",
+      "examples": [
+        {
+          "sentence": "四月（しがつ）に 日本 へ 行 きます。",
+          "meaning_vi": "Tôi sẽ đi Nhật vào tháng 4.",
+          "vocabulary": [
+            "四月（しがつ）= tháng 4"
+          ]
+        },
+        {
+          "sentence": "私 の 誕生日 は 九月（くがつ）です。",
+          "meaning_vi": "Sinh nhật của tôi vào tháng 9.",
+          "vocabulary": [
+            "九月（くがつ）= tháng 9"
+          ]
+        },
+        {
+          "sentence": "月曜日（げつようび）に 日本語 を 勉強 します。",
+          "meaning_vi": "Tôi học tiếng Nhật vào thứ Hai.",
+          "vocabulary": [
+            "月曜日（げつようび）= thứ Hai"
+          ]
+        },
+        {
+          "sentence": "月曜日（げつようび）から 金曜日 まで 会社 へ 行 きます。",
+          "meaning_vi": "Tôi đi làm từ thứ Hai đến thứ Sáu.",
+          "vocabulary": [
+            "月曜日（げつようび）= thứ Hai"
+          ]
+        },
+        {
+          "sentence": "今日 は 月（つき）が きれいです。",
+          "meaning_vi": "Hôm nay trăng đẹp.",
+          "vocabulary": [
+            "月（つき）= mặt trăng"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 月",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "つき"
+                },
+                {
+                  "id": "b",
+                  "text": "がつ"
+                },
+                {
+                  "id": "c",
+                  "text": "げつ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 一月",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いちげつ"
+                },
+                {
+                  "id": "b",
+                  "text": "いちがつ"
+                },
+                {
+                  "id": "c",
+                  "text": "いちつき"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 四月",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "よんがつ"
+                },
+                {
+                  "id": "b",
+                  "text": "よがつ"
+                },
+                {
+                  "id": "c",
+                  "text": "しがつ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 七月",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "なながつ"
+                },
+                {
+                  "id": "b",
+                  "text": "しちがつ"
+                },
+                {
+                  "id": "c",
+                  "text": "ななげつ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "5. 九月",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きゅうがつ"
+                },
+                {
+                  "id": "b",
+                  "text": "くがつ"
+                },
+                {
+                  "id": "c",
+                  "text": "きゅうげつ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 6,
+              "question": "6. 十月",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じゅうがつ"
+                },
+                {
+                  "id": "b",
+                  "text": "じゅうげつ"
+                },
+                {
+                  "id": "c",
+                  "text": "じゅっがつ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 7,
+              "question": "7. 十二月",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じゅうにげつ"
+                },
+                {
+                  "id": "b",
+                  "text": "じゅうにつき"
+                },
+                {
+                  "id": "c",
+                  "text": "じゅうにがつ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 8,
+              "question": "8. 月曜日",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "がつようび"
+                },
+                {
+                  "id": "b",
+                  "text": "げつようび"
+                },
+                {
+                  "id": "c",
+                  "text": "つきようび"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 9,
+              "question": "9. 今月",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こんげつ"
+                },
+                {
+                  "id": "b",
+                  "text": "こんがつ"
+                },
+                {
+                  "id": "c",
+                  "text": "こんつき"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 10,
+              "question": "10. 来月",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "らいがつ"
+                },
+                {
+                  "id": "b",
+                  "text": "らいげつ"
+                },
+                {
+                  "id": "c",
+                  "text": "らいつき"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "四月（よんがつ）に 日本 へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "四月（しがつ）に 日本 へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "四月（よがつ）に 日本 へ 行 きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "七月（なながつ）から 夏休 みが 始 まります。"
+                },
+                {
+                  "id": "B",
+                  "text": "七月（しちがつ）から 夏休 みが 始 まります。"
+                },
+                {
+                  "id": "C",
+                  "text": "七月（ななげつ）から 夏休 みが 始 まります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 の 誕生日 は 九月（きゅうがつ）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 の 誕生日 は 九月（くがつ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 の 誕生日 は 九月（きゅうげつ）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "月曜日（げつようび）に 日本語 を 勉強 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "月曜日（がつようび）に 日本語 を 勉強 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "月曜日（つきようび）に 日本語 を 勉強 します。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 は 月（げつ）が きれいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 は 月（がつ）が きれいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 は 月（つき）が きれいです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "一月（いちがつ）は とても 寒 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "一月（いちげつ）は とても 寒 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "一月（いちつき）は とても 寒 いです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "十月（じゅうげつ）に 旅行 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "十月（じゅっがつ）に 旅行 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "十月（じゅうがつ）に 旅行 します。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "十二月（じゅうにがつ）に 日本 へ 帰 ります。"
+                },
+                {
+                  "id": "B",
+                  "text": "十二月（じゅうにげつ）に 日本 へ 帰 ります。"
+                },
+                {
+                  "id": "C",
+                  "text": "十二月（じゅうにつき）に 日本 へ 帰 ります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今月（こんがつ）は 忙 しいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "今月（こんげつ）は 忙 しいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "今月（こんつき）は 忙 しいです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来月（らいげつ）に 試験 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "来月（らいがつ）に 試験 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "来月（らいつき）に 試験 があります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 11,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "月曜日（つきようび）から 金曜日 まで 会社 へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "月曜日（げつようび）から 金曜日 まで 会社 へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "月曜日（がつようび）から 金曜日 まで 会社 へ 行 きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 12,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "九月（くがつ）に 日本語 の 試験 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "九月（きゅうがつ）に 日本語 の 試験 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "九月（きゅうげつ）に 日本語 の 試験 があります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 13,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来月（らいがつ）から 新 しい 仕事 を 始 めます。"
+                },
+                {
+                  "id": "B",
+                  "text": "来月（らいつき）から 新 しい 仕事 を 始 めます。"
+                },
+                {
+                  "id": "C",
+                  "text": "来月（らいげつ）から 新 しい 仕事 を 始 めます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 14,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今月（こんげつ）は 三回 旅行 しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "今月（こんがつ）は 三回 旅行 しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "今月（こんつき）は 三回 旅行 しました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 15,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 は 月（がつ）が よく 見 えます。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 は 月（つき）が よく 見 えます。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 は 月（げつ）が よく 見 えます。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "火",
+      "han_viet": "Hoả",
+      "kun_reading": [
+        "ひ"
+      ],
+      "on_reading": [
+        "カ"
+      ],
+      "topic": "カレンダー",
+      "examples": [
+        {
+          "sentence": "火曜日（かようび）に 日本語 を 勉強 します。",
+          "meaning_vi": "Tôi học tiếng Nhật vào thứ Ba.",
+          "vocabulary": [
+            "火曜日（かようび）= thứ Ba"
+          ]
+        },
+        {
+          "sentence": "火（ひ）を 使 って 料理 をします。",
+          "meaning_vi": "Tôi dùng lửa để nấu ăn.",
+          "vocabulary": [
+            "火（ひ）= lửa"
+          ]
+        },
+        {
+          "sentence": "花火（はなび）を 見 ました。",
+          "meaning_vi": "Tôi đã xem pháo hoa.",
+          "vocabulary": [
+            "花火（はなび）= pháo hoa"
+          ]
+        },
+        {
+          "sentence": "火山（かざん）の 写真 を 撮 りました。",
+          "meaning_vi": "Tôi đã chụp ảnh núi lửa.",
+          "vocabulary": [
+            "火山（かざん）= núi lửa"
+          ]
+        },
+        {
+          "sentence": "火事（かじ）が ありました。",
+          "meaning_vi": "Đã xảy ra hỏa hoạn.",
+          "vocabulary": [
+            "火事（かじ）= hỏa hoạn"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "火",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ひ"
+                },
+                {
+                  "id": "b",
+                  "text": "か"
+                },
+                {
+                  "id": "c",
+                  "text": "び"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "火曜日",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ひようび"
+                },
+                {
+                  "id": "b",
+                  "text": "かようび"
+                },
+                {
+                  "id": "c",
+                  "text": "びようび"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "花火",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はなひ"
+                },
+                {
+                  "id": "b",
+                  "text": "はなび"
+                },
+                {
+                  "id": "c",
+                  "text": "はなか"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "火山",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ひやま"
+                },
+                {
+                  "id": "b",
+                  "text": "かさん"
+                },
+                {
+                  "id": "c",
+                  "text": "かざん"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "火事",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ひじ"
+                },
+                {
+                  "id": "b",
+                  "text": "かじ"
+                },
+                {
+                  "id": "c",
+                  "text": "びじ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 6,
+              "question": "火曜日",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かようび"
+                },
+                {
+                  "id": "b",
+                  "text": "ひようび"
+                },
+                {
+                  "id": "c",
+                  "text": "かようひ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 7,
+              "question": "花火",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はなか"
+                },
+                {
+                  "id": "b",
+                  "text": "はなひ"
+                },
+                {
+                  "id": "c",
+                  "text": "はなび"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 8,
+              "question": "火山",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かざん"
+                },
+                {
+                  "id": "b",
+                  "text": "ひざん"
+                },
+                {
+                  "id": "c",
+                  "text": "かやま"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 9,
+              "question": "火事",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かこと"
+                },
+                {
+                  "id": "b",
+                  "text": "ひじ"
+                },
+                {
+                  "id": "c",
+                  "text": "かじ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 10,
+              "question": "火",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "び"
+                },
+                {
+                  "id": "b",
+                  "text": "ひ"
+                },
+                {
+                  "id": "c",
+                  "text": "か"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "火曜日（ひようび）に 日本語 を 勉強 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "火曜日（かようび）に 日本語 を 勉強 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "火曜日（びようび）に 日本語 を 勉強 します。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "火（ひ）を 使 って 料理 をします。"
+                },
+                {
+                  "id": "B",
+                  "text": "火（か）を 使 って 料理 をします。"
+                },
+                {
+                  "id": "C",
+                  "text": "火（び）を 使 って 料理 をします。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "花火（はなひ）を 見 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "花火（はなか）を 見 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "花火（はなび）を 見 ました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "火山（かざん）の 写真 を 撮 りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "火山（ひやま）の 写真 を 撮 りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "火山（かさん）の 写真 を 撮 りました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "火事（ひじ）が ありました。"
+                },
+                {
+                  "id": "B",
+                  "text": "火事（かじ）が ありました。"
+                },
+                {
+                  "id": "C",
+                  "text": "火事（びじ）が ありました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来週 の 火曜日（かようび）に 試験 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "来週 の 火曜日（ひようび）に 試験 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "来週 の 火曜日（びようび）に 試験 があります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "夏 に 花火（はなか）を 見 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "夏 に 花火（はなび）を 見 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "夏 に 花火（はなひ）を 見 ます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 火山（かさん）は 有名 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 火山（かざん）は 有名 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 火山（ひざん）は 有名 です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "火（び）を 消 してください。"
+                },
+                {
+                  "id": "B",
+                  "text": "火（か）を 消 してください。"
+                },
+                {
+                  "id": "C",
+                  "text": "火（ひ）を 消 してください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "昨日 火事（かじ）が ありました。"
+                },
+                {
+                  "id": "B",
+                  "text": "昨日 火事（ひじ）が ありました。"
+                },
+                {
+                  "id": "C",
+                  "text": "昨日 火事（びじ）が ありました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 11,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "火曜日（かようび）は 会社 へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "火曜日（ひようび）は 会社 へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "火曜日（びようび）は 会社 へ 行 きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 12,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "花火（はなび）の 写真 を 撮 りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "花火（はなひ）の 写真 を 撮 りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "花火（はなか）の 写真 を 撮 りました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 13,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本 には 火山（ひやま）が たくさん あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本 には 火山（かさん）が たくさん あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本 には 火山（かざん）が たくさん あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 14,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "火（ひ）の 近 くに 行 かないでください。"
+                },
+                {
+                  "id": "B",
+                  "text": "火（か）の 近 くに 行 かないでください。"
+                },
+                {
+                  "id": "C",
+                  "text": "火（び）の 近 くに 行 かないでください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 15,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "火事（びじ）の ときは 外 へ 出 てください。"
+                },
+                {
+                  "id": "B",
+                  "text": "火事（かじ）の ときは 外 へ 出 てください。"
+                },
+                {
+                  "id": "C",
+                  "text": "火事（ひじ）の ときは 外 へ 出 てください。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "水",
+      "han_viet": "Thuỷ",
+      "kun_reading": [
+        "みず"
+      ],
+      "on_reading": [
+        "スイ"
+      ],
+      "topic": "カレンダー",
+      "examples": [
+        {
+          "sentence": "水曜日（すいようび）に 日本語 を 勉強 します。",
+          "meaning_vi": "Tôi học tiếng Nhật vào thứ Tư.",
+          "vocabulary": [
+            "水曜日（すいようび）= thứ Tư"
+          ]
+        },
+        {
+          "sentence": "毎朝 水（みず）を 飲 みます。",
+          "meaning_vi": "Mỗi sáng tôi uống nước.",
+          "vocabulary": [
+            "水（みず）= nước"
+          ]
+        },
+        {
+          "sentence": "この 水（みず）は 冷 たいです。",
+          "meaning_vi": "Nước này lạnh.",
+          "vocabulary": [
+            "水（みず）= nước"
+          ]
+        },
+        {
+          "sentence": "水泳（すいえい）が 好 きです。",
+          "meaning_vi": "Tôi thích bơi lội.",
+          "vocabulary": [
+            "水泳（すいえい）= bơi lội"
+          ]
+        },
+        {
+          "sentence": "水族館（すいぞくかん）で 魚 を 見 ました。",
+          "meaning_vi": "Tôi đã xem cá ở thủy cung.",
+          "vocabulary": [
+            "水族館（すいぞくかん）= thủy cung"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 水",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "みず"
+                },
+                {
+                  "id": "b",
+                  "text": "すい"
+                },
+                {
+                  "id": "c",
+                  "text": "みづ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 水曜日",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "みずようび"
+                },
+                {
+                  "id": "b",
+                  "text": "すいようび"
+                },
+                {
+                  "id": "c",
+                  "text": "すようび"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 水泳",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "みずえい"
+                },
+                {
+                  "id": "b",
+                  "text": "すいえい"
+                },
+                {
+                  "id": "c",
+                  "text": "すいえ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "4. 水族館",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "すいぞくかん"
+                },
+                {
+                  "id": "b",
+                  "text": "みずぞくかん"
+                },
+                {
+                  "id": "c",
+                  "text": "すいそくかん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 水",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "すい"
+                },
+                {
+                  "id": "b",
+                  "text": "みず"
+                },
+                {
+                  "id": "c",
+                  "text": "みす"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "水曜日（みずようび）に 日本語 を 勉強 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "水曜日（すいようび）に 日本語 を 勉強 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "水曜日（すようび）に 日本語 を 勉強 します。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎朝 水（すい）を 飲 みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎朝 水（みす）を 飲 みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎朝 水（みず）を 飲 みます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "水泳（すいえい）が 好 きです。"
+                },
+                {
+                  "id": "B",
+                  "text": "水泳（みずえい）が 好 きです。"
+                },
+                {
+                  "id": "C",
+                  "text": "水泳（すいえ）が 好 きです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "水族館（みずぞくかん）で 魚 を 見 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "水族館（すいぞくかん）で 魚 を 見 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "水族館（すいそくかん）で 魚 を 見 ました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 水（すい）は 冷 たいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 水（みず）は 冷 たいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 水（みづ）は 冷 たいです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "水曜日（すいようび）に 友達 と 映画 を 見 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "水曜日（みずようび）に 友達 と 映画 を 見 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "水曜日（すようび）に 友達 と 映画 を 見 ます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 水（みす）を たくさん 飲 みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 水（すい）を たくさん 飲 みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 水（みず）を たくさん 飲 みます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "夏 は 水泳（すいえい）をします。"
+                },
+                {
+                  "id": "B",
+                  "text": "夏 は 水泳（みずえい）をします。"
+                },
+                {
+                  "id": "C",
+                  "text": "夏 は 水泳（すいえ）をします。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日曜日 に 水族館（みずぞくかん）へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "日曜日 に 水族館（すいぞくかん）へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "日曜日 に 水族館（すいそくかん）へ 行 きました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "水（すい）を 一杯 ください。"
+                },
+                {
+                  "id": "B",
+                  "text": "水（みず）を 一杯 ください。"
+                },
+                {
+                  "id": "C",
+                  "text": "水（みす）を 一杯 ください。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "木",
+      "han_viet": "Mộc",
+      "kun_reading": [
+        "き"
+      ],
+      "on_reading": [
+        "ボク",
+        "モク"
+      ],
+      "topic": "カレンダー",
+      "examples": [
+        {
+          "sentence": "木曜日（もくようび）に 日本語 を 勉強 します。",
+          "meaning_vi": "Tôi học tiếng Nhật vào thứ Năm.",
+          "vocabulary": [
+            "木曜日（もくようび）= thứ Năm"
+          ]
+        },
+        {
+          "sentence": "庭 に 大 きい 木（き）があります。",
+          "meaning_vi": "Trong vườn có một cái cây lớn.",
+          "vocabulary": [
+            "木（き）= cây"
+          ]
+        },
+        {
+          "sentence": "この 机 は 木製（もくせい）です。",
+          "meaning_vi": "Cái bàn này được làm bằng gỗ.",
+          "vocabulary": [
+            "木製（もくせい）= làm bằng gỗ"
+          ]
+        },
+        {
+          "sentence": "公園 に 木々（きぎ）が たくさん あります。",
+          "meaning_vi": "Trong công viên có rất nhiều cây.",
+          "vocabulary": [
+            "木々（きぎ）= cây cối"
+          ]
+        },
+        {
+          "sentence": "山 に 大木（たいぼく）が あります。",
+          "meaning_vi": "Trên núi có một cây lớn.",
+          "vocabulary": [
+            "大木（たいぼく）= cây lớn, đại thụ"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 木",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "き"
+                },
+                {
+                  "id": "b",
+                  "text": "もく"
+                },
+                {
+                  "id": "c",
+                  "text": "ぼく"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 木曜日",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きようび"
+                },
+                {
+                  "id": "b",
+                  "text": "もくようび"
+                },
+                {
+                  "id": "c",
+                  "text": "ぼくようび"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 木製",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きせい"
+                },
+                {
+                  "id": "b",
+                  "text": "もくせい"
+                },
+                {
+                  "id": "c",
+                  "text": "ぼくせい"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "4. 木々",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きぎ"
+                },
+                {
+                  "id": "b",
+                  "text": "もくもく"
+                },
+                {
+                  "id": "c",
+                  "text": "きき"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 大木",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おおき"
+                },
+                {
+                  "id": "b",
+                  "text": "たいもく"
+                },
+                {
+                  "id": "c",
+                  "text": "たいぼく"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "木曜日（きようび）に 日本語 を 勉強 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "木曜日（もくようび）に 日本語 を 勉強 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "木曜日（ぼくようび）に 日本語 を 勉強 します。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "庭 に 大 きい 木（もく）があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "庭 に 大 きい 木（ぼく）があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "庭 に 大 きい 木（き）があります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 机 は 木製（もくせい）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 机 は 木製（きせい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 机 は 木製（ぼくせい）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "公園 に 木々（きき）が たくさん あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "公園 に 木々（きぎ）が たくさん あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "公園 に 木々（もくもく）が たくさん あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "山 に 大木（たいもく）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "山 に 大木（おおき）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "山 に 大木（たいぼく）が あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "木曜日（もくようび）に 友達 と 映画 を 見 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "木曜日（ぼくようび）に 友達 と 映画 を 見 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "木曜日（きようび）に 友達 と 映画 を 見 ます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "木（ぼく）の 下 で 本 を 読 みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "木（き）の 下 で 本 を 読 みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "木（もく）の 下 で 本 を 読 みます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 箱 は 木製（ぼくせい）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 箱 は 木製（きせい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 箱 は 木製（もくせい）です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 大木（たいぼく）は とても 古 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 大木（たいもく）は とても 古 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 大木（だいき）は とても 古 いです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "山 に 木々（きき）が たくさん あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "山 に 木々（きぎ）が たくさん あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "山 に 木々（もくぎ）が たくさん あります。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "金",
+      "han_viet": "Kim",
+      "kun_reading": [
+        "かね"
+      ],
+      "on_reading": [
+        "キン"
+      ],
+      "topic": "カレンダー",
+      "examples": [
+        {
+          "sentence": "金曜日（きんようび）に 友達 と 映画 を 見 ます。",
+          "meaning_vi": "Tôi xem phim với bạn vào thứ Sáu.",
+          "vocabulary": [
+            "金曜日（きんようび）= thứ Sáu"
+          ]
+        },
+        {
+          "sentence": "お金（おかね）が ありません。",
+          "meaning_vi": "Tôi không có tiền.",
+          "vocabulary": [
+            "お金（おかね）= tiền"
+          ]
+        },
+        {
+          "sentence": "この 指輪 は 金（きん）です。",
+          "meaning_vi": "Chiếc nhẫn này làm bằng vàng.",
+          "vocabulary": [
+            "金（きん）= vàng"
+          ]
+        },
+        {
+          "sentence": "銀行 で お金（おかね）を 出 します。",
+          "meaning_vi": "Tôi rút tiền ở ngân hàng.",
+          "vocabulary": [
+            "お金（おかね）= tiền"
+          ]
+        },
+        {
+          "sentence": "この お寺 には 金色（こんじき）の 仏像 があります。",
+          "meaning_vi": "Trong ngôi chùa này có một bức tượng Phật màu vàng.",
+          "vocabulary": [
+            "金色（こんじき）= màu vàng kim"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 金",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かね"
+                },
+                {
+                  "id": "b",
+                  "text": "きん"
+                },
+                {
+                  "id": "c",
+                  "text": "こん"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 2,
+              "question": "2. お金",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おきん"
+                },
+                {
+                  "id": "b",
+                  "text": "おこん"
+                },
+                {
+                  "id": "c",
+                  "text": "おかね"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 3,
+              "question": "3. 金曜日",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かねようび"
+                },
+                {
+                  "id": "b",
+                  "text": "きんようび"
+                },
+                {
+                  "id": "c",
+                  "text": "こんようび"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "4. 金色",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きんいろ"
+                },
+                {
+                  "id": "b",
+                  "text": "こんじき"
+                },
+                {
+                  "id": "c",
+                  "text": "かねいろ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "5. 金",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きん"
+                },
+                {
+                  "id": "b",
+                  "text": "こん"
+                },
+                {
+                  "id": "c",
+                  "text": "かね"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "金曜日（かねようび）に 友達 と 映画 を 見 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "金曜日（こんようび）に 友達 と 映画 を 見 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "金曜日（きんようび）に 友達 と 映画 を 見 ます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "お金（おかね）が ありません。"
+                },
+                {
+                  "id": "B",
+                  "text": "お金（おきん）が ありません。"
+                },
+                {
+                  "id": "C",
+                  "text": "お金（おこん）が ありません。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 指輪 は 金（こん）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 指輪 は 金（きん）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 指輪 は 金（かね）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この お寺 には 金色（こんじき）の 仏像 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "この お寺 には 金色（かねいろ）の 仏像 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "この お寺 には 金色（こんいろ）の 仏像 があります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "銀行 で お金（おきん）を 出 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "銀行 で お金（おかね）を 出 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "銀行 で お金（おこん）を 出 します。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "金曜日（きんようび）は 会社 へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "金曜日（こんようび）は 会社 へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "金曜日（かねようび）は 会社 へ 行 きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "金（かね）の 指輪 を 買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "金（こん）の 指輪 を 買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "金（きん）の 指輪 を 買 いました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "財布 に お金（おこん）が ありません。"
+                },
+                {
+                  "id": "B",
+                  "text": "財布 に お金（おかね）が ありません。"
+                },
+                {
+                  "id": "C",
+                  "text": "財布 に お金（おきん）が ありません。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "金色（こんじき）の 仏像 を 見 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "金色（きんじき）の 仏像 を 見 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "金色（かねじき）の 仏像 を 見 ました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来週 の 金曜日（こんようび）に 試験 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "来週 の 金曜日（かねようび）に 試験 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "来週 の 金曜日（きんようび）に 試験 があります。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "土",
+      "han_viet": "Thổ",
+      "kun_reading": [
+        "つち"
+      ],
+      "on_reading": [
+        "ド"
+      ],
+      "topic": "カレンダー",
+      "examples": [
+        {
+          "sentence": "土曜日（どようび）に 友達 と 映画 を 見 ます。",
+          "meaning_vi": "Tôi xem phim với bạn vào thứ Bảy.",
+          "vocabulary": [
+            "土曜日（どようび）= thứ Bảy"
+          ]
+        },
+        {
+          "sentence": "土（つち）に 花 を 植 えます。",
+          "meaning_vi": "Tôi trồng hoa vào đất.",
+          "vocabulary": [
+            "土（つち）= đất"
+          ]
+        },
+        {
+          "sentence": "靴 に 土（つち）が ついています。",
+          "meaning_vi": "Đất dính vào giày.",
+          "vocabulary": [
+            "土（つち）= đất"
+          ]
+        },
+        {
+          "sentence": "日本 の 国土（こくど）は 山 が 多 いです。",
+          "meaning_vi": "Lãnh thổ Nhật Bản có nhiều núi.",
+          "vocabulary": [
+            "国土（こくど）= lãnh thổ, đất đai của một quốc gia"
+          ]
+        },
+        {
+          "sentence": "この 土地（とち）は とても 広 いです。",
+          "meaning_vi": "Mảnh đất này rất rộng.",
+          "vocabulary": [
+            "土地（とち）= đất, mảnh đất"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 土",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "つち"
+                },
+                {
+                  "id": "b",
+                  "text": "ど"
+                },
+                {
+                  "id": "c",
+                  "text": "と"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 土曜日",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "とようび"
+                },
+                {
+                  "id": "b",
+                  "text": "どようび"
+                },
+                {
+                  "id": "c",
+                  "text": "つちようび"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 国土",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こくど"
+                },
+                {
+                  "id": "b",
+                  "text": "こくと"
+                },
+                {
+                  "id": "c",
+                  "text": "こくつち"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 土地",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "どち"
+                },
+                {
+                  "id": "b",
+                  "text": "つちち"
+                },
+                {
+                  "id": "c",
+                  "text": "とち"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 土",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ど"
+                },
+                {
+                  "id": "b",
+                  "text": "つち"
+                },
+                {
+                  "id": "c",
+                  "text": "と"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "土曜日（つちようび）に 友達 と 映画 を 見 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "土曜日（どようび）に 友達 と 映画 を 見 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "土曜日（とようび）に 友達 と 映画 を 見 ます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "土（ど）に 花 を 植 えます。"
+                },
+                {
+                  "id": "B",
+                  "text": "土（と）に 花 を 植 えます。"
+                },
+                {
+                  "id": "C",
+                  "text": "土（つち）に 花 を 植 えます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本 の 国土（こくど）は 山 が 多 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本 の 国土（こくと）は 山 が 多 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本 の 国土（こくつち）は 山 が 多 いです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 土地（どち）は とても 広 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 土地（とち）は とても 広 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 土地（つちち）は とても 広 いです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "靴 に 土（つち）が ついています。"
+                },
+                {
+                  "id": "B",
+                  "text": "靴 に 土（ど）が ついています。"
+                },
+                {
+                  "id": "C",
+                  "text": "靴 に 土（と）が ついています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "土曜日（とようび）は 会社 へ 行 きません。"
+                },
+                {
+                  "id": "B",
+                  "text": "土曜日（つちようび）は 会社 へ 行 きません。"
+                },
+                {
+                  "id": "C",
+                  "text": "土曜日（どようび）は 会社 へ 行 きません。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 土地（とち）に 家 を 建 てます。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 土地（どち）に 家 を 建 てます。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 土地（つちち）に 家 を 建 てます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 土（ど）は 野菜 に いいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 土（つち）は 野菜 に いいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 土（と）は 野菜 に いいです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "国土（こくと）の 多 くは 山 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "国土（こくど）の 多 くは 山 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "国土（こくつち）の 多 くは 山 です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来週 の 土曜日（つちようび）に 公園 へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "来週 の 土曜日（とようび）に 公園 へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "来週 の 土曜日（どようび）に 公園 へ 行 きます。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "日",
+      "han_viet": "Nhật",
+      "kun_reading": [
+        "ひ",
+        "(-び)",
+        "(-ぴ)",
+        "か"
+      ],
+      "on_reading": [
+        "ニチ",
+        "ジツ"
+      ],
+      "topic": "カレンダー",
+      "examples": [
+        {
+          "sentence": "日曜日（にちようび）に 友達 と 映画 を 見 ます。",
+          "meaning_vi": "Tôi xem phim với bạn vào Chủ nhật.",
+          "vocabulary": [
+            "日曜日（にちようび）= Chủ nhật"
+          ]
+        },
+        {
+          "sentence": "今日 は いい 日（ひ）です。",
+          "meaning_vi": "Hôm nay là một ngày đẹp.",
+          "vocabulary": [
+            "日（ひ）= ngày"
+          ]
+        },
+        {
+          "sentence": "誕生日 は 十日（とおか）です。",
+          "meaning_vi": "Sinh nhật của tôi là ngày 10.",
+          "vocabulary": [
+            "十日（とおか）= ngày 10"
+          ]
+        },
+        {
+          "sentence": "生年月日（せいねんがっぴ）を 書 いてください。",
+          "meaning_vi": "Hãy viết ngày tháng năm sinh.",
+          "vocabulary": [
+            "生年月日（せいねんがっぴ）= ngày tháng năm sinh"
+          ]
+        },
+        {
+          "sentence": "休日（きゅうじつ）は 家 で 本 を 読 みます。",
+          "meaning_vi": "Vào ngày nghỉ, tôi đọc sách ở nhà.",
+          "vocabulary": [
+            "休日（きゅうじつ）= ngày nghỉ"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 日",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ひ"
+                },
+                {
+                  "id": "b",
+                  "text": "にち"
+                },
+                {
+                  "id": "c",
+                  "text": "じつ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 日曜日",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ひようび"
+                },
+                {
+                  "id": "b",
+                  "text": "じつようび"
+                },
+                {
+                  "id": "c",
+                  "text": "にちようび"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 3,
+              "question": "3. 十日",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じゅうにち"
+                },
+                {
+                  "id": "b",
+                  "text": "とおか"
+                },
+                {
+                  "id": "c",
+                  "text": "じゅっか"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "4. 休日",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きゅうにち"
+                },
+                {
+                  "id": "b",
+                  "text": "きゅうじつ"
+                },
+                {
+                  "id": "c",
+                  "text": "きゅうひ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "5. 生年月日",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "せいねんがつにち"
+                },
+                {
+                  "id": "b",
+                  "text": "せいねんがっぴ"
+                },
+                {
+                  "id": "c",
+                  "text": "しょうねんがっぴ"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日曜日（ひようび）に 友達 と 映画 を 見 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "日曜日（にちようび）に 友達 と 映画 を 見 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "日曜日（じつようび）に 友達 と 映画 を 見 ます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 は いい 日（にち）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 は いい 日（じつ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 は いい 日（ひ）です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "誕生日 は 十日（とおか）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "誕生日 は 十日（じゅうにち）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "誕生日 は 十日（じゅっか）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "休日（きゅうにち）は 家 で 本 を 読 みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "休日（きゅうじつ）は 家 で 本 を 読 みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "休日（きゅうひ）は 家 で 本 を 読 みます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "生年月日（せいねんがっぴ）を 書 いてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "生年月日（せいねんがつにち）を 書 いてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "生年月日（しょうねんがっぴ）を 書 いてください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日曜日（じつようび）は 会社 へ 行 きません。"
+                },
+                {
+                  "id": "B",
+                  "text": "日曜日（にちようび）は 会社 へ 行 きません。"
+                },
+                {
+                  "id": "C",
+                  "text": "日曜日（ひようび）は 会社 へ 行 きません。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "明日 は いい 日（じつ）に なります。"
+                },
+                {
+                  "id": "B",
+                  "text": "明日 は いい 日（にち）に なります。"
+                },
+                {
+                  "id": "C",
+                  "text": "明日 は いい 日（ひ）に なります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "十日（とおか）に 日本 へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "十日（じゅうにち）に 日本 へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "十日（とおひ）に 日本 へ 行 きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "休日（きゅうひ）に 公園 へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "休日（きゅうじつ）に 公園 へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "休日（きゅうにち）に 公園 へ 行 きました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ここに 生年月日（せいねんがつにち）を 書 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "ここに 生年月日（せいねんがっひ）を 書 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "ここに 生年月日（せいねんがっぴ）を 書 きます。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "年",
+      "han_viet": "Niên",
+      "kun_reading": [
+        "とし"
+      ],
+      "on_reading": [
+        "ネン"
+      ],
+      "topic": "カレンダー",
+      "examples": [
+        {
+          "sentence": "今年（ことし）は 日本語 を 勉強 します。",
+          "meaning_vi": "Năm nay tôi học tiếng Nhật.",
+          "vocabulary": [
+            "今年（ことし）= năm nay"
+          ]
+        },
+        {
+          "sentence": "去年（きょねん）日本 へ 行 きました。",
+          "meaning_vi": "Năm ngoái tôi đã đi Nhật.",
+          "vocabulary": [
+            "去年（きょねん）= năm ngoái"
+          ]
+        },
+        {
+          "sentence": "来年（らいねん）大学 に 入 ります。",
+          "meaning_vi": "Năm sau tôi sẽ vào đại học.",
+          "vocabulary": [
+            "来年（らいねん）= năm sau"
+          ]
+        },
+        {
+          "sentence": "日本 に 三年（さんねん）住 んでいます。",
+          "meaning_vi": "Tôi đã sống ở Nhật được ba năm.",
+          "vocabulary": [
+            "三年（さんねん）= ba năm"
+          ]
+        },
+        {
+          "sentence": "毎年（まいとし）家族 と 旅行 します。",
+          "meaning_vi": "Mỗi năm tôi đi du lịch cùng gia đình.",
+          "vocabulary": [
+            "毎年（まいとし）= mỗi năm"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 今年",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こんねん"
+                },
+                {
+                  "id": "b",
+                  "text": "ことし"
+                },
+                {
+                  "id": "c",
+                  "text": "きょねん"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 2,
+              "question": "2. 去年",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きょねん"
+                },
+                {
+                  "id": "b",
+                  "text": "きょとし"
+                },
+                {
+                  "id": "c",
+                  "text": "さくねん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 3,
+              "question": "3. 来年",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "らいとし"
+                },
+                {
+                  "id": "b",
+                  "text": "らいねん"
+                },
+                {
+                  "id": "c",
+                  "text": "くるねん"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "4. 三年",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "さんとし"
+                },
+                {
+                  "id": "b",
+                  "text": "みとし"
+                },
+                {
+                  "id": "c",
+                  "text": "さんねん"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 毎年",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "まいとし"
+                },
+                {
+                  "id": "b",
+                  "text": "まいねん"
+                },
+                {
+                  "id": "c",
+                  "text": "まいどし"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今年（こんねん）は 日本語 を 勉強 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "今年（ことし）は 日本語 を 勉強 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "今年（きょねん）は 日本語 を 勉強 します。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "去年（きょねん）日本 へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "去年（きょとし）日本 へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "去年（ことし）日本 へ 行 きました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来年（らいとし）大学 に 入 ります。"
+                },
+                {
+                  "id": "B",
+                  "text": "来年（くるねん）大学 に 入 ります。"
+                },
+                {
+                  "id": "C",
+                  "text": "来年（らいねん）大学 に 入 ります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本 に 三年（さんとし）住 んでいます。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本 に 三年（さんねん）住 んでいます。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本 に 三年（みとし）住 んでいます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎年（まいとし）家族 と 旅行 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎年（まいどし）家族 と 旅行 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎年（まいとせ）家族 と 旅行 します。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今年（ことし）は 二十歳 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "今年（こんとし）は 二十歳 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "今年（きょうねん）は 二十歳 です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "去年（きょとし）から 日本語 を 勉強 しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "去年（きょねん）から 日本語 を 勉強 しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "去年（ことし）から 日本語 を 勉強 しています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来年（らいねん）日本 へ 旅行 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "来年（らいとし）日本 へ 旅行 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "来年（きねん）日本 へ 旅行 します。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 会社 で 三年（さんとし）働 いています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 会社 で 三年（さんねん）働 いています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 会社 で 三年（さんどし）働 いています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎年（まいどし）夏 に 海 へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎年（まいとせ）夏 に 海 へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎年（まいとし）夏 に 海 へ 行 きます。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "level": "N5"
+}

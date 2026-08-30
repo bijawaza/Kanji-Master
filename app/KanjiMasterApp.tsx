@@ -1378,10 +1378,6 @@ export default function KanjiMasterApp({
                 className={`topic-section ${topicTab === "kanji" ? "active" : ""}`}
                 role="tabpanel"
               >
-                <div className="section-head" style={{ marginTop: 2 }}>
-                  <h2>Kanji trong chủ đề này</h2>
-                  <span>{countLabel}</span>
-                </div>
                 <div className="kanji-list">
                   {topicItems.map((item, index) => (
                     <button

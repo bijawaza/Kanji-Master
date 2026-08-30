@@ -1,0 +1,5313 @@
+{
+  "version": "1.0",
+  "language": "ja",
+  "content_type": "kanji",
+  "items": [
+    {
+      "kanji": "学",
+      "han_viet": "Học",
+      "kun_reading": [
+        "まな - ぶ"
+      ],
+      "on_reading": [
+        "ガク"
+      ],
+      "topic": "学校（がっこう）",
+      "examples": [
+        {
+          "sentence": "私 は 学生（がくせい）です。",
+          "meaning_vi": "Tôi là học sinh/sinh viên.",
+          "vocabulary": [
+            "学生（がくせい）= học sinh, sinh viên"
+          ]
+        },
+        {
+          "sentence": "毎日 学校（がっこう）で 日本語 を 勉強 します。",
+          "meaning_vi": "Hằng ngày tôi học tiếng Nhật ở trường.",
+          "vocabulary": [
+            "学校（がっこう）= trường học"
+          ]
+        },
+        {
+          "sentence": "来年 大学（だいがく）に 入 ります。",
+          "meaning_vi": "Năm sau tôi sẽ vào đại học.",
+          "vocabulary": [
+            "大学（だいがく）= đại học"
+          ]
+        },
+        {
+          "sentence": "日本 で 文学（ぶんがく）を 勉強 しています。",
+          "meaning_vi": "Tôi đang học văn học ở Nhật Bản.",
+          "vocabulary": [
+            "文学（ぶんがく）= văn học"
+          ]
+        },
+        {
+          "sentence": "学ぶ（まなぶ）ことは 楽 しいです。",
+          "meaning_vi": "Việc học hỏi rất thú vị.",
+          "vocabulary": [
+            "学ぶ（まなぶ）= học, học hỏi"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 学生",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "がくせい"
+                },
+                {
+                  "id": "b",
+                  "text": "がっせい"
+                },
+                {
+                  "id": "c",
+                  "text": "まなせい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 学校",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "がくこう"
+                },
+                {
+                  "id": "b",
+                  "text": "がっこう"
+                },
+                {
+                  "id": "c",
+                  "text": "がくごう"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 大学",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "だいがく"
+                },
+                {
+                  "id": "b",
+                  "text": "だいがっ"
+                },
+                {
+                  "id": "c",
+                  "text": "おおがく"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 文学",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ぶんがっ"
+                },
+                {
+                  "id": "b",
+                  "text": "ぶんまな"
+                },
+                {
+                  "id": "c",
+                  "text": "ぶんがく"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 学ぶ",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "がくぶ"
+                },
+                {
+                  "id": "b",
+                  "text": "まなぶ"
+                },
+                {
+                  "id": "c",
+                  "text": "がっぶ"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 は 学生（がっせい）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 は 学生（がくせい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 は 学生（まなせい）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 学校（がっこう）へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 学校（がくこう）へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 学校（がくごう）へ 行 きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "兄 は 大学（だいがっ）の 学生 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "兄 は 大学（おおがく）の 学生 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "兄 は 大学（だいがく）の 学生 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本 の 文学（ぶんまな）を 勉強 しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本 の 文学（ぶんがく）を 勉強 しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本 の 文学（ぶんがっ）を 勉強 しています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学ぶ（まなぶ）ことは 楽 しいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "学ぶ（がくぶ）ことは 楽 しいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "学ぶ（がっぶ）ことは 楽 しいです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "妹 は 中学（ちゅうがっ）の 学生 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "妹 は 中学（ちゅうまな）の 学生 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "妹 は 中学（ちゅうがく）の 学生 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来年 大学（だいがく）に 入 ります。"
+                },
+                {
+                  "id": "B",
+                  "text": "来年 大学（だいがっ）に 入 ります。"
+                },
+                {
+                  "id": "C",
+                  "text": "来年 大学（おおがく）に 入 ります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校（がくこう）の 前 に 公園 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校（がっこう）の 前 に 公園 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校（がくごう）の 前 に 公園 があります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学生（がくせい）が 教室 に 入 りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "学生（がっせい）が 教室 に 入 りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "学生（まなせい）が 教室 に 入 りました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "外国語 を 学ぶ（がくぶ）のが 好 きです。"
+                },
+                {
+                  "id": "B",
+                  "text": "外国語 を 学ぶ（がっぶ）のが 好 きです。"
+                },
+                {
+                  "id": "C",
+                  "text": "外国語 を 学ぶ（まなぶ）のが 好 きです。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "校",
+      "han_viet": "Giáo, Hiệu",
+      "kun_reading": [],
+      "on_reading": [
+        "コウ"
+      ],
+      "topic": "学校（がっこう）",
+      "examples": [
+        {
+          "sentence": "毎日 学校（がっこう）へ 行 きます。",
+          "meaning_vi": "Hằng ngày tôi đi đến trường.",
+          "vocabulary": [
+            "学校（がっこう）= trường học"
+          ]
+        },
+        {
+          "sentence": "校内（こうない）に 図書館 があります。",
+          "meaning_vi": "Trong khuôn viên trường có thư viện.",
+          "vocabulary": [
+            "校内（こうない）= trong trường, trong khuôn viên trường"
+          ]
+        },
+        {
+          "sentence": "校長（こうちょう）は 今 教室 に います。",
+          "meaning_vi": "Hiệu trưởng hiện đang ở trong lớp học.",
+          "vocabulary": [
+            "校長（こうちょう）= hiệu trưởng"
+          ]
+        },
+        {
+          "sentence": "兄 は 高校（こうこう）の 学生 です。",
+          "meaning_vi": "Anh trai tôi là học sinh cấp ba.",
+          "vocabulary": [
+            "高校（こうこう）= trường trung học phổ thông, cấp ba"
+          ]
+        },
+        {
+          "sentence": "朝 校門（こうもん）で 先生 に 会 いました。",
+          "meaning_vi": "Buổi sáng tôi đã gặp giáo viên ở cổng trường.",
+          "vocabulary": [
+            "校門（こうもん）= cổng trường"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 学校",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "がくこう"
+                },
+                {
+                  "id": "b",
+                  "text": "がっこう"
+                },
+                {
+                  "id": "c",
+                  "text": "がっごう"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 2,
+              "question": "2. 校内",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こうない"
+                },
+                {
+                  "id": "b",
+                  "text": "がくない"
+                },
+                {
+                  "id": "c",
+                  "text": "こううち"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 3,
+              "question": "3. 校長",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "がくちょう"
+                },
+                {
+                  "id": "b",
+                  "text": "こうなが"
+                },
+                {
+                  "id": "c",
+                  "text": "こうちょう"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 高校",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こうこう"
+                },
+                {
+                  "id": "b",
+                  "text": "こうがく"
+                },
+                {
+                  "id": "c",
+                  "text": "たかこう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 校門",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "がくもん"
+                },
+                {
+                  "id": "b",
+                  "text": "こうもん"
+                },
+                {
+                  "id": "c",
+                  "text": "こうかど"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 学校（がくこう）へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 学校（がっこう）へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 学校（がっごう）へ 行 きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "校内（こうない）に 図書館 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "校内（こううち）に 図書館 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "校内（がくない）に 図書館 があります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "校長（こうなが）は 教室 に います。"
+                },
+                {
+                  "id": "B",
+                  "text": "校長（がくちょう）は 教室 に います。"
+                },
+                {
+                  "id": "C",
+                  "text": "校長（こうちょう）は 教室 に います。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "兄 は 高校（たかこう）の 学生 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "兄 は 高校（こうこう）の 学生 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "兄 は 高校（こうがく）の 学生 です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "朝 校門（こうもん）で 先生 に 会 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "朝 校門（がくもん）で 先生 に 会 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "朝 校門（こうかど）で 先生 に 会 いました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "校内（こううち）では 走 らないでください。"
+                },
+                {
+                  "id": "B",
+                  "text": "校内（がくない）では 走 らないでください。"
+                },
+                {
+                  "id": "C",
+                  "text": "校内（こうない）では 走 らないでください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "高校（こうこう）は 駅 の 近 くに あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "高校（たかこう）は 駅 の 近 くに あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "高校（こうがく）は 駅 の 近 くに あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "校長（がくちょう）と 話 しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "校長（こうちょう）と 話 しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "校長（こうなが）と 話 しました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校（がっごう）の 前 に 公園 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校（がくこう）の 前 に 公園 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校（がっこう）の 前 に 公園 があります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "生徒 が 校門（こうもん）の 前 に います。"
+                },
+                {
+                  "id": "B",
+                  "text": "生徒 が 校門（こうかど）の 前 に います。"
+                },
+                {
+                  "id": "C",
+                  "text": "生徒 が 校門（がくもん）の 前 に います。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "先",
+      "han_viet": "Tiên",
+      "kun_reading": [
+        "さき"
+      ],
+      "on_reading": [
+        "セン"
+      ],
+      "topic": "学校（がっこう）",
+      "examples": [
+        {
+          "sentence": "田中 さんは 日本語 の 先生（せんせい）です。",
+          "meaning_vi": "Thầy/cô Tanaka là giáo viên tiếng Nhật.",
+          "vocabulary": [
+            "先生（せんせい）= giáo viên, thầy/cô"
+          ]
+        },
+        {
+          "sentence": "先生（せんせい）に 質問 しました。",
+          "meaning_vi": "Tôi đã hỏi giáo viên một câu hỏi.",
+          "vocabulary": [
+            "先生（せんせい）= giáo viên, thầy/cô"
+          ]
+        },
+        {
+          "sentence": "先月（せんげつ）学校 の 試験 が ありました。",
+          "meaning_vi": "Tháng trước trường đã có kỳ thi.",
+          "vocabulary": [
+            "先月（せんげつ）= tháng trước"
+          ]
+        },
+        {
+          "sentence": "先週（せんしゅう）図書館 で 勉強 しました。",
+          "meaning_vi": "Tuần trước tôi đã học ở thư viện.",
+          "vocabulary": [
+            "先週（せんしゅう）= tuần trước"
+          ]
+        },
+        {
+          "sentence": "この 先（さき）に 学校 があります。",
+          "meaning_vi": "Phía trước có một trường học.",
+          "vocabulary": [
+            "先（さき）= phía trước, phía xa hơn"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 先生",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "せんせい"
+                },
+                {
+                  "id": "b",
+                  "text": "さきせい"
+                },
+                {
+                  "id": "c",
+                  "text": "せんしょう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 先月",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "さきげつ"
+                },
+                {
+                  "id": "b",
+                  "text": "せんげつ"
+                },
+                {
+                  "id": "c",
+                  "text": "せんがつ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 先週",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "せんしゅう"
+                },
+                {
+                  "id": "b",
+                  "text": "さきしゅう"
+                },
+                {
+                  "id": "c",
+                  "text": "せんしゅ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 先",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "せん"
+                },
+                {
+                  "id": "b",
+                  "text": "さき"
+                },
+                {
+                  "id": "c",
+                  "text": "まえ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "5. 先輩",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "さきはい"
+                },
+                {
+                  "id": "b",
+                  "text": "せんはい"
+                },
+                {
+                  "id": "c",
+                  "text": "せんぱい"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "田中 さんは 日本語 の 先生（せんせい）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "田中 さんは 日本語 の 先生（さきせい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "田中 さんは 日本語 の 先生（せんしょう）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生（さきせい）に 質問 しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生（せんしょう）に 質問 しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生（せんせい）に 質問 しました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先月（さきげつ）学校 の 試験 が ありました。"
+                },
+                {
+                  "id": "B",
+                  "text": "先月（せんげつ）学校 の 試験 が ありました。"
+                },
+                {
+                  "id": "C",
+                  "text": "先月（せんがつ）学校 の 試験 が ありました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先週（せんしゅう）図書館 で 勉強 しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "先週（さきしゅう）図書館 で 勉強 しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "先週（せんしゅ）図書館 で 勉強 しました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 先（まえ）に 学校 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 先（せん）に 学校 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 先（さき）に 学校 があります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 より 先（せん）に 教室 に 入 りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 より 先（さき）に 教室 に 入 りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 より 先（まえ）に 教室 に 入 りました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先輩（せんぱい）に 日本語 を 教 えてもらいました。"
+                },
+                {
+                  "id": "B",
+                  "text": "先輩（せんはい）に 日本語 を 教 えてもらいました。"
+                },
+                {
+                  "id": "C",
+                  "text": "先輩（さきはい）に 日本語 を 教 えてもらいました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先月（せんがつ）新 しい 先生 が 来 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "先月（せんげつ）新 しい 先生 が 来 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "先月（さきげつ）新 しい 先生 が 来 ました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先週（さきしゅう）友達 と 学校 で 会 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "先週（せんしゅ）友達 と 学校 で 会 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "先週（せんしゅう）友達 と 学校 で 会 いました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 先（さき）に 大学 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 先（せん）に 大学 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 先（まえ）に 大学 があります。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "生",
+      "han_viet": "Sinh",
+      "kun_reading": [
+        "い - きる",
+        "う - まれる",
+        "なま",
+        "いけ",
+        "は - える"
+      ],
+      "on_reading": [
+        "セイ",
+        "ショウ",
+        "（-ジョウ）"
+      ],
+      "topic": "学校（がっこう）",
+      "examples": [
+        {
+          "sentence": "私 は 大学生（だいがくせい）です。",
+          "meaning_vi": "Tôi là sinh viên đại học.",
+          "vocabulary": [
+            "大学生（だいがくせい）= sinh viên đại học"
+          ]
+        },
+        {
+          "sentence": "一生（いっしょう）日本語 を 勉強 したいです。",
+          "meaning_vi": "Tôi muốn học tiếng Nhật suốt đời.",
+          "vocabulary": [
+            "一生（いっしょう）= cả đời, suốt đời"
+          ]
+        },
+        {
+          "sentence": "この 池 には 魚 が 生きています（いきています）。",
+          "meaning_vi": "Trong cái ao này có cá đang sống.",
+          "vocabulary": [
+            "生きる（いきる）= sống"
+          ]
+        },
+        {
+          "sentence": "私 は 東京 で 生まれました（うまれました）。",
+          "meaning_vi": "Tôi được sinh ra ở Tokyo.",
+          "vocabulary": [
+            "生まれる（うまれる）= được sinh ra"
+          ]
+        },
+        {
+          "sentence": "この 魚 は 生（なま）で 食 べられます。",
+          "meaning_vi": "Loại cá này có thể ăn sống.",
+          "vocabulary": [
+            "生（なま）= sống, tươi, chưa qua chế biến"
+          ]
+        },
+        {
+          "sentence": "庭 に 草 が 生えています（はえています）。",
+          "meaning_vi": "Cỏ đang mọc trong vườn.",
+          "vocabulary": [
+            "生える（はえる）= mọc"
+          ]
+        },
+        {
+          "sentence": "木 に 苔 が 生えました（はえました）。",
+          "meaning_vi": "Rêu đã mọc trên cây.",
+          "vocabulary": [
+            "生える（はえる）= mọc, phát triển"
+          ]
+        },
+        {
+          "sentence": "母 は 生け花（いけばな）を 習 っています。",
+          "meaning_vi": "Mẹ tôi đang học nghệ thuật cắm hoa Ikebana.",
+          "vocabulary": [
+            "生け花（いけばな）= nghệ thuật cắm hoa Nhật Bản"
+          ]
+        },
+        {
+          "sentence": "この 料理 には 生姜（しょうが）を 入 れます。",
+          "meaning_vi": "Món ăn này có cho gừng vào.",
+          "vocabulary": [
+            "生姜（しょうが）= gừng"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 大学生",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "だいがくせい"
+                },
+                {
+                  "id": "b",
+                  "text": "だいがくしょう"
+                },
+                {
+                  "id": "c",
+                  "text": "だいがくなま"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 一生",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いっせい"
+                },
+                {
+                  "id": "b",
+                  "text": "いっしょう"
+                },
+                {
+                  "id": "c",
+                  "text": "いちなま"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 生きる",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "うきる"
+                },
+                {
+                  "id": "b",
+                  "text": "はきる"
+                },
+                {
+                  "id": "c",
+                  "text": "いきる"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 生まれる",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "うまれる"
+                },
+                {
+                  "id": "b",
+                  "text": "いまれる"
+                },
+                {
+                  "id": "c",
+                  "text": "はまれる"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 生",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しょう"
+                },
+                {
+                  "id": "b",
+                  "text": "なま"
+                },
+                {
+                  "id": "c",
+                  "text": "せい"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 6,
+              "question": "6. 生える",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はえる"
+                },
+                {
+                  "id": "b",
+                  "text": "いえる"
+                },
+                {
+                  "id": "c",
+                  "text": "うえる"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 7,
+              "question": "7. 生け花",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "なまけばな"
+                },
+                {
+                  "id": "b",
+                  "text": "いけばな"
+                },
+                {
+                  "id": "c",
+                  "text": "せいけばな"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 8,
+              "question": "8. 生姜",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "せいが"
+                },
+                {
+                  "id": "b",
+                  "text": "なまが"
+                },
+                {
+                  "id": "c",
+                  "text": "しょうが"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 は 大学生（だいがくしょう）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 は 大学生（だいがくせい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 は 大学生（だいがくなま）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "一生（いっしょう）日本語 を 勉強 したいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "一生（いっせい）日本語 を 勉強 したいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "一生（いちしょう）日本語 を 勉強 したいです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 池 には 魚 が 生きています（はきています）。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 池 には 魚 が 生きています（うきています）。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 池 には 魚 が 生きています（いきています）。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 は 東京 で 生まれました（いまれました）。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 は 東京 で 生まれました（うまれました）。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 は 東京 で 生まれました（はまれました）。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 魚 は 生（せい）で 食 べられます。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 魚 は 生（なま）で 食 べられます。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 魚 は 生（しょう）で 食 べられます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "庭 に 草 が 生えています（はえています）。"
+                },
+                {
+                  "id": "B",
+                  "text": "庭 に 草 が 生えています（いえています）。"
+                },
+                {
+                  "id": "C",
+                  "text": "庭 に 草 が 生えています（うえています）。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "母 は 生け花（なまけばな）を 習 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "母 は 生け花（せいけばな）を 習 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "母 は 生け花（いけばな）を 習 っています。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 料理 には 生姜（なまが）を 入 れます。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 料理 には 生姜（しょうが）を 入 れます。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 料理 には 生姜（せいが）を 入 れます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "赤 ちゃんが 元気 に 生まれました（うまれました）。"
+                },
+                {
+                  "id": "B",
+                  "text": "赤 ちゃんが 元気 に 生まれました（いまれました）。"
+                },
+                {
+                  "id": "C",
+                  "text": "赤 ちゃんが 元気 に 生まれました（なまれました）。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "木 に 苔 が 生えています（うえています）。"
+                },
+                {
+                  "id": "B",
+                  "text": "木 に 苔 が 生えています（いえています）。"
+                },
+                {
+                  "id": "C",
+                  "text": "木 に 苔 が 生えています（はえています）。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "名",
+      "han_viet": "Danh",
+      "kun_reading": [
+        "な"
+      ],
+      "on_reading": [
+        "メイ",
+        "ミョウ"
+      ],
+      "topic": "学校（がっこう）",
+      "examples": [
+        {
+          "sentence": "ここに 名前（なまえ）を 書 いてください。",
+          "meaning_vi": "Hãy viết tên vào đây.",
+          "vocabulary": [
+            "名前（なまえ）= tên"
+          ]
+        },
+        {
+          "sentence": "学生 の 氏名（しめい）を 確認 します。",
+          "meaning_vi": "Tôi kiểm tra họ tên của học sinh/sinh viên.",
+          "vocabulary": [
+            "氏名（しめい）= họ tên, họ và tên đầy đủ"
+          ]
+        },
+        {
+          "sentence": "この 学校 は 有名（ゆうめい）です。",
+          "meaning_vi": "Ngôi trường này nổi tiếng.",
+          "vocabulary": [
+            "有名（ゆうめい）= nổi tiếng"
+          ]
+        },
+        {
+          "sentence": "教室 に 学生 が 十名（じゅうめい）います。",
+          "meaning_vi": "Trong lớp học có 10 học sinh/sinh viên.",
+          "vocabulary": [
+            "十名（じゅうめい）= 10 người (cách đếm lịch sự/trang trọng)"
+          ]
+        },
+        {
+          "sentence": "この 寺 の 名前 は 清水寺 という 名（な）です。",
+          "meaning_vi": "Tên của ngôi chùa này là Kiyomizu-dera.",
+          "vocabulary": [
+            "名（な）= tên, danh xưng"
+          ]
+        },
+        {
+          "sentence": "名字（みょうじ）と 名前 を 書 いてください。",
+          "meaning_vi": "Hãy viết họ và tên.",
+          "vocabulary": [
+            "名字（みょうじ）= họ"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 名前",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "なまえ"
+                },
+                {
+                  "id": "b",
+                  "text": "めいまえ"
+                },
+                {
+                  "id": "c",
+                  "text": "みょうまえ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 氏名",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しな"
+                },
+                {
+                  "id": "b",
+                  "text": "しめい"
+                },
+                {
+                  "id": "c",
+                  "text": "しみょう"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 有名",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ゆうめい"
+                },
+                {
+                  "id": "b",
+                  "text": "ゆうな"
+                },
+                {
+                  "id": "c",
+                  "text": "ゆうみょう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 十名",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じゅうな"
+                },
+                {
+                  "id": "b",
+                  "text": "じゅうみょう"
+                },
+                {
+                  "id": "c",
+                  "text": "じゅうめい"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 名字",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "めいじ"
+                },
+                {
+                  "id": "b",
+                  "text": "みょうじ"
+                },
+                {
+                  "id": "c",
+                  "text": "なじ"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ここに 名前（めいまえ）を 書 いてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "ここに 名前（なまえ）を 書 いてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "ここに 名前（みょうまえ）を 書 いてください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学生 の 氏名（しめい）を 確認 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "学生 の 氏名（しな）を 確認 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "学生 の 氏名（しみょう）を 確認 します。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 学校 は 有名（ゆうな）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 学校 は 有名（ゆうみょう）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 学校 は 有名（ゆうめい）です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "教室 に 学生 が 十名（じゅうな）います。"
+                },
+                {
+                  "id": "B",
+                  "text": "教室 に 学生 が 十名（じゅうめい）います。"
+                },
+                {
+                  "id": "C",
+                  "text": "教室 に 学生 が 十名（じゅうみょう）います。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "名（な）を 書 いてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "名（めい）を 書 いてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "名（みょう）を 書 いてください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "名字（めいじ）と 名前 を 書 いてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "名字（なじ）と 名前 を 書 いてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "名字（みょうじ）と 名前 を 書 いてください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 の 名前（なまえ）を 覚 えました。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 の 名前（めいまえ）を 覚 えました。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 の 名前（みょうまえ）を 覚 えました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 大学 は 世界 で 有名（ゆうみょう）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 大学 は 世界 で 有名（ゆうめい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 大学 は 世界 で 有名（ゆうな）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この クラスには 学生 が 二十名（にじゅうめい）います。"
+                },
+                {
+                  "id": "B",
+                  "text": "この クラスには 学生 が 二十名（にじゅうな）います。"
+                },
+                {
+                  "id": "C",
+                  "text": "この クラスには 学生 が 二十名（にじゅうみょう）います。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "名字（なじ）は 田中 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "名字（めいじ）は 田中 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "名字（みょうじ）は 田中 です。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "字",
+      "han_viet": "Tự",
+      "kun_reading": [],
+      "on_reading": [
+        "ジ"
+      ],
+      "topic": "学校（がっこう）",
+      "examples": [
+        {
+          "sentence": "毎日 漢字（かんじ）を 五つ 覚 えます。",
+          "meaning_vi": "Mỗi ngày tôi học thuộc 5 chữ Kanji.",
+          "vocabulary": [
+            "漢字（かんじ）= chữ Kanji"
+          ]
+        },
+        {
+          "sentence": "この 文字（もじ）は 小 さくて 読 めません。",
+          "meaning_vi": "Chữ này nhỏ nên tôi không đọc được.",
+          "vocabulary": [
+            "文字（もじ）= chữ, ký tự"
+          ]
+        },
+        {
+          "sentence": "ノートに 数字（すうじ）を 書 いてください。",
+          "meaning_vi": "Hãy viết các con số vào vở.",
+          "vocabulary": [
+            "数字（すうじ）= chữ số, con số"
+          ]
+        },
+        {
+          "sentence": "名字（みょうじ）と 名前 を 書 いてください。",
+          "meaning_vi": "Hãy viết họ và tên.",
+          "vocabulary": [
+            "名字（みょうじ）= họ"
+          ]
+        },
+        {
+          "sentence": "名前 を ローマ字（ローマじ）で 書 いてください。",
+          "meaning_vi": "Hãy viết tên bằng chữ Latinh (Romaji).",
+          "vocabulary": [
+            "ローマ字（ローマじ）= chữ Latinh, Romaji"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 漢字",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かんじ"
+                },
+                {
+                  "id": "b",
+                  "text": "かんし"
+                },
+                {
+                  "id": "c",
+                  "text": "かんあざ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 文字",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ぶんじ"
+                },
+                {
+                  "id": "b",
+                  "text": "もじ"
+                },
+                {
+                  "id": "c",
+                  "text": "もんじ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 数字",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "すうじ"
+                },
+                {
+                  "id": "b",
+                  "text": "すうし"
+                },
+                {
+                  "id": "c",
+                  "text": "かずじ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 名字",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "めいじ"
+                },
+                {
+                  "id": "b",
+                  "text": "なじ"
+                },
+                {
+                  "id": "c",
+                  "text": "みょうじ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. ローマ字",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ローマし"
+                },
+                {
+                  "id": "b",
+                  "text": "ローマじ"
+                },
+                {
+                  "id": "c",
+                  "text": "ローマもじ"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 漢字（かんじ）を 五つ 覚 えます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 漢字（かんし）を 五つ 覚 えます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 漢字（かんあざ）を 五つ 覚 えます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 文字（ぶんじ）は 小 さくて 読 めません。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 文字（もじ）は 小 さくて 読 めません。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 文字（もんじ）は 小 さくて 読 めません。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ノートに 数字（かずじ）を 書 いてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "ノートに 数字（すうし）を 書 いてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "ノートに 数字（すうじ）を 書 いてください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "名字（みょうじ）と 名前 を 書 いてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "名字（めいじ）と 名前 を 書 いてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "名字（なじ）と 名前 を 書 いてください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "名前 を ローマ字（ローマし）で 書 いてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "名前 を ローマ字（ローマじ）で 書 いてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "名前 を ローマ字（ローマもじ）で 書 いてください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 漢字（かんし）の 意味 を 教 えてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 漢字（かんあざ）の 意味 を 教 えてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 漢字（かんじ）の 意味 を 教 えてください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "黒板 の 文字（もじ）を 読 んでください。"
+                },
+                {
+                  "id": "B",
+                  "text": "黒板 の 文字（ぶんじ）を 読 んでください。"
+                },
+                {
+                  "id": "C",
+                  "text": "黒板 の 文字（もんじ）を 読 んでください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "数字（すうし）を 一 から 十 まで 書 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "数字（すうじ）を 一 から 十 まで 書 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "数字（かずじ）を 一 から 十 まで 書 きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 の 名字（めいじ）は 田中 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 の 名字（なじ）は 田中 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 の 名字（みょうじ）は 田中 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 名前 は ローマ字（ローマじ）で 書 かれています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 名前 は ローマ字（ローマし）で 書 かれています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 名前 は ローマ字（ローマもじ）で 書 かれています。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "本",
+      "han_viet": "Bản, Bổn",
+      "kun_reading": [
+        "もと"
+      ],
+      "on_reading": [
+        "ホン",
+        "（- ボン）",
+        "（- ポン）"
+      ],
+      "topic": "学校（がっこう）",
+      "examples": [
+        {
+          "sentence": "図書館 で 本（ほん）を 借 りました。",
+          "meaning_vi": "Tôi đã mượn sách ở thư viện.",
+          "vocabulary": [
+            "本（ほん）= sách"
+          ]
+        },
+        {
+          "sentence": "日本（にほん）の 学校 で 日本語 を 勉強 しています。",
+          "meaning_vi": "Tôi đang học tiếng Nhật tại một trường ở Nhật Bản.",
+          "vocabulary": [
+            "日本（にほん）= Nhật Bản"
+          ]
+        },
+        {
+          "sentence": "机 の 上 に 鉛筆 が 三本（さんぼん）あります。",
+          "meaning_vi": "Trên bàn có ba cây bút chì.",
+          "vocabulary": [
+            "三本（さんぼん）= ba vật dài"
+          ]
+        },
+        {
+          "sentence": "ペンを 六本（ろっぽん）買 いました。",
+          "meaning_vi": "Tôi đã mua sáu cây bút.",
+          "vocabulary": [
+            "六本（ろっぽん）= sáu vật dài"
+          ]
+        },
+        {
+          "sentence": "この 本（ほん）は 日本語 の 基本（きほん）を 学 ぶための 本（ほん）です。",
+          "meaning_vi": "Cuốn sách này là sách dùng để học những kiến thức cơ bản của tiếng Nhật.",
+          "vocabulary": [
+            "基本（きほん）= cơ bản, nền tảng"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 本",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ほん"
+                },
+                {
+                  "id": "b",
+                  "text": "ぼん"
+                },
+                {
+                  "id": "c",
+                  "text": "ぽん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 日本",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "にほん"
+                },
+                {
+                  "id": "b",
+                  "text": "にぼん"
+                },
+                {
+                  "id": "c",
+                  "text": "にぽん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 3,
+              "question": "3. 三本",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "さんほん"
+                },
+                {
+                  "id": "b",
+                  "text": "さんぼん"
+                },
+                {
+                  "id": "c",
+                  "text": "さんぽん"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "4. 六本",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ろくほん"
+                },
+                {
+                  "id": "b",
+                  "text": "ろくぼん"
+                },
+                {
+                  "id": "c",
+                  "text": "ろっぽん"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 本を正す",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ほんをただす"
+                },
+                {
+                  "id": "b",
+                  "text": "もとをただす"
+                },
+                {
+                  "id": "c",
+                  "text": "ぼんをただす"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "図書館 で 本（ぼん）を 借 りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "図書館 で 本（ほん）を 借 りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "図書館 で 本（ぽん）を 借 りました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本（にほん）の 学校 で 日本語 を 勉強 しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本（にぼん）の 学校 で 日本語 を 勉強 しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本（にぽん）の 学校 で 日本語 を 勉強 しています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本語 の 基本（きぼん）を 勉強 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本語 の 基本（きぽん）を 勉強 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本語 の 基本（きほん）を 勉強 します。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "机 の 上 に 鉛筆 が 三本（さんほん）あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "机 の 上 に 鉛筆 が 三本（さんぼん）あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "机 の 上 に 鉛筆 が 三本（さんぽん）あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ペンを 六本（ろっぽん）買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "ペンを 六本（ろくほん）買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "ペンを 六本（ろくぼん）買 いました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "本（ほん）を 正 せば、二人 は 同 じ 学校 の 学生 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "本（ぼん）を 正 せば、二人 は 同 じ 学校 の 学生 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "本（もと）を 正 せば、二人 は 同 じ 学校 の 学生 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "教室 に ペンが 一本（いっぽん）あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "教室 に ペンが 一本（いちほん）あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "教室 に ペンが 一本（いちぼん）あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "鉛筆 を 二本（にぽん）ください。"
+                },
+                {
+                  "id": "B",
+                  "text": "鉛筆 を 二本（にぼん）ください。"
+                },
+                {
+                  "id": "C",
+                  "text": "鉛筆 を 二本（にほん）ください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 は 本（ぽん）を 読 んでいます。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 は 本（ほん）を 読 んでいます。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 は 本（ぼん）を 読 んでいます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ペンを 八本（はちほん）買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "ペンを 八本（はちぼん）買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "ペンを 八本（はっぽん）買 いました。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "体",
+      "han_viet": "Thể",
+      "kun_reading": [
+        "からだ"
+      ],
+      "on_reading": [
+        "タイ"
+      ],
+      "topic": "学校（がっこう）",
+      "examples": [
+        {
+          "sentence": "毎朝 体（からだ）を 動 かします。",
+          "meaning_vi": "Mỗi sáng tôi vận động cơ thể.",
+          "vocabulary": [
+            "体（からだ）= cơ thể"
+          ]
+        },
+        {
+          "sentence": "今日 は 体育（たいいく）の 授業 があります。",
+          "meaning_vi": "Hôm nay có tiết thể dục.",
+          "vocabulary": [
+            "体育（たいいく）= thể dục, giáo dục thể chất"
+          ]
+        },
+        {
+          "sentence": "学生 が 体育館（たいいくかん）で バスケットボールをしています。",
+          "meaning_vi": "Học sinh đang chơi bóng rổ trong nhà thể chất.",
+          "vocabulary": [
+            "体育館（たいいくかん）= nhà thể chất, nhà thi đấu"
+          ]
+        },
+        {
+          "sentence": "体力（たいりょく）をつけるために 毎日 運動 します。",
+          "meaning_vi": "Tôi tập thể dục mỗi ngày để tăng cường thể lực.",
+          "vocabulary": [
+            "体力（たいりょく）= thể lực"
+          ]
+        },
+        {
+          "sentence": "体験（たいけん）から 多 くのことを 学 びました。",
+          "meaning_vi": "Tôi đã học được nhiều điều từ trải nghiệm.",
+          "vocabulary": [
+            "体験（たいけん）= trải nghiệm, kinh nghiệm thực tế"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 体",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "からだ"
+                },
+                {
+                  "id": "b",
+                  "text": "たい"
+                },
+                {
+                  "id": "c",
+                  "text": "からた"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 体育",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "からだいく"
+                },
+                {
+                  "id": "b",
+                  "text": "たいいく"
+                },
+                {
+                  "id": "c",
+                  "text": "たいそだ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 体育館",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たいいくかん"
+                },
+                {
+                  "id": "b",
+                  "text": "たいくかん"
+                },
+                {
+                  "id": "c",
+                  "text": "からだかん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 体力",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "からだりょく"
+                },
+                {
+                  "id": "b",
+                  "text": "たいりき"
+                },
+                {
+                  "id": "c",
+                  "text": "たいりょく"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 体験",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たいけん"
+                },
+                {
+                  "id": "b",
+                  "text": "からだけん"
+                },
+                {
+                  "id": "c",
+                  "text": "たいげん"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎朝 体（たい）を 動 かします。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎朝 体（からだ）を 動 かします。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎朝 体（からた）を 動 かします。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 は 体育（たいいく）の 授業 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 は 体育（たいく）の 授業 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 は 体育（からだいく）の 授業 があります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学生 が 体育館（たいくかん）で 運動 しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "学生 が 体育館（からだかん）で 運動 しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "学生 が 体育館（たいいくかん）で 運動 しています。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 運動 して 体力（からだりょく）をつけます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 運動 して 体力（たいりょく）をつけます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 運動 して 体力（たいりき）をつけます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本 で いろいろな 体験（たいけん）をしました。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本 で いろいろな 体験（たいげん）をしました。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本 で いろいろな 体験（からだけん）をしました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "運動 の 前 に 体（からだ）を 動 かしてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "運動 の 前 に 体（たい）を 動 かしてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "運動 の 前 に 体（からた）を 動 かしてください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "体育館（からだかん）は 学校 の 後 ろに あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "体育館（たいいくかん）は 学校 の 後 ろに あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "体育館（たいくかん）は 学校 の 後 ろに あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "体育（からだいく）が 好 きな 学生 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "体育（たいく）が 好 きな 学生 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "体育（たいいく）が 好 きな 学生 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 仕事 には 体力（たいりょく）が 必要 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 仕事 には 体力（たいりき）が 必要 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 仕事 には 体力（からだりょく）が 必要 です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 で 日本 の 文化 を 体験（たいげん）しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 で 日本 の 文化 を 体験（たいけん）しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 で 日本 の 文化 を 体験（からだけん）しました。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "大",
+      "han_viet": "Đại",
+      "kun_reading": [
+        "おお - きい"
+      ],
+      "on_reading": [
+        "ダイ",
+        "タイ"
+      ],
+      "topic": "学校（がっこう）",
+      "examples": [
+        {
+          "sentence": "この 学校 は とても 大きい（おおきい）です。",
+          "meaning_vi": "Ngôi trường này rất lớn.",
+          "vocabulary": [
+            "大きい（おおきい）= to, lớn"
+          ]
+        },
+        {
+          "sentence": "兄 は 大学生（だいがくせい）です。",
+          "meaning_vi": "Anh trai tôi là sinh viên đại học.",
+          "vocabulary": [
+            "大学生（だいがくせい）= sinh viên đại học"
+          ]
+        },
+        {
+          "sentence": "来年 大学（だいがく）に 入 ります。",
+          "meaning_vi": "Năm sau tôi sẽ vào đại học.",
+          "vocabulary": [
+            "大学（だいがく）= đại học"
+          ]
+        },
+        {
+          "sentence": "この 試験 は とても 大切（たいせつ）です。",
+          "meaning_vi": "Kỳ thi này rất quan trọng.",
+          "vocabulary": [
+            "大切（たいせつ）= quan trọng, quý giá"
+          ]
+        },
+        {
+          "sentence": "先生 の 話 を 聞 くことは 大事（だいじ）です。",
+          "meaning_vi": "Việc lắng nghe giáo viên nói là quan trọng.",
+          "vocabulary": [
+            "大事（だいじ）= quan trọng"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 大きい",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おおきい"
+                },
+                {
+                  "id": "b",
+                  "text": "だいきい"
+                },
+                {
+                  "id": "c",
+                  "text": "たいきい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 大学",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たいがく"
+                },
+                {
+                  "id": "b",
+                  "text": "だいがく"
+                },
+                {
+                  "id": "c",
+                  "text": "おおがく"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 大学生",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "だいがくせい"
+                },
+                {
+                  "id": "b",
+                  "text": "たいがくせい"
+                },
+                {
+                  "id": "c",
+                  "text": "おおがくせい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 大切",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "だいせつ"
+                },
+                {
+                  "id": "b",
+                  "text": "おおせつ"
+                },
+                {
+                  "id": "c",
+                  "text": "たいせつ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 大事",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たいじ"
+                },
+                {
+                  "id": "b",
+                  "text": "だいじ"
+                },
+                {
+                  "id": "c",
+                  "text": "おおじ"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 学校 は とても 大きい（だいきい）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 学校 は とても 大きい（おおきい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 学校 は とても 大きい（たいきい）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "兄 は 大学生（だいがくせい）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "兄 は 大学生（たいがくせい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "兄 は 大学生（おおがくせい）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来年 大学（おおがく）に 入 ります。"
+                },
+                {
+                  "id": "B",
+                  "text": "来年 大学（たいがく）に 入 ります。"
+                },
+                {
+                  "id": "C",
+                  "text": "来年 大学（だいがく）に 入 ります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 試験 は とても 大切（だいせつ）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 試験 は とても 大切（たいせつ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 試験 は とても 大切（おおせつ）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 の 話 を 聞 くことは 大事（だいじ）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 の 話 を 聞 くことは 大事（たいじ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 の 話 を 聞 くことは 大事（おおじ）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "図書館 は 大きい（たいきい）建物 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "図書館 は 大きい（だいきい）建物 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "図書館 は 大きい（おおきい）建物 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "姉 は 東京 の 大学（だいがく）で 勉強 しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "姉 は 東京 の 大学（たいがく）で 勉強 しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "姉 は 東京 の 大学（おおがく）で 勉強 しています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 勉強 することは 大切（おおせつ）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 勉強 することは 大切（たいせつ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 勉強 することは 大切（だいせつ）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 教室 には 大きい（だいきい）机 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 教室 には 大きい（おおきい）机 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 教室 には 大きい（たいきい）机 があります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "試験 の 前 に 休 むことも 大事（たいじ）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "試験 の 前 に 休 むことも 大事（おおじ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "試験 の 前 に 休 むことも 大事（だいじ）です。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "小",
+      "han_viet": "Tiểu",
+      "kun_reading": [
+        "ちい - さい",
+        "こ"
+      ],
+      "on_reading": [
+        "ショウ"
+      ],
+      "topic": "学校（がっこう）",
+      "examples": [
+        {
+          "sentence": "この 教室 は 少 し 小さい（ちいさい）です。",
+          "meaning_vi": "Phòng học này hơi nhỏ.",
+          "vocabulary": [
+            "小さい（ちいさい）= nhỏ, bé"
+          ]
+        },
+        {
+          "sentence": "妹 は 小学校（しょうがっこう）へ 行 っています。",
+          "meaning_vi": "Em gái tôi đang học tiểu học.",
+          "vocabulary": [
+            "小学校（しょうがっこう）= trường tiểu học"
+          ]
+        },
+        {
+          "sentence": "弟 は 小学生（しょうがくせい）です。",
+          "meaning_vi": "Em trai tôi là học sinh tiểu học.",
+          "vocabulary": [
+            "小学生（しょうがくせい）= học sinh tiểu học"
+          ]
+        },
+        {
+          "sentence": "図書館 では 小声（こごえ）で 話 してください。",
+          "meaning_vi": "Trong thư viện, hãy nói nhỏ.",
+          "vocabulary": [
+            "小声（こごえ）= giọng nhỏ, tiếng nói nhỏ"
+          ]
+        },
+        {
+          "sentence": "ノートに 小文字（こもじ）で 書 いてください。",
+          "meaning_vi": "Hãy viết bằng chữ thường vào vở.",
+          "vocabulary": [
+            "小文字（こもじ）= chữ thường, chữ cái viết thường"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 小さい",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ちいさい"
+                },
+                {
+                  "id": "b",
+                  "text": "しょうさい"
+                },
+                {
+                  "id": "c",
+                  "text": "こさい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 小学校",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こがっこう"
+                },
+                {
+                  "id": "b",
+                  "text": "しょうがっこう"
+                },
+                {
+                  "id": "c",
+                  "text": "ちいがっこう"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 小学生",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しょうがくせい"
+                },
+                {
+                  "id": "b",
+                  "text": "こがくせい"
+                },
+                {
+                  "id": "c",
+                  "text": "ちいがくせい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 小声",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しょうごえ"
+                },
+                {
+                  "id": "b",
+                  "text": "ちいごえ"
+                },
+                {
+                  "id": "c",
+                  "text": "こごえ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 小文字",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こもじ"
+                },
+                {
+                  "id": "b",
+                  "text": "しょうもじ"
+                },
+                {
+                  "id": "c",
+                  "text": "ちいもじ"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 教室 は 少 し 小さい（しょうさい）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 教室 は 少 し 小さい（ちいさい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 教室 は 少 し 小さい（こさい）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "妹 は 小学校（しょうがっこう）へ 行 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "妹 は 小学校（こがっこう）へ 行 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "妹 は 小学校（ちいがっこう）へ 行 っています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "弟 は 小学生（こがくせい）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "弟 は 小学生（ちいがくせい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "弟 は 小学生（しょうがくせい）です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "図書館 では 小声（しょうごえ）で 話 してください。"
+                },
+                {
+                  "id": "B",
+                  "text": "図書館 では 小声（こごえ）で 話 してください。"
+                },
+                {
+                  "id": "C",
+                  "text": "図書館 では 小声（ちいごえ）で 話 してください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ノートに 小文字（こもじ）で 書 いてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "ノートに 小文字（しょうもじ）で 書 いてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "ノートに 小文字（ちいもじ）で 書 いてください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "小さい（こさい）字 で 書 かないでください。"
+                },
+                {
+                  "id": "B",
+                  "text": "小さい（しょうさい）字 で 書 かないでください。"
+                },
+                {
+                  "id": "C",
+                  "text": "小さい（ちいさい）字 で 書 かないでください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "小学校（こがっこう）の 前 に 公園 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "小学校（しょうがっこう）の 前 に 公園 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "小学校（ちいがっこう）の 前 に 公園 があります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "小学生（しょうがくせい）が 教室 に 入 りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "小学生（こがくせい）が 教室 に 入 りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "小学生（ちいがくせい）が 教室 に 入 りました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 に 小声（しょうごえ）で 質問 しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 に 小声（ちいごえ）で 質問 しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 に 小声（こごえ）で 質問 しました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "英語 の 小文字（こもじ）を 練習 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "英語 の 小文字（しょうもじ）を 練習 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "英語 の 小文字（ちいもじ）を 練習 します。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "高",
+      "han_viet": "Cao",
+      "kun_reading": [
+        "たか - い"
+      ],
+      "on_reading": [
+        "コウ"
+      ],
+      "topic": "学校（がっこう）",
+      "examples": [
+        {
+          "sentence": "この 学校 の 建物 は 高い（たかい）です。",
+          "meaning_vi": "Tòa nhà của trường này cao.",
+          "vocabulary": [
+            "高い（たかい）= cao"
+          ]
+        },
+        {
+          "sentence": "兄 は 高校生（こうこうせい）です。",
+          "meaning_vi": "Anh trai tôi là học sinh trung học phổ thông.",
+          "vocabulary": [
+            "高校生（こうこうせい）= học sinh trung học phổ thông"
+          ]
+        },
+        {
+          "sentence": "姉 は 高校（こうこう）で 英語 を 勉強 しています。",
+          "meaning_vi": "Chị gái tôi học tiếng Anh ở trường trung học phổ thông.",
+          "vocabulary": [
+            "高校（こうこう）= trường trung học phổ thông"
+          ]
+        },
+        {
+          "sentence": "この 学校 は 高学年（こうがくねん）の 教室 が 二階 に あります。",
+          "meaning_vi": "Ở trường này, lớp học của các khối lớp trên nằm ở tầng hai.",
+          "vocabulary": [
+            "高学年（こうがくねん）= các khối/lớp trên"
+          ]
+        },
+        {
+          "sentence": "この 学校 は 教育 の 質 が 高い（たかい）です。",
+          "meaning_vi": "Trường này có chất lượng giáo dục cao.",
+          "vocabulary": [
+            "高い（たかい）= cao"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 高い",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たかい"
+                },
+                {
+                  "id": "b",
+                  "text": "こうい"
+                },
+                {
+                  "id": "c",
+                  "text": "たか"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 高校",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たかこう"
+                },
+                {
+                  "id": "b",
+                  "text": "こうこう"
+                },
+                {
+                  "id": "c",
+                  "text": "こうがく"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 高校生",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こうこうせい"
+                },
+                {
+                  "id": "b",
+                  "text": "たかこうせい"
+                },
+                {
+                  "id": "c",
+                  "text": "こうがくせい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 高学年",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たかがくねん"
+                },
+                {
+                  "id": "b",
+                  "text": "こうがくねん"
+                },
+                {
+                  "id": "c",
+                  "text": "こうがくとし"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "5. 高い",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こうい"
+                },
+                {
+                  "id": "b",
+                  "text": "たかい"
+                },
+                {
+                  "id": "c",
+                  "text": "こうかい"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 学校 の 建物 は 高い（こうい）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 学校 の 建物 は 高い（たかい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 学校 の 建物 は 高い（こうかい）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "兄 は 高校生（こうこうせい）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "兄 は 高校生（たかこうせい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "兄 は 高校生（こうがくせい）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "姉 は 高校（こうがく）で 英語 を 勉強 しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "姉 は 高校（たかこう）で 英語 を 勉強 しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "姉 は 高校（こうこう）で 英語 を 勉強 しています。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "高学年（たかがくねん）の 教室 は 二階 に あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "高学年（こうがくねん）の 教室 は 二階 に あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "高学年（こうがくとし）の 教室 は 二階 に あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 学校 は 教育 の 質 が 高い（たかい）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 学校 は 教育 の 質 が 高い（こうい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 学校 は 教育 の 質 が 高い（こうかい）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 高い（こうい）建物 は 学校 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 高い（こうかい）建物 は 学校 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 高い（たかい）建物 は 学校 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来年 高校（こうこう）に 入 ります。"
+                },
+                {
+                  "id": "B",
+                  "text": "来年 高校（たかこう）に 入 ります。"
+                },
+                {
+                  "id": "C",
+                  "text": "来年 高校（こうがく）に 入 ります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "高校生（たかこうせい）が 体育館 に 集 まりました。"
+                },
+                {
+                  "id": "B",
+                  "text": "高校生（こうこうせい）が 体育館 に 集 まりました。"
+                },
+                {
+                  "id": "C",
+                  "text": "高校生（こうがくせい）が 体育館 に 集 まりました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "高学年（こうがくねん）の 学生 が 発表 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "高学年（たかがくねん）の 学生 が 発表 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "高学年（こうがくとし）の 学生 が 発表 します。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 本 は 値段 が 高い（こうい）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 本 は 値段 が 高い（こうかい）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 本 は 値段 が 高い（たかい）です。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "友",
+      "han_viet": "Hữu",
+      "kun_reading": [
+        "とも"
+      ],
+      "on_reading": [
+        "ユウ"
+      ],
+      "topic": "学校（がっこう）",
+      "examples": [
+        {
+          "sentence": "学校 で 友達（ともだち）に 会 いました。",
+          "meaning_vi": "Tôi đã gặp bạn ở trường.",
+          "vocabulary": [
+            "友達（ともだち）= bạn, bạn bè"
+          ]
+        },
+        {
+          "sentence": "田中 さんは 私 の 親友（しんゆう）です。",
+          "meaning_vi": "Tanaka là bạn thân của tôi.",
+          "vocabulary": [
+            "親友（しんゆう）= bạn thân"
+          ]
+        },
+        {
+          "sentence": "新 しい クラスで 友（とも）が できました。",
+          "meaning_vi": "Tôi đã có bạn ở lớp mới.",
+          "vocabulary": [
+            "友（とも）= bạn, người bạn"
+          ]
+        },
+        {
+          "sentence": "学校 で 友人（ゆうじん）と 一緒 に 勉強 しました。",
+          "meaning_vi": "Tôi đã học cùng một người bạn ở trường.",
+          "vocabulary": [
+            "友人（ゆうじん）= bạn, bạn bè"
+          ]
+        },
+        {
+          "sentence": "クラスの 友情（ゆうじょう）を 大切 にしたいです。",
+          "meaning_vi": "Tôi muốn trân trọng tình bạn trong lớp.",
+          "vocabulary": [
+            "友情（ゆうじょう）= tình bạn"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 友達",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ともだち"
+                },
+                {
+                  "id": "b",
+                  "text": "ゆうだち"
+                },
+                {
+                  "id": "c",
+                  "text": "ともたち"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 親友",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しんとも"
+                },
+                {
+                  "id": "b",
+                  "text": "しんゆう"
+                },
+                {
+                  "id": "c",
+                  "text": "おやゆう"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 友",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ゆう"
+                },
+                {
+                  "id": "b",
+                  "text": "とも"
+                },
+                {
+                  "id": "c",
+                  "text": "ともだち"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "4. 友人",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ともじん"
+                },
+                {
+                  "id": "b",
+                  "text": "ゆうにん"
+                },
+                {
+                  "id": "c",
+                  "text": "ゆうじん"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 友情",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ゆうじょう"
+                },
+                {
+                  "id": "b",
+                  "text": "ともじょう"
+                },
+                {
+                  "id": "c",
+                  "text": "ゆうしょう"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 で 友達（ゆうだち）に 会 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 で 友達（ともだち）に 会 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 で 友達（ともたち）に 会 いました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "田中 さんは 私 の 親友（しんゆう）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "田中 さんは 私 の 親友（しんとも）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "田中 さんは 私 の 親友（おやゆう）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "新 しい クラスで 友（ゆう）が できました。"
+                },
+                {
+                  "id": "B",
+                  "text": "新 しい クラスで 友（ともだち）が できました。"
+                },
+                {
+                  "id": "C",
+                  "text": "新 しい クラスで 友（とも）が できました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 で 友人（ともじん）と 一緒 に 勉強 しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 で 友人（ゆうじん）と 一緒 に 勉強 しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 で 友人（ゆうにん）と 一緒 に 勉強 しました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "クラスの 友情（ゆうじょう）を 大切 にしたいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "クラスの 友情（ともじょう）を 大切 にしたいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "クラスの 友情（ゆうしょう）を 大切 にしたいです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "友達（ともたち）と 図書館 で 勉強 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "友達（ゆうだち）と 図書館 で 勉強 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "友達（ともだち）と 図書館 で 勉強 します。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "彼 は 高校 からの 親友（おやゆう）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "彼 は 高校 からの 親友（しんゆう）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "彼 は 高校 からの 親友（しんとも）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本人 の 友（とも）が できました。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本人 の 友（ゆう）が できました。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本人 の 友（ともだち）が できました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "大学 で 新 しい 友人（ゆうにん）に 会 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "大学 で 新 しい 友人（ともじん）に 会 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "大学 で 新 しい 友人（ゆうじん）に 会 いました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "スポーツを 通 して 友情（ともじょう）が 深 まりました。"
+                },
+                {
+                  "id": "B",
+                  "text": "スポーツを 通 して 友情（ゆうじょう）が 深 まりました。"
+                },
+                {
+                  "id": "C",
+                  "text": "スポーツを 通 して 友情（ゆうしょう）が 深 まりました。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "入",
+      "han_viet": "Nhập",
+      "kun_reading": [
+        "い - れる",
+        "はい - る"
+      ],
+      "on_reading": [
+        "ニュウ"
+      ],
+      "topic": "学校（がっこう）",
+      "examples": [
+        {
+          "sentence": "学生 が 教室 に 入（はい）ります。",
+          "meaning_vi": "Học sinh đi vào lớp học.",
+          "vocabulary": [
+            "入る（はいる）= vào, đi vào"
+          ]
+        },
+        {
+          "sentence": "本 を かばんに 入（い）れます。",
+          "meaning_vi": "Tôi cho sách vào cặp.",
+          "vocabulary": [
+            "入れる（いれる）= cho vào, bỏ vào"
+          ]
+        },
+        {
+          "sentence": "来年 大学 に 入学（にゅうがく）します。",
+          "meaning_vi": "Năm sau tôi sẽ nhập học đại học.",
+          "vocabulary": [
+            "入学（にゅうがく）= nhập học"
+          ]
+        },
+        {
+          "sentence": "四月 に 入学式（にゅうがくしき）があります。",
+          "meaning_vi": "Tháng Tư có lễ nhập học.",
+          "vocabulary": [
+            "入学式（にゅうがくしき）= lễ nhập học"
+          ]
+        },
+        {
+          "sentence": "図書館 の 入口（いりぐち）は あそこです。",
+          "meaning_vi": "Lối vào của thư viện ở đằng kia.",
+          "vocabulary": [
+            "入口（いりぐち）= lối vào, cửa vào"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 入る",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はいる"
+                },
+                {
+                  "id": "b",
+                  "text": "いる"
+                },
+                {
+                  "id": "c",
+                  "text": "にゅうる"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 入れる",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はいれる"
+                },
+                {
+                  "id": "b",
+                  "text": "いれる"
+                },
+                {
+                  "id": "c",
+                  "text": "にゅうれる"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 入学",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いがく"
+                },
+                {
+                  "id": "b",
+                  "text": "はいがく"
+                },
+                {
+                  "id": "c",
+                  "text": "にゅうがく"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 入学式",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "にゅうがくしき"
+                },
+                {
+                  "id": "b",
+                  "text": "いがくしき"
+                },
+                {
+                  "id": "c",
+                  "text": "はいがくしき"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 入口",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はいぐち"
+                },
+                {
+                  "id": "b",
+                  "text": "いりぐち"
+                },
+                {
+                  "id": "c",
+                  "text": "にゅうぐち"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学生 が 教室 に 入ります（いります）。"
+                },
+                {
+                  "id": "B",
+                  "text": "学生 が 教室 に 入ります（はいります）。"
+                },
+                {
+                  "id": "C",
+                  "text": "学生 が 教室 に 入ります（にゅうります）。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "本 を かばんに 入れます（いれます）。"
+                },
+                {
+                  "id": "B",
+                  "text": "本 を かばんに 入れます（はいれます）。"
+                },
+                {
+                  "id": "C",
+                  "text": "本 を かばんに 入れます（にゅうれます）。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来年 大学 に 入学（はいがく）します。"
+                },
+                {
+                  "id": "B",
+                  "text": "来年 大学 に 入学（いがく）します。"
+                },
+                {
+                  "id": "C",
+                  "text": "来年 大学 に 入学（にゅうがく）します。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "四月 に 入学式（いがくしき）があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "四月 に 入学式（にゅうがくしき）があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "四月 に 入学式（はいがくしき）があります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "図書館 の 入口（いりぐち）は あそこです。"
+                },
+                {
+                  "id": "B",
+                  "text": "図書館 の 入口（はいぐち）は あそこです。"
+                },
+                {
+                  "id": "C",
+                  "text": "図書館 の 入口（にゅうぐち）は あそこです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 が 教室 に 入りました（にゅうりました）。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 が 教室 に 入りました（いりました）。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 が 教室 に 入りました（はいりました）。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "名前 を パソコンに 入れます（はいれます）。"
+                },
+                {
+                  "id": "B",
+                  "text": "名前 を パソコンに 入れます（いれます）。"
+                },
+                {
+                  "id": "C",
+                  "text": "名前 を パソコンに 入れます（にゅうれます）。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "妹 は 小学校 に 入学（にゅうがく）しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "妹 は 小学校 に 入学（はいがく）しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "妹 は 小学校 に 入学（いがく）しました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 の 入口（にゅうぐち）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 の 入口（いりぐち）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 の 入口（はいぐち）で 友達 を 待 ちます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "入学式（はいがくしき）で 先生 の 話 を 聞 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "入学式（いがくしき）で 先生 の 話 を 聞 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "入学式（にゅうがくしき）で 先生 の 話 を 聞 きました。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "出",
+      "han_viet": "Xuất",
+      "kun_reading": [
+        "で - る",
+        "だ - す"
+      ],
+      "on_reading": [
+        "シュツ",
+        "（シュッ-）"
+      ],
+      "topic": "学校（がっこう）",
+      "examples": [
+        {
+          "sentence": "学生 が 教室 から 出ます（でます）。",
+          "meaning_vi": "Học sinh đi ra khỏi lớp học.",
+          "vocabulary": [
+            "出る（でる）= ra, đi ra"
+          ]
+        },
+        {
+          "sentence": "かばんから 本 を 出します（だします）。",
+          "meaning_vi": "Tôi lấy sách ra khỏi cặp.",
+          "vocabulary": [
+            "出す（だす）= lấy ra, đưa ra"
+          ]
+        },
+        {
+          "sentence": "毎日 授業 に 出席（しゅっせき）します。",
+          "meaning_vi": "Hằng ngày tôi tham dự lớp học.",
+          "vocabulary": [
+            "出席（しゅっせき）= tham dự, có mặt"
+          ]
+        },
+        {
+          "sentence": "宿題 を 先生 に 提出（ていしゅつ）しました。",
+          "meaning_vi": "Tôi đã nộp bài tập về nhà cho giáo viên.",
+          "vocabulary": [
+            "提出（ていしゅつ）= nộp, trình ra"
+          ]
+        },
+        {
+          "sentence": "学校 の 出口（でぐち）は あそこです。",
+          "meaning_vi": "Lối ra của trường ở đằng kia.",
+          "vocabulary": [
+            "出口（でぐち）= lối ra, cửa ra"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 出る",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "でる"
+                },
+                {
+                  "id": "b",
+                  "text": "だる"
+                },
+                {
+                  "id": "c",
+                  "text": "しゅつる"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 出す",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "です"
+                },
+                {
+                  "id": "b",
+                  "text": "だす"
+                },
+                {
+                  "id": "c",
+                  "text": "しゅつす"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 出席",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しゅつせき"
+                },
+                {
+                  "id": "b",
+                  "text": "でせき"
+                },
+                {
+                  "id": "c",
+                  "text": "しゅっせき"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 提出",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ていしゅつ"
+                },
+                {
+                  "id": "b",
+                  "text": "ていで"
+                },
+                {
+                  "id": "c",
+                  "text": "ていだ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 出口",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "だぐち"
+                },
+                {
+                  "id": "b",
+                  "text": "でぐち"
+                },
+                {
+                  "id": "c",
+                  "text": "しゅつぐち"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学生 が 教室 から 出ます（だます）。"
+                },
+                {
+                  "id": "B",
+                  "text": "学生 が 教室 から 出ます（でます）。"
+                },
+                {
+                  "id": "C",
+                  "text": "学生 が 教室 から 出ます（しゅつます）。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "かばんから 本 を 出します（だします）。"
+                },
+                {
+                  "id": "B",
+                  "text": "かばんから 本 を 出します（でします）。"
+                },
+                {
+                  "id": "C",
+                  "text": "かばんから 本 を 出します（しゅつします）。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 授業 に 出席（でせき）します。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 授業 に 出席（しゅつせき）します。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 授業 に 出席（しゅっせき）します。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "宿題 を 先生 に 提出（ていで）しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "宿題 を 先生 に 提出（ていしゅつ）しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "宿題 を 先生 に 提出（ていだ）しました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 の 出口（でぐち）は あそこです。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 の 出口（だぐち）は あそこです。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 の 出口（しゅつぐち）は あそこです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "授業 が 終 わって 教室 から 出ました（しゅつました）。"
+                },
+                {
+                  "id": "B",
+                  "text": "授業 が 終 わって 教室 から 出ました（だました）。"
+                },
+                {
+                  "id": "C",
+                  "text": "授業 が 終 わって 教室 から 出ました（でました）。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "机 の 中 から ノートを 出します（でします）。"
+                },
+                {
+                  "id": "B",
+                  "text": "机 の 中 から ノートを 出します（だします）。"
+                },
+                {
+                  "id": "C",
+                  "text": "机 の 中 から ノートを 出します（しゅつします）。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 は クラスの 全員 が 出席（しゅっせき）しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 は クラスの 全員 が 出席（しゅつせき）しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 は クラスの 全員 が 出席（でせき）しました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "レポートを 明日 提出（ていだ）します。"
+                },
+                {
+                  "id": "B",
+                  "text": "レポートを 明日 提出（ていで）します。"
+                },
+                {
+                  "id": "C",
+                  "text": "レポートを 明日 提出（ていしゅつ）します。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "体育館 の 出口（しゅつぐち）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "B",
+                  "text": "体育館 の 出口（でぐち）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "C",
+                  "text": "体育館 の 出口（だぐち）で 友達 を 待 ちます。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "門",
+      "han_viet": "Môn",
+      "kun_reading": [],
+      "on_reading": [
+        "モン"
+      ],
+      "topic": "学校（がっこう）",
+      "examples": [
+        {
+          "sentence": "学校 の 校門（こうもん）で 友達 を 待 ちます。",
+          "meaning_vi": "Tôi đợi bạn ở cổng trường.",
+          "vocabulary": [
+            "校門（こうもん）= cổng trường"
+          ]
+        },
+        {
+          "sentence": "毎朝 正門（せいもん）から 学校 に 入 ります。",
+          "meaning_vi": "Mỗi sáng tôi vào trường từ cổng chính.",
+          "vocabulary": [
+            "正門（せいもん）= cổng chính"
+          ]
+        },
+        {
+          "sentence": "学校 の 裏門（うらもん）は 閉 まっています。",
+          "meaning_vi": "Cổng sau của trường đang đóng.",
+          "vocabulary": [
+            "裏門（うらもん）= cổng sau, cổng phụ"
+          ]
+        },
+        {
+          "sentence": "入学式 の 日、門（もん）の 前 で 写真 を 撮 りました。",
+          "meaning_vi": "Vào ngày lễ nhập học, tôi đã chụp ảnh trước cổng.",
+          "vocabulary": [
+            "門（もん）= cổng"
+          ]
+        },
+        {
+          "sentence": "この 大学 は 医学 の 専門（せんもん）教育 で 有名 です。",
+          "meaning_vi": "Trường đại học này nổi tiếng về đào tạo chuyên môn y học.",
+          "vocabulary": [
+            "専門（せんもん）= chuyên môn, chuyên ngành"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 門",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "もん"
+                },
+                {
+                  "id": "b",
+                  "text": "かん"
+                },
+                {
+                  "id": "c",
+                  "text": "こう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 校門",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "がっもん"
+                },
+                {
+                  "id": "b",
+                  "text": "こうもん"
+                },
+                {
+                  "id": "c",
+                  "text": "こうかど"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 正門",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しょうもん"
+                },
+                {
+                  "id": "b",
+                  "text": "せいかど"
+                },
+                {
+                  "id": "c",
+                  "text": "せいもん"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 裏門",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "うらもん"
+                },
+                {
+                  "id": "b",
+                  "text": "りもん"
+                },
+                {
+                  "id": "c",
+                  "text": "うらかど"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 専門",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "せんかど"
+                },
+                {
+                  "id": "b",
+                  "text": "せんもん"
+                },
+                {
+                  "id": "c",
+                  "text": "せいもん"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 の 校門（こうもん）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 の 校門（こうかど）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 の 校門（がっもん）で 友達 を 待 ちます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎朝 正門（しょうもん）から 学校 に 入 ります。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎朝 正門（せいもん）から 学校 に 入 ります。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎朝 正門（せいかど）から 学校 に 入 ります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 の 裏門（りもん）は 閉 まっています。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 の 裏門（うらかど）は 閉 まっています。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 の 裏門（うらもん）は 閉 まっています。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "門（もん）の 前 で 先生 に 会 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "門（こう）の 前 で 先生 に 会 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "門（かん）の 前 で 先生 に 会 いました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "大学 で 日本語 を 専門（せいもん）に 勉強 しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "大学 で 日本語 を 専門（せんもん）に 勉強 しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "大学 で 日本語 を 専門（せんかど）に 勉強 しています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "授業 の 後、校門（こうかど）で 友達 と 会 います。"
+                },
+                {
+                  "id": "B",
+                  "text": "授業 の 後、校門（がっもん）で 友達 と 会 います。"
+                },
+                {
+                  "id": "C",
+                  "text": "授業 の 後、校門（こうもん）で 友達 と 会 います。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "正門（せいもん）の 近 くに バス停 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "正門（しょうもん）の 近 くに バス停 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "正門（せいかど）の 近 くに バス停 があります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "裏門（りもん）から 学校 の 外 に 出 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "裏門（うらもん）から 学校 の 外 に 出 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "裏門（うらかど）から 学校 の 外 に 出 ました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "入学式 の 日、門（もん）の 前 で 写真 を 撮 りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "入学式 の 日、門（かん）の 前 で 写真 を 撮 りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "入学式 の 日、門（こう）の 前 で 写真 を 撮 りました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 は 教育 の 専門（せいもん）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 は 教育 の 専門（せんかど）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 は 教育 の 専門（せんもん）です。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "level": "N5"
+}

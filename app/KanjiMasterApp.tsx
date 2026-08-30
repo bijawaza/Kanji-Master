@@ -7,6 +7,7 @@ import calendarThumbnail from "../data/thumbnail/カレンダー.png";
 import peopleThumbnail from "../data/thumbnail/人.png";
 import natureThumbnail from "../data/thumbnail/自然.png";
 import placesThumbnail from "../data/thumbnail/ばしょ.png";
+import schoolThumbnail from "../data/thumbnail/学校.png";
 
 export type KanjiExample = {
   sentence: string;
@@ -202,6 +203,12 @@ const TOPIC_META: Record<string, TopicMeta> = {
     title: "ばしょ",
     description: "Địa điểm, vị trí và nơi chốn cơ bản",
     thumbnail: placesThumbnail,
+  },
+  "学校（がっこう）": {
+    icon: "GAKKO",
+    title: "学校",
+    description: "Trường học, lớp học và sinh hoạt học đường",
+    thumbnail: schoolThumbnail,
   },
 };
 

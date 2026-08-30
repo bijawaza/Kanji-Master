@@ -3,10 +3,10 @@
 import Image, { type StaticImageData } from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
 import numbersThumbnail from "../data/thumbnail/数字.png";
-import calendarThumbnail from "../data/thumbnail/カレンダー.png";
+import calendarThumbnail from "../data/thumbnail/カレンダー.png";
 import peopleThumbnail from "../data/thumbnail/人.png";
 import natureThumbnail from "../data/thumbnail/自然.png";
-import placesThumbnail from "../data/thumbnail/ばしょ.png";
+import placesThumbnail from "../data/thumbnail/ばしょ.png";
 
 export type KanjiExample = {
   sentence: string;

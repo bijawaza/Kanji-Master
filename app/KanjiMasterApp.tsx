@@ -8,6 +8,7 @@ import peopleThumbnail from "../data/thumbnail/人.png";
 import natureThumbnail from "../data/thumbnail/自然.png";
 import placesThumbnail from "../data/thumbnail/ばしょ.png";
 import schoolThumbnail from "../data/thumbnail/学校.png";
+import familyThumbnail from "../data/thumbnail/家族.png";
 
 export type KanjiExample = {
   sentence: string;
@@ -209,6 +210,12 @@ const TOPIC_META: Record<string, TopicMeta> = {
     title: "学校",
     description: "Trường học, lớp học và sinh hoạt học đường",
     thumbnail: schoolThumbnail,
+  },
+  "かぞく": {
+    icon: "KAZOKU",
+    title: "家族",
+    description: "Gia đình và các thành viên trong nhà",
+    thumbnail: familyThumbnail,
   },
 };
 

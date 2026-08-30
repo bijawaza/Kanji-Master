@@ -1,0 +1,2440 @@
+{
+  "version": "1.0",
+  "language": "ja",
+  "content_type": "kanji",
+  "items": [
+    {
+      "kanji": "父",
+      "han_viet": "Phụ",
+      "kun_reading": [
+        "ちち",
+        "とお"
+      ],
+      "on_reading": [
+        "フ"
+      ],
+      "topic": "かぞく",
+      "examples": [
+        {
+          "sentence": "父（ちち）は 会社 で 働 いています。",
+          "meaning_vi": "Bố tôi làm việc ở công ty.",
+          "vocabulary": [
+            "父（ちち）= bố, cha (của mình)"
+          ]
+        },
+        {
+          "sentence": "お父さん（おとうさん）は お元気 ですか。",
+          "meaning_vi": "Bố của bạn có khỏe không?",
+          "vocabulary": [
+            "お父さん（おとうさん）= bố, cha (cách gọi hoặc nói về bố của người khác)"
+          ]
+        },
+        {
+          "sentence": "父親（ちちおや）は 子供 と 公園 へ 行 きました。",
+          "meaning_vi": "Người bố đã đi công viên cùng con.",
+          "vocabulary": [
+            "父親（ちちおや）= người cha, bố"
+          ]
+        },
+        {
+          "sentence": "祖父（そふ）は 毎朝 散歩 します。",
+          "meaning_vi": "Ông tôi đi dạo mỗi sáng.",
+          "vocabulary": [
+            "祖父（そふ）= ông"
+          ]
+        },
+        {
+          "sentence": "父母（ふぼ）は 子供 の 成長 を 喜 んでいます。",
+          "meaning_vi": "Cha mẹ vui mừng trước sự trưởng thành của con cái.",
+          "vocabulary": [
+            "父母（ふぼ）= cha mẹ"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 父",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ちち"
+                },
+                {
+                  "id": "b",
+                  "text": "とう"
+                },
+                {
+                  "id": "c",
+                  "text": "ふ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. お父さん",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おちちさん"
+                },
+                {
+                  "id": "b",
+                  "text": "おとうさん"
+                },
+                {
+                  "id": "c",
+                  "text": "おふさん"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 父親",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "とうおや"
+                },
+                {
+                  "id": "b",
+                  "text": "ふしん"
+                },
+                {
+                  "id": "c",
+                  "text": "ちちおや"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 祖父",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "そふ"
+                },
+                {
+                  "id": "b",
+                  "text": "そちち"
+                },
+                {
+                  "id": "c",
+                  "text": "そとう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 父母",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ちちはは"
+                },
+                {
+                  "id": "b",
+                  "text": "ふぼ"
+                },
+                {
+                  "id": "c",
+                  "text": "とうぼ"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父（とう）は 会社 で 働 いています。"
+                },
+                {
+                  "id": "B",
+                  "text": "父（ちち）は 会社 で 働 いています。"
+                },
+                {
+                  "id": "C",
+                  "text": "父（ふ）は 会社 で 働 いています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "お父さん（おとうさん）は お元気 ですか。"
+                },
+                {
+                  "id": "B",
+                  "text": "お父さん（おちちさん）は お元気 ですか。"
+                },
+                {
+                  "id": "C",
+                  "text": "お父さん（おふさん）は お元気 ですか。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父親（ふしん）は 子供 と 公園 へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "父親（とうおや）は 子供 と 公園 へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "父親（ちちおや）は 子供 と 公園 へ 行 きました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "祖父（そちち）は 毎朝 散歩 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "祖父（そふ）は 毎朝 散歩 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "祖父（そとう）は 毎朝 散歩 します。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父母（ふぼ）は 東京 に 住 んでいます。"
+                },
+                {
+                  "id": "B",
+                  "text": "父母（ちちはは）は 東京 に 住 んでいます。"
+                },
+                {
+                  "id": "C",
+                  "text": "父母（とうぼ）は 東京 に 住 んでいます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 の 父（ふ）は 料理 が 上手 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 の 父（とう）は 料理 が 上手 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 の 父（ちち）は 料理 が 上手 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "お父さん（おふさん）と 一緒 に 買 い物 へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "お父さん（おとうさん）と 一緒 に 買 い物 へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "お父さん（おちちさん）と 一緒 に 買 い物 へ 行 きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "彼 は 二人 の 子供 の 父親（ちちおや）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "彼 は 二人 の 子供 の 父親（とうおや）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "彼 は 二人 の 子供 の 父親（ふしん）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "夏休 みに 祖父（そとう）の 家 へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "夏休 みに 祖父（そちち）の 家 へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "夏休 みに 祖父（そふ）の 家 へ 行 きました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父母（とうぼ）と 一緒 に 旅行 しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "父母（ふぼ）と 一緒 に 旅行 しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "父母（ちちはは）と 一緒 に 旅行 しました。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "母",
+      "han_viet": "Mẫu",
+      "kun_reading": [
+        "はは",
+        "かあ"
+      ],
+      "on_reading": [
+        "ボ"
+      ],
+      "topic": "かぞく",
+      "examples": [
+        {
+          "sentence": "母（はは）は 料理 が 上手 です。",
+          "meaning_vi": "Mẹ tôi nấu ăn giỏi.",
+          "vocabulary": [
+            "母（はは）= mẹ (của mình)"
+          ]
+        },
+        {
+          "sentence": "お母さん（おかあさん）は お元気 ですか。",
+          "meaning_vi": "Mẹ của bạn có khỏe không?",
+          "vocabulary": [
+            "お母さん（おかあさん）= mẹ (cách gọi mẹ hoặc nói về mẹ của người khác)"
+          ]
+        },
+        {
+          "sentence": "母親（ははおや）は 子供 と 一緒 に 買 い物 へ 行 きました。",
+          "meaning_vi": "Người mẹ đã đi mua sắm cùng con.",
+          "vocabulary": [
+            "母親（ははおや）= người mẹ"
+          ]
+        },
+        {
+          "sentence": "祖母（そぼ）は 毎朝 花 に 水 を やります。",
+          "meaning_vi": "Bà tôi tưới hoa mỗi sáng.",
+          "vocabulary": [
+            "祖母（そぼ）= bà"
+          ]
+        },
+        {
+          "sentence": "父母（ふぼ）は 子供 の 成長 を 喜 んでいます。",
+          "meaning_vi": "Cha mẹ vui mừng trước sự trưởng thành của con cái.",
+          "vocabulary": [
+            "父母（ふぼ）= cha mẹ"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 母",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はは"
+                },
+                {
+                  "id": "b",
+                  "text": "かあ"
+                },
+                {
+                  "id": "c",
+                  "text": "ぼ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. お母さん",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おははさん"
+                },
+                {
+                  "id": "b",
+                  "text": "おかあさん"
+                },
+                {
+                  "id": "c",
+                  "text": "おぼさん"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 母親",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ははおや"
+                },
+                {
+                  "id": "b",
+                  "text": "かあおや"
+                },
+                {
+                  "id": "c",
+                  "text": "ぼしん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 祖母",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "そはは"
+                },
+                {
+                  "id": "b",
+                  "text": "そかあ"
+                },
+                {
+                  "id": "c",
+                  "text": "そぼ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 父母",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ふぼ"
+                },
+                {
+                  "id": "b",
+                  "text": "ふはは"
+                },
+                {
+                  "id": "c",
+                  "text": "ふかあ"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "母（ぼ）は 料理 が 上手 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "母（はは）は 料理 が 上手 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "母（かあ）は 料理 が 上手 です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "お母さん（おははさん）は お元気 ですか。"
+                },
+                {
+                  "id": "B",
+                  "text": "お母さん（おぼさん）は お元気 ですか。"
+                },
+                {
+                  "id": "C",
+                  "text": "お母さん（おかあさん）は お元気 ですか。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "母親（ははおや）は 子供 と 公園 へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "母親（かあおや）は 子供 と 公園 へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "母親（ぼしん）は 子供 と 公園 へ 行 きました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "祖母（そはは）は 毎朝 散歩 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "祖母（そぼ）は 毎朝 散歩 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "祖母（そかあ）は 毎朝 散歩 します。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父母（ふかあ）は 東京 に 住 んでいます。"
+                },
+                {
+                  "id": "B",
+                  "text": "父母（ふはは）は 東京 に 住 んでいます。"
+                },
+                {
+                  "id": "C",
+                  "text": "父母（ふぼ）は 東京 に 住 んでいます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 の 母（はは）は 毎朝 コーヒーを 飲 みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 の 母（ぼ）は 毎朝 コーヒーを 飲 みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 の 母（かあ）は 毎朝 コーヒーを 飲 みます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "お母さん（おぼさん）と 一緒 に 買 い物 へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "お母さん（おかあさん）と 一緒 に 買 い物 へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "お母さん（おははさん）と 一緒 に 買 い物 へ 行 きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "彼女 は 二人 の 子供 の 母親（ぼしん）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "彼女 は 二人 の 子供 の 母親（ははおや）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "彼女 は 二人 の 子供 の 母親（かあおや）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "夏休 みに 祖母（そぼ）の 家 へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "夏休 みに 祖母（そはは）の 家 へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "夏休 みに 祖母（そかあ）の 家 へ 行 きました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父母（ふはは）と 一緒 に 旅行 しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "父母（ふかあ）と 一緒 に 旅行 しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "父母（ふぼ）と 一緒 に 旅行 しました。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "子",
+      "han_viet": "Tử",
+      "kun_reading": [
+        "こ"
+      ],
+      "on_reading": [
+        "シ"
+      ],
+      "topic": "かぞく",
+      "examples": [
+        {
+          "sentence": "私 は 子供（こども）が 二人 います。",
+          "meaning_vi": "Tôi có hai người con.",
+          "vocabulary": [
+            "子供（こども）= trẻ em, con cái"
+          ]
+        },
+        {
+          "sentence": "あの 子（こ）は 私 の 妹 です。",
+          "meaning_vi": "Đứa trẻ/cô bé kia là em gái tôi.",
+          "vocabulary": [
+            "子（こ）= đứa trẻ, con"
+          ]
+        },
+        {
+          "sentence": "父 と 息子（むすこ）は 一緒 に 公園 へ 行 きました。",
+          "meaning_vi": "Người bố và con trai đã cùng nhau đi công viên.",
+          "vocabulary": [
+            "息子（むすこ）= con trai"
+          ]
+        },
+        {
+          "sentence": "母 と 女子（じょし）が 一緒 に 料理 をしています。",
+          "meaning_vi": "Người mẹ và cô gái đang cùng nhau nấu ăn.",
+          "vocabulary": [
+            "女子（じょし）= con gái, nữ giới"
+          ]
+        },
+        {
+          "sentence": "家族 で 椅子（いす）に 座 って 話 をしました。",
+          "meaning_vi": "Cả gia đình ngồi trên ghế và nói chuyện với nhau.",
+          "vocabulary": [
+            "椅子（いす）= ghế"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 子供",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こども"
+                },
+                {
+                  "id": "b",
+                  "text": "しども"
+                },
+                {
+                  "id": "c",
+                  "text": "すども"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 子",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "し"
+                },
+                {
+                  "id": "b",
+                  "text": "こ"
+                },
+                {
+                  "id": "c",
+                  "text": "す"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 息子",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "むすこ"
+                },
+                {
+                  "id": "b",
+                  "text": "むすし"
+                },
+                {
+                  "id": "c",
+                  "text": "いきこ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 女子",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おんなこ"
+                },
+                {
+                  "id": "b",
+                  "text": "じょこ"
+                },
+                {
+                  "id": "c",
+                  "text": "じょし"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 椅子",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いこ"
+                },
+                {
+                  "id": "b",
+                  "text": "いす"
+                },
+                {
+                  "id": "c",
+                  "text": "いし"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 は 子供（しども）が 二人 います。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 は 子供（こども）が 二人 います。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 は 子供（すども）が 二人 います。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 子（こ）は 私 の 妹 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 子（し）は 私 の 妹 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 子（す）は 私 の 妹 です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 の 息子（むすし）は 小学生 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 の 息子（いきこ）は 小学生 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 の 息子（むすこ）は 小学生 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "女子（じょこ）の 学生 が 三人 います。"
+                },
+                {
+                  "id": "B",
+                  "text": "女子（じょし）の 学生 が 三人 います。"
+                },
+                {
+                  "id": "C",
+                  "text": "女子（おんなこ）の 学生 が 三人 います。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "子供（こども）と 公園 へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "子供（しども）と 公園 へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "子供（すども）と 公園 へ 行 きました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 子（す）は 田中 さんの 子供 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 子（し）は 田中 さんの 子供 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 子（こ）は 田中 さんの 子供 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父 は 息子（むすこ）と 一緒 に 映画 を 見 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "父 は 息子（むすし）と 一緒 に 映画 を 見 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "父 は 息子（いきこ）と 一緒 に 映画 を 見 ました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "姉 は 女子（じょこ）の 学校 に 通 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "姉 は 女子（じょし）の 学校 に 通 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "姉 は 女子（おんなこ）の 学校 に 通 っています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "子供（しども）は 母 と 一緒 に 買 い物 へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "子供（すども）は 母 と 一緒 に 買 い物 へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "子供（こども）は 母 と 一緒 に 買 い物 へ 行 きました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "家族 で 椅子（いす）に 座 って 話 をしました。"
+                },
+                {
+                  "id": "B",
+                  "text": "家族 で 椅子（いこ）に 座 って 話 をしました。"
+                },
+                {
+                  "id": "C",
+                  "text": "家族 で 椅子（いし）に 座 って 話 をしました。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "男",
+      "han_viet": "Nam",
+      "kun_reading": [
+        "おとこ"
+      ],
+      "on_reading": [
+        "ダン",
+        "ナン"
+      ],
+      "topic": "かぞく",
+      "examples": [
+        {
+          "sentence": "あの 男（おとこ）の 人 は 私 の 父 です。",
+          "meaning_vi": "Người đàn ông kia là bố tôi.",
+          "vocabulary": [
+            "男（おとこ）= đàn ông, nam giới"
+          ]
+        },
+        {
+          "sentence": "兄 の 子供 は 男の子（おとこのこ）です。",
+          "meaning_vi": "Con của anh trai tôi là một bé trai.",
+          "vocabulary": [
+            "男の子（おとこのこ）= bé trai, con trai"
+          ]
+        },
+        {
+          "sentence": "家族 に 男性（だんせい）が 三人 います。",
+          "meaning_vi": "Trong gia đình có ba người đàn ông.",
+          "vocabulary": [
+            "男性（だんせい）= nam giới, đàn ông"
+          ]
+        },
+        {
+          "sentence": "兄 は 家族 の 長男（ちょうなん）です。",
+          "meaning_vi": "Anh trai tôi là con trai trưởng trong gia đình.",
+          "vocabulary": [
+            "長男（ちょうなん）= con trai trưởng"
+          ]
+        },
+        {
+          "sentence": "弟 は 家族 の 次男（じなん）です。",
+          "meaning_vi": "Em trai tôi là con trai thứ hai trong gia đình.",
+          "vocabulary": [
+            "次男（じなん）= con trai thứ hai"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 男",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おとこ"
+                },
+                {
+                  "id": "b",
+                  "text": "おんな"
+                },
+                {
+                  "id": "c",
+                  "text": "だん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 男の子",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "だんのこ"
+                },
+                {
+                  "id": "b",
+                  "text": "おとこのこ"
+                },
+                {
+                  "id": "c",
+                  "text": "なんのこ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 男性",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "なんせい"
+                },
+                {
+                  "id": "b",
+                  "text": "おとこせい"
+                },
+                {
+                  "id": "c",
+                  "text": "だんせい"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 長男",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ちょうなん"
+                },
+                {
+                  "id": "b",
+                  "text": "ちょうだん"
+                },
+                {
+                  "id": "c",
+                  "text": "ながなん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 次男",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じだん"
+                },
+                {
+                  "id": "b",
+                  "text": "じなん"
+                },
+                {
+                  "id": "c",
+                  "text": "つぎおとこ"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 男（だん）の 人 は 私 の 父 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 男（おとこ）の 人 は 私 の 父 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 男（なん）の 人 は 私 の 父 です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "兄 の 子供 は 男の子（おとこのこ）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "兄 の 子供 は 男の子（だんのこ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "兄 の 子供 は 男の子（なんのこ）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "家族 に 男性（なんせい）が 三人 います。"
+                },
+                {
+                  "id": "B",
+                  "text": "家族 に 男性（おとこせい）が 三人 います。"
+                },
+                {
+                  "id": "C",
+                  "text": "家族 に 男性（だんせい）が 三人 います。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "兄 は 家族 の 長男（ちょうだん）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "兄 は 家族 の 長男（ちょうなん）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "兄 は 家族 の 長男（ながなん）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "弟 は 家族 の 次男（じなん）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "弟 は 家族 の 次男（じだん）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "弟 は 家族 の 次男（つぎおとこ）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 男（なん）は 私 の 兄 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 男（だん）は 私 の 兄 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 男（おとこ）は 私 の 兄 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "姉 の 子供 は 男の子（なんのこ）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "姉 の 子供 は 男の子（おとこのこ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "姉 の 子供 は 男の子（だんのこ）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 家族 は 男性（だんせい）が 多 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 家族 は 男性（なんせい）が 多 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 家族 は 男性（おとこせい）が 多 いです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父 の 一番 上 の 息子 は 長男（ちょうだん）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "父 の 一番 上 の 息子 は 長男（ながなん）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "父 の 一番 上 の 息子 は 長男（ちょうなん）です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "長男（ちょうなん）と 次男（じなん）は 二人 とも 学生 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "長男（ちょうだん）と 次男（じだん）は 二人 とも 学生 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "長男（ながなん）と 次男（つぎおとこ）は 二人 とも 学生 です。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "女",
+      "han_viet": "Nữ",
+      "kun_reading": [
+        "おんな"
+      ],
+      "on_reading": [
+        "ジョ"
+      ],
+      "topic": "かぞく",
+      "examples": [
+        {
+          "sentence": "あの 女（おんな）の 人 は 私 の 母 です。",
+          "meaning_vi": "Người phụ nữ kia là mẹ tôi.",
+          "vocabulary": [
+            "女（おんな）= phụ nữ, nữ giới"
+          ]
+        },
+        {
+          "sentence": "姉 の 子供 は 女の子（おんなのこ）です。",
+          "meaning_vi": "Con của chị tôi là một bé gái.",
+          "vocabulary": [
+            "女の子（おんなのこ）= bé gái, con gái"
+          ]
+        },
+        {
+          "sentence": "家族 に 女性（じょせい）が 四人 います。",
+          "meaning_vi": "Trong gia đình có bốn người phụ nữ.",
+          "vocabulary": [
+            "女性（じょせい）= phụ nữ, nữ giới"
+          ]
+        },
+        {
+          "sentence": "姉 は 家族 の 長女（ちょうじょ）です。",
+          "meaning_vi": "Chị tôi là con gái trưởng trong gia đình.",
+          "vocabulary": [
+            "長女（ちょうじょ）= con gái trưởng"
+          ]
+        },
+        {
+          "sentence": "妹 は 家族 の 次女（じじょ）です。",
+          "meaning_vi": "Em gái tôi là con gái thứ hai trong gia đình.",
+          "vocabulary": [
+            "次女（じじょ）= con gái thứ hai"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 女",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おんな"
+                },
+                {
+                  "id": "b",
+                  "text": "おとこ"
+                },
+                {
+                  "id": "c",
+                  "text": "じょ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 女の子",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じょのこ"
+                },
+                {
+                  "id": "b",
+                  "text": "おんなのこ"
+                },
+                {
+                  "id": "c",
+                  "text": "にょのこ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 女性",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おんなせい"
+                },
+                {
+                  "id": "b",
+                  "text": "にょせい"
+                },
+                {
+                  "id": "c",
+                  "text": "じょせい"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 長女",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ちょうじょ"
+                },
+                {
+                  "id": "b",
+                  "text": "ちょうにょ"
+                },
+                {
+                  "id": "c",
+                  "text": "ながおんな"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 次女",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "つぎおんな"
+                },
+                {
+                  "id": "b",
+                  "text": "じじょ"
+                },
+                {
+                  "id": "c",
+                  "text": "じにょ"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 女（じょ）の 人 は 私 の 母 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 女（おんな）の 人 は 私 の 母 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 女（にょ）の 人 は 私 の 母 です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "姉 の 子供 は 女の子（おんなのこ）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "姉 の 子供 は 女の子（じょのこ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "姉 の 子供 は 女の子（にょのこ）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "家族 に 女性（にょせい）が 四人 います。"
+                },
+                {
+                  "id": "B",
+                  "text": "家族 に 女性（おんなせい）が 四人 います。"
+                },
+                {
+                  "id": "C",
+                  "text": "家族 に 女性（じょせい）が 四人 います。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "姉 は 家族 の 長女（ちょうにょ）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "姉 は 家族 の 長女（ちょうじょ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "姉 は 家族 の 長女（ながおんな）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "妹 は 家族 の 次女（じじょ）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "妹 は 家族 の 次女（じにょ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "妹 は 家族 の 次女（つぎおんな）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 女（にょ）の 人 は 私 の 姉 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 女（じょ）の 人 は 私 の 姉 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 女（おんな）の 人 は 私 の 姉 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "弟 の 子供 は 女の子（じょのこ）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "弟 の 子供 は 女の子（おんなのこ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "弟 の 子供 は 女の子（にょのこ）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 の 家族 は 女性（じょせい）が 多 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 の 家族 は 女性（にょせい）が 多 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 の 家族 は 女性（おんなせい）が 多 いです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "一番 上 の 娘 は 長女（ちょうにょ）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "一番 上 の 娘 は 長女（ながおんな）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "一番 上 の 娘 は 長女（ちょうじょ）です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "長女（ちょうじょ）と 次女（じじょ）は 二人 とも 学生 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "長女（ちょうにょ）と 次女（じにょ）は 二人 とも 学生 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "長女（ながおんな）と 次女（つぎおんな）は 二人 とも 学生 です。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "犬",
+      "han_viet": "Khuyển",
+      "kun_reading": [
+        "いぬ"
+      ],
+      "on_reading": [
+        "ケン"
+      ],
+      "topic": "かぞく",
+      "examples": [
+        {
+          "sentence": "家族 で 犬（いぬ）を 飼 っています。",
+          "meaning_vi": "Gia đình tôi đang nuôi một con chó.",
+          "vocabulary": [
+            "犬（いぬ）= chó"
+          ]
+        },
+        {
+          "sentence": "この 犬（いぬ）は 家族 の 一員 です。",
+          "meaning_vi": "Chú chó này là một thành viên trong gia đình.",
+          "vocabulary": [
+            "犬（いぬ）= chó"
+          ]
+        },
+        {
+          "sentence": "毎朝 愛犬（あいけん）と 一緒 に 散歩 します。",
+          "meaning_vi": "Mỗi sáng tôi đi dạo cùng chú chó cưng.",
+          "vocabulary": [
+            "愛犬（あいけん）= chó cưng"
+          ]
+        },
+        {
+          "sentence": "祖父 の 家 には 番犬（ばんけん）が います。",
+          "meaning_vi": "Ở nhà ông tôi có một con chó giữ nhà.",
+          "vocabulary": [
+            "番犬（ばんけん）= chó giữ nhà"
+          ]
+        },
+        {
+          "sentence": "この 子犬（こいぬ）は 妹 の ペットです。",
+          "meaning_vi": "Chú chó con này là thú cưng của em gái tôi.",
+          "vocabulary": [
+            "子犬（こいぬ）= chó con"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 犬",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いぬ"
+                },
+                {
+                  "id": "b",
+                  "text": "けん"
+                },
+                {
+                  "id": "c",
+                  "text": "いね"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 子犬",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こけん"
+                },
+                {
+                  "id": "b",
+                  "text": "こいぬ"
+                },
+                {
+                  "id": "c",
+                  "text": "しいぬ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 愛犬",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あいいぬ"
+                },
+                {
+                  "id": "b",
+                  "text": "あいけん"
+                },
+                {
+                  "id": "c",
+                  "text": "あいけ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "4. 番犬",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ばんけん"
+                },
+                {
+                  "id": "b",
+                  "text": "ばんいぬ"
+                },
+                {
+                  "id": "c",
+                  "text": "ばんけ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 犬",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "けぬ"
+                },
+                {
+                  "id": "b",
+                  "text": "いぬ"
+                },
+                {
+                  "id": "c",
+                  "text": "いけ"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "家族 で 犬（けん）を 飼 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "家族 で 犬（いぬ）を 飼 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "家族 で 犬（いね）を 飼 っています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 子犬（こいぬ）は 妹 の ペットです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 子犬（こけん）は 妹 の ペットです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 子犬（しいぬ）は 妹 の ペットです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎朝 愛犬（あいいぬ）と 一緒 に 散歩 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎朝 愛犬（あいけ）と 一緒 に 散歩 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎朝 愛犬（あいけん）と 一緒 に 散歩 します。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "祖父 の 家 には 番犬（ばんいぬ）が います。"
+                },
+                {
+                  "id": "B",
+                  "text": "祖父 の 家 には 番犬（ばんけん）が います。"
+                },
+                {
+                  "id": "C",
+                  "text": "祖父 の 家 には 番犬（ばんけ）が います。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父 は 犬（いぬ）と 公園 へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "父 は 犬（けん）と 公園 へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "父 は 犬（いね）と 公園 へ 行 きました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "子犬（こけん）が 庭 で 遊 んでいます。"
+                },
+                {
+                  "id": "B",
+                  "text": "子犬（しいぬ）が 庭 で 遊 んでいます。"
+                },
+                {
+                  "id": "C",
+                  "text": "子犬（こいぬ）が 庭 で 遊 んでいます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "母 は 愛犬（あいけん）の 写真 を 撮 りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "母 は 愛犬（あいいぬ）の 写真 を 撮 りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "母 は 愛犬（あいけ）の 写真 を 撮 りました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "番犬（ばんいぬ）が 家 の 前 に います。"
+                },
+                {
+                  "id": "B",
+                  "text": "番犬（ばんけん）が 家 の 前 に います。"
+                },
+                {
+                  "id": "C",
+                  "text": "番犬（ばんけ）が 家 の 前 に います。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "姉 は 小 さい 犬（けん）を 飼 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "姉 は 小 さい 犬（いね）を 飼 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "姉 は 小 さい 犬（いぬ）を 飼 っています。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 犬（いぬ）は 家族 の 一員 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 犬（けん）は 家族 の 一員 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 犬（いね）は 家族 の 一員 です。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "鳥",
+      "han_viet": "Điểu",
+      "kun_reading": [
+        "とり"
+      ],
+      "on_reading": [
+        "チョウ"
+      ],
+      "topic": "かぞく",
+      "examples": [
+        {
+          "sentence": "家族 で 鳥（とり）を 飼 っています。",
+          "meaning_vi": "Gia đình tôi đang nuôi một con chim.",
+          "vocabulary": [
+            "鳥（とり）= chim"
+          ]
+        },
+        {
+          "sentence": "この 小鳥（ことり）は 妹 の ペットです。",
+          "meaning_vi": "Chú chim nhỏ này là thú cưng của em gái tôi.",
+          "vocabulary": [
+            "小鳥（ことり）= chim nhỏ, chim non"
+          ]
+        },
+        {
+          "sentence": "父 は 毎朝 愛鳥（あいちょう）に 餌 を あげます。",
+          "meaning_vi": "Mỗi sáng bố tôi cho chú chim cưng ăn.",
+          "vocabulary": [
+            "愛鳥（あいちょう）= chim cưng, loài chim yêu quý"
+          ]
+        },
+        {
+          "sentence": "祖父 は 野鳥（やちょう）の 写真 を 撮 るのが 好 きです。",
+          "meaning_vi": "Ông tôi thích chụp ảnh chim hoang dã.",
+          "vocabulary": [
+            "野鳥（やちょう）= chim hoang dã"
+          ]
+        },
+        {
+          "sentence": "母 と 一緒 に 渡り鳥（わたりどり）を 見 ました。",
+          "meaning_vi": "Tôi đã ngắm chim di cư cùng mẹ.",
+          "vocabulary": [
+            "渡り鳥（わたりどり）= chim di cư"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 鳥",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "とり"
+                },
+                {
+                  "id": "b",
+                  "text": "ちょう"
+                },
+                {
+                  "id": "c",
+                  "text": "どり"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 小鳥",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しょうちょう"
+                },
+                {
+                  "id": "b",
+                  "text": "ことり"
+                },
+                {
+                  "id": "c",
+                  "text": "こどり"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 愛鳥",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あいとり"
+                },
+                {
+                  "id": "b",
+                  "text": "あいどり"
+                },
+                {
+                  "id": "c",
+                  "text": "あいちょう"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 野鳥",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "やちょう"
+                },
+                {
+                  "id": "b",
+                  "text": "のとり"
+                },
+                {
+                  "id": "c",
+                  "text": "やどり"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 渡り鳥",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "わたりちょう"
+                },
+                {
+                  "id": "b",
+                  "text": "わたりどり"
+                },
+                {
+                  "id": "c",
+                  "text": "わたりとり"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "家族 で 鳥（ちょう）を 飼 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "家族 で 鳥（とり）を 飼 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "家族 で 鳥（どり）を 飼 っています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 小鳥（ことり）は 妹 の ペットです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 小鳥（こどり）は 妹 の ペットです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 小鳥（しょうちょう）は 妹 の ペットです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父 は 毎朝 愛鳥（あいとり）に 餌 を あげます。"
+                },
+                {
+                  "id": "B",
+                  "text": "父 は 毎朝 愛鳥（あいどり）に 餌 を あげます。"
+                },
+                {
+                  "id": "C",
+                  "text": "父 は 毎朝 愛鳥（あいちょう）に 餌 を あげます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "祖父 は 野鳥（やどり）の 写真 を 撮 るのが 好 きです。"
+                },
+                {
+                  "id": "B",
+                  "text": "祖父 は 野鳥（やちょう）の 写真 を 撮 るのが 好 きです。"
+                },
+                {
+                  "id": "C",
+                  "text": "祖父 は 野鳥（のとり）の 写真 を 撮 るのが 好 きです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "母 と 一緒 に 渡り鳥（わたりどり）を 見 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "母 と 一緒 に 渡り鳥（わたりとり）を 見 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "母 と 一緒 に 渡り鳥（わたりちょう）を 見 ました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "鳥（どり）が 庭 の 木 に います。"
+                },
+                {
+                  "id": "B",
+                  "text": "鳥（ちょう）が 庭 の 木 に います。"
+                },
+                {
+                  "id": "C",
+                  "text": "鳥（とり）が 庭 の 木 に います。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "姉 は 小鳥（しょうちょう）を 飼 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "姉 は 小鳥（ことり）を 飼 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "姉 は 小鳥（こどり）を 飼 っています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父 は 野鳥（やちょう）を 見 るのが 好 きです。"
+                },
+                {
+                  "id": "B",
+                  "text": "父 は 野鳥（やどり）を 見 るのが 好 きです。"
+                },
+                {
+                  "id": "C",
+                  "text": "父 は 野鳥（のとり）を 見 るのが 好 きです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 愛鳥（あいどり）は 家族 の 一員 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 愛鳥（あいちょう）は 家族 の 一員 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 愛鳥（あいとり）は 家族 の 一員 です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "春 に 渡り鳥（わたりとり）が 来 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "春 に 渡り鳥（わたりちょう）が 来 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "春 に 渡り鳥（わたりどり）が 来 ます。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "level": "N5"
+}

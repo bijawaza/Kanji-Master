@@ -171,6 +171,11 @@ const TOPIC_META: Record<string, TopicMeta> = {
     title: "すうじ",
     description: "Số và cách đếm",
   },
+  "人（ひと）": {
+    icon: "HITO",
+    title: "人",
+    description: "Người, quốc tịch và cách đếm người",
+  },
   "カレンダー": {
     icon: "CAL",
     title: "カレンダー",
@@ -1391,6 +1396,13 @@ export default function KanjiMasterApp({
                     </button>
                   ))}
                 </div>
+                {practiceQuestions.length ? (
+                  <div className="actionbar">
+                    <button className="btn primary" onClick={startRandomPractice}>
+                      Luyện tập chủ đề này
+                    </button>
+                  </div>
+                ) : null}
               </div>
 
               {supplementaryTabs.map((tab) => (

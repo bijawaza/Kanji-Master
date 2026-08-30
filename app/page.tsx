@@ -2,9 +2,11 @@ import type { LearningData } from "./KanjiMasterApp";
 import KanjiMasterApp from "./KanjiMasterApp";
 import numbersData from "../data/japanese_kanji_numbers_n5.json";
 import calendarData from "../data/japanese_kanji_calendar_n5.json";
+import peopleData from "../data/japanese_kanji_people_n5.json";
 
 const baseData = numbersData as LearningData;
 const extraCalendarData = calendarData as LearningData;
+const extraPeopleData = peopleData as LearningData;
 const baseSupplementaryLesson = baseData.supplementary_lessons?.[0];
 const numberSection = baseSupplementaryLesson?.sections?.find(
   (section) => section.id === "number_reading",
@@ -22,6 +24,11 @@ const mergedData: LearningData = {
       topic: "カレンダー",
       jlpt: item.jlpt || item.jlpt_level || item.level || extraCalendarData.level || "N5",
     })) || []),
+    ...((extraPeopleData.items || []).map((item) => ({
+      ...item,
+      topic: item.topic || "人（ひと）",
+      jlpt: item.jlpt || item.jlpt_level || item.level || extraPeopleData.level || "N5",
+    })) || []),
   ],
   supplementary_lessons: [
     ...(numberSection
@@ -38,11 +45,6 @@ const mergedData: LearningData = {
                 title: "Cách đọc số",
                 kind: "section" as const,
                 section_id: "number_reading",
-              },
-              {
-                id: "practice",
-                title: "Bài tập",
-                kind: "quiz" as const,
               },
             ],
             sections: [numberSection],
@@ -65,11 +67,6 @@ const mergedData: LearningData = {
                 title: "Ngày tháng",
                 kind: "section" as const,
                 section_id: "calendar_reading",
-              },
-              {
-                id: "practice",
-                title: "Bài tập",
-                kind: "quiz" as const,
               },
             ],
             sections: [calendarSection],

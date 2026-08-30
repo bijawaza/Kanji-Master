@@ -1,0 +1,2442 @@
+{
+  "version": 1,
+  "language": "vi",
+  "content_type": "japanese_kanji_learning",
+  "items": [
+    {
+      "kanji": "人",
+      "han_viet": "Nhân",
+      "kun_reading": [
+        "ひと"
+      ],
+      "on_reading": [
+        "ジン",
+        "ニン"
+      ],
+      "topic": "人（ひと）",
+      "examples": [
+        {
+          "sentence": "あの 人（ひと）は 日本語 が 上手 です。",
+          "meaning_vi": "Người kia giỏi tiếng Nhật.",
+          "vocabulary": [
+            "人（ひと）= người"
+          ]
+        },
+        {
+          "sentence": "家族 は 四人（よにん）です。",
+          "meaning_vi": "Gia đình tôi có bốn người.",
+          "vocabulary": [
+            "四人（よにん）= bốn người"
+          ]
+        },
+        {
+          "sentence": "私 は ベトナム人（ベトナムじん）です。",
+          "meaning_vi": "Tôi là người Việt Nam.",
+          "vocabulary": [
+            "ベトナム人（ベトナムじん）= người Việt Nam"
+          ]
+        },
+        {
+          "sentence": "一人（ひとり）で 日本 へ 行 きました。",
+          "meaning_vi": "Tôi đã đi Nhật một mình.",
+          "vocabulary": [
+            "一人（ひとり）= một người, một mình"
+          ]
+        },
+        {
+          "sentence": "部屋 に 二人（ふたり）います。",
+          "meaning_vi": "Trong phòng có hai người.",
+          "vocabulary": [
+            "二人（ふたり）= hai người"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 人",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ひと"
+                },
+                {
+                  "id": "b",
+                  "text": "にん"
+                },
+                {
+                  "id": "c",
+                  "text": "じん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 四人",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "よんにん"
+                },
+                {
+                  "id": "b",
+                  "text": "よにん"
+                },
+                {
+                  "id": "c",
+                  "text": "しにん"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. ベトナム人",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ベトナムにん"
+                },
+                {
+                  "id": "b",
+                  "text": "ベトナムひと"
+                },
+                {
+                  "id": "c",
+                  "text": "ベトナムじん"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 一人",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いちにん"
+                },
+                {
+                  "id": "b",
+                  "text": "ひとり"
+                },
+                {
+                  "id": "c",
+                  "text": "いちじん"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "5. 二人",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ににん"
+                },
+                {
+                  "id": "b",
+                  "text": "ふたり"
+                },
+                {
+                  "id": "c",
+                  "text": "ふたにん"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 人（にん）は 日本語 が 上手 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 人（ひと）は 日本語 が 上手 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 人（じん）は 日本語 が 上手 です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "家族 は 四人（よにん）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "家族 は 四人（よんにん）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "家族 は 四人（しにん）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 は ベトナム人（ベトナムにん）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 は ベトナム人（ベトナムひと）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 は ベトナム人（ベトナムじん）です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "一人（いちにん）で 日本 へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "一人（ひとり）で 日本 へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "一人（いちじん）で 日本 へ 行 きました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "部屋 に 二人（ふたり）います。"
+                },
+                {
+                  "id": "B",
+                  "text": "部屋 に 二人（ににん）います。"
+                },
+                {
+                  "id": "C",
+                  "text": "部屋 に 二人（ふたにん）います。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "教室 に 三人（さんじん）います。"
+                },
+                {
+                  "id": "B",
+                  "text": "教室 に 三人（さんにん）います。"
+                },
+                {
+                  "id": "C",
+                  "text": "教室 に 三人（みたり）います。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 人（じん）は 私 の 先生 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 人（にん）は 私 の 先生 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 人（ひと）は 私 の 先生 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "田中 さんは 日本人（にほんじん）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "田中 さんは 日本人（にほんにん）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "田中 さんは 日本人（にほんひと）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "五人（ごじん）で ご飯 を 食 べました。"
+                },
+                {
+                  "id": "B",
+                  "text": "五人（ごにん）で ご飯 を 食 べました。"
+                },
+                {
+                  "id": "C",
+                  "text": "五人（いつにん）で ご飯 を 食 べました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "一人（ひとり）で 映画 を 見 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "一人（いちにん）で 映画 を 見 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "一人（ひとにん）で 映画 を 見 ます。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "口",
+      "han_viet": "Khẩu",
+      "kun_reading": [
+        "くち",
+        "(-ぐち)"
+      ],
+      "on_reading": [
+        "コウ"
+      ],
+      "topic": "人（ひと）",
+      "examples": [
+        {
+          "sentence": "口（くち）を 大 きく 開 けてください。",
+          "meaning_vi": "Hãy há miệng to.",
+          "vocabulary": [
+            "口（くち）= miệng"
+          ]
+        },
+        {
+          "sentence": "駅 の 東口（ひがしぐち）で 会 いましょう。",
+          "meaning_vi": "Hãy gặp nhau ở cửa phía Đông của nhà ga.",
+          "vocabulary": [
+            "東口（ひがしぐち）= cửa phía Đông"
+          ]
+        },
+        {
+          "sentence": "この 瓶 は 口（くち）が 小 さいです。",
+          "meaning_vi": "Miệng của cái chai này nhỏ.",
+          "vocabulary": [
+            "口（くち）= miệng, miệng vật chứa"
+          ]
+        },
+        {
+          "sentence": "人口（じんこう）が 多 い 町 です。",
+          "meaning_vi": "Đây là một thành phố có dân số đông.",
+          "vocabulary": [
+            "人口（じんこう）= dân số"
+          ]
+        },
+        {
+          "sentence": "入り口（いりぐち）は あそこです。",
+          "meaning_vi": "Lối vào ở đằng kia.",
+          "vocabulary": [
+            "入り口（いりぐち）= lối vào"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 口",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "くち"
+                },
+                {
+                  "id": "b",
+                  "text": "ぐち"
+                },
+                {
+                  "id": "c",
+                  "text": "こう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 東口",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ひがしくち"
+                },
+                {
+                  "id": "b",
+                  "text": "ひがしぐち"
+                },
+                {
+                  "id": "c",
+                  "text": "ひがしこう"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 人口",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じんくち"
+                },
+                {
+                  "id": "b",
+                  "text": "じんぐち"
+                },
+                {
+                  "id": "c",
+                  "text": "じんこう"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 入り口",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いりぐち"
+                },
+                {
+                  "id": "b",
+                  "text": "いりくち"
+                },
+                {
+                  "id": "c",
+                  "text": "いりこう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 口",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こう"
+                },
+                {
+                  "id": "b",
+                  "text": "くち"
+                },
+                {
+                  "id": "c",
+                  "text": "ぐち"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "口（こう）を 大 きく 開 けてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "口（くち）を 大 きく 開 けてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "口（ぐち）を 大 きく 開 けてください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 東口（ひがしぐち）で 会 いましょう。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 東口（ひがしくち）で 会 いましょう。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 東口（ひがしこう）で 会 いましょう。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "人口（じんくち）が 多 い 町 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "人口（じんぐち）が 多 い 町 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "人口（じんこう）が 多 い 町 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "入り口（いりくち）は あそこです。"
+                },
+                {
+                  "id": "B",
+                  "text": "入り口（いりぐち）は あそこです。"
+                },
+                {
+                  "id": "C",
+                  "text": "入り口（いりこう）は あそこです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 瓶 は 口（くち）が 小 さいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 瓶 は 口（こう）が 小 さいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 瓶 は 口（ぐち）が 小 さいです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "西口（にしこう）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "B",
+                  "text": "西口（にしくち）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "C",
+                  "text": "西口（にしぐち）で 友達 を 待 ちます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 国 は 人口（じんこう）が 多 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 国 は 人口（じんぐち）が 多 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 国 は 人口（じんくち）が 多 いです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "入り口（いりこう）の 前 で 待 ってください。"
+                },
+                {
+                  "id": "B",
+                  "text": "入り口（いりぐち）の 前 で 待 ってください。"
+                },
+                {
+                  "id": "C",
+                  "text": "入り口（いりくち）の 前 で 待 ってください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "口（ぐち）の 中 を 見 せてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "口（こう）の 中 を 見 せてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "口（くち）の 中 を 見 せてください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 北口（きたぐち）から 出 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 北口（きたくち）から 出 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 北口（きたこう）から 出 ます。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "目",
+      "han_viet": "Mục",
+      "kun_reading": [
+        "め"
+      ],
+      "on_reading": [
+        "モク"
+      ],
+      "topic": "人（ひと）",
+      "examples": [
+        {
+          "sentence": "目（め）を 閉 じてください。",
+          "meaning_vi": "Hãy nhắm mắt lại.",
+          "vocabulary": [
+            "目（め）= mắt"
+          ]
+        },
+        {
+          "sentence": "妹 は 目（め）が 大 きいです。",
+          "meaning_vi": "Em gái tôi có đôi mắt to.",
+          "vocabulary": [
+            "目（め）= mắt"
+          ]
+        },
+        {
+          "sentence": "今日 の 目的（もくてき）は 日本語 の 勉強 です。",
+          "meaning_vi": "Mục đích hôm nay là học tiếng Nhật.",
+          "vocabulary": [
+            "目的（もくてき）= mục đích"
+          ]
+        },
+        {
+          "sentence": "一つ目（ひとつめ）の 質問 に 答 えてください。",
+          "meaning_vi": "Hãy trả lời câu hỏi thứ nhất.",
+          "vocabulary": [
+            "一つ目（ひとつめ）= thứ nhất, cái thứ nhất"
+          ]
+        },
+        {
+          "sentence": "駅 は 二つ目（ふたつめ）です。",
+          "meaning_vi": "Nhà ga ở điểm dừng thứ hai.",
+          "vocabulary": [
+            "二つ目（ふたつめ）= thứ hai, cái thứ hai"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 目",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "め"
+                },
+                {
+                  "id": "b",
+                  "text": "もく"
+                },
+                {
+                  "id": "c",
+                  "text": "ま"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 目的",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "めてき"
+                },
+                {
+                  "id": "b",
+                  "text": "もくてき"
+                },
+                {
+                  "id": "c",
+                  "text": "もくでき"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 一つ目",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ひとつめ"
+                },
+                {
+                  "id": "b",
+                  "text": "ひとつもく"
+                },
+                {
+                  "id": "c",
+                  "text": "いちもく"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 二つ目",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ふたつもく"
+                },
+                {
+                  "id": "b",
+                  "text": "にもく"
+                },
+                {
+                  "id": "c",
+                  "text": "ふたつめ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 目",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "もく"
+                },
+                {
+                  "id": "b",
+                  "text": "め"
+                },
+                {
+                  "id": "c",
+                  "text": "めい"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "目（もく）を 閉 じてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "目（め）を 閉 じてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "目（ま）を 閉 じてください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "妹 は 目（め）が 大 きいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "妹 は 目（もく）が 大 きいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "妹 は 目（めい）が 大 きいです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 の 目的（めてき）は 日本語 の 勉強 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 の 目的（もくでき）は 日本語 の 勉強 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 の 目的（もくてき）は 日本語 の 勉強 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "一つ目（ひとつもく）の 質問 に 答 えてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "一つ目（ひとつめ）の 質問 に 答 えてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "一つ目（いちもく）の 質問 に 答 えてください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 は 二つ目（ふたつめ）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 は 二つ目（ふたつもく）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 は 二つ目（にもく）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "目（め）を 開 けてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "目（もく）を 開 けてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "目（ま）を 開 けてください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 旅行 の 目的（めてき）は 観光 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 旅行 の 目的（もくてき）は 観光 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 旅行 の 目的（もくでき）は 観光 です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "三つ目（みっつもく）の 部屋 に 入 ってください。"
+                },
+                {
+                  "id": "B",
+                  "text": "三つ目（さんもく）の 部屋 に 入 ってください。"
+                },
+                {
+                  "id": "C",
+                  "text": "三つ目（みっつめ）の 部屋 に 入 ってください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "母 は 目（もく）が いいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "母 は 目（め）が いいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "母 は 目（めい）が いいです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "二つ目（ふたつめ）の 信号 を 右 に 曲 がります。"
+                },
+                {
+                  "id": "B",
+                  "text": "二つ目（ふたつもく）の 信号 を 右 に 曲 がります。"
+                },
+                {
+                  "id": "C",
+                  "text": "二つ目（にもく）の 信号 を 右 に 曲 がります。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "耳",
+      "han_viet": "Nhĩ",
+      "kun_reading": [
+        "みみ"
+      ],
+      "on_reading": [
+        "ジ"
+      ],
+      "topic": "人（ひと）",
+      "examples": [
+        {
+          "sentence": "耳（みみ）が 痛 いです。",
+          "meaning_vi": "Tôi bị đau tai.",
+          "vocabulary": [
+            "耳（みみ）= tai"
+          ]
+        },
+        {
+          "sentence": "犬 の 耳（みみ）は 大 きいです。",
+          "meaning_vi": "Tai của con chó lớn.",
+          "vocabulary": [
+            "耳（みみ）= tai"
+          ]
+        },
+        {
+          "sentence": "耳（みみ）で 音 を 聞 きます。",
+          "meaning_vi": "Chúng ta nghe âm thanh bằng tai.",
+          "vocabulary": [
+            "耳（みみ）= tai"
+          ]
+        },
+        {
+          "sentence": "耳鼻科（じびか）へ 行 きました。",
+          "meaning_vi": "Tôi đã đi khám khoa tai mũi họng.",
+          "vocabulary": [
+            "耳鼻科（じびか）= khoa tai mũi họng"
+          ]
+        },
+        {
+          "sentence": "この 猫 は 耳（みみ）が 小 さいです。",
+          "meaning_vi": "Con mèo này có tai nhỏ.",
+          "vocabulary": [
+            "耳（みみ）= tai"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 耳",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "みみ"
+                },
+                {
+                  "id": "b",
+                  "text": "じ"
+                },
+                {
+                  "id": "c",
+                  "text": "み"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 耳鼻科",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "みみびか"
+                },
+                {
+                  "id": "b",
+                  "text": "じびか"
+                },
+                {
+                  "id": "c",
+                  "text": "じはなか"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 耳",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じ"
+                },
+                {
+                  "id": "b",
+                  "text": "み"
+                },
+                {
+                  "id": "c",
+                  "text": "みみ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 耳鼻科",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じびか"
+                },
+                {
+                  "id": "b",
+                  "text": "みみはなか"
+                },
+                {
+                  "id": "c",
+                  "text": "じびけ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 耳",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "みみ"
+                },
+                {
+                  "id": "b",
+                  "text": "じ"
+                },
+                {
+                  "id": "c",
+                  "text": "じじ"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "耳（じ）が 痛 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "耳（みみ）が 痛 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "耳（み）が 痛 いです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "犬 の 耳（みみ）は 大 きいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "犬 の 耳（じ）は 大 きいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "犬 の 耳（み）は 大 きいです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "耳（じ）で 音 を 聞 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "耳（み）で 音 を 聞 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "耳（みみ）で 音 を 聞 きます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "耳鼻科（みみびか）へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "耳鼻科（じびか）へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "耳鼻科（じはなか）へ 行 きました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 猫 は 耳（み）が 小 さいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 猫 は 耳（じ）が 小 さいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 猫 は 耳（みみ）が 小 さいです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "耳（みみ）を さわらないでください。"
+                },
+                {
+                  "id": "B",
+                  "text": "耳（じ）を さわらないでください。"
+                },
+                {
+                  "id": "C",
+                  "text": "耳（み）を さわらないでください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "耳（じ）の 中 が 痛 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "耳（みみ）の 中 が 痛 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "耳（み）の 中 が 痛 いです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "明日 耳鼻科（じびか）へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "明日 耳鼻科（みみびか）へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "明日 耳鼻科（じびけ）へ 行 きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "うさぎは 耳（じ）が 長 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "うさぎは 耳（み）が 長 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "うさぎは 耳（みみ）が 長 いです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "耳（み）で よく 聞 いてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "耳（みみ）で よく 聞 いてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "耳（じ）で よく 聞 いてください。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "手",
+      "han_viet": "Thủ",
+      "kun_reading": [
+        "て"
+      ],
+      "on_reading": [
+        "シュ"
+      ],
+      "topic": "人（ひと）",
+      "examples": [
+        {
+          "sentence": "手（て）を 洗 ってください。",
+          "meaning_vi": "Hãy rửa tay.",
+          "vocabulary": [
+            "手（て）= tay"
+          ]
+        },
+        {
+          "sentence": "右手（みぎて）で 箸 を 持 ちます。",
+          "meaning_vi": "Tôi cầm đũa bằng tay phải.",
+          "vocabulary": [
+            "右手（みぎて）= tay phải"
+          ]
+        },
+        {
+          "sentence": "兄 は サッカーの 選手（せんしゅ）です。",
+          "meaning_vi": "Anh trai tôi là cầu thủ bóng đá.",
+          "vocabulary": [
+            "選手（せんしゅ）= tuyển thủ, vận động viên"
+          ]
+        },
+        {
+          "sentence": "田中 さんは 料理 が 上手（じょうず）です。",
+          "meaning_vi": "Anh/chị Tanaka nấu ăn giỏi.",
+          "vocabulary": [
+            "上手（じょうず）= giỏi, khéo"
+          ]
+        },
+        {
+          "sentence": "手紙（てがみ）を 書 きました。",
+          "meaning_vi": "Tôi đã viết thư.",
+          "vocabulary": [
+            "手紙（てがみ）= thư"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 手",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "て"
+                },
+                {
+                  "id": "b",
+                  "text": "しゅ"
+                },
+                {
+                  "id": "c",
+                  "text": "ず"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 右手",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "みぎしゅ"
+                },
+                {
+                  "id": "b",
+                  "text": "みぎて"
+                },
+                {
+                  "id": "c",
+                  "text": "みぎず"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 選手",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "せんて"
+                },
+                {
+                  "id": "b",
+                  "text": "せんず"
+                },
+                {
+                  "id": "c",
+                  "text": "せんしゅ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 上手",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じょうず"
+                },
+                {
+                  "id": "b",
+                  "text": "じょうて"
+                },
+                {
+                  "id": "c",
+                  "text": "うえて"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 手紙",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しゅがみ"
+                },
+                {
+                  "id": "b",
+                  "text": "てかみ"
+                },
+                {
+                  "id": "c",
+                  "text": "てがみ"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "手（しゅ）を 洗 ってください。"
+                },
+                {
+                  "id": "B",
+                  "text": "手（て）を 洗 ってください。"
+                },
+                {
+                  "id": "C",
+                  "text": "手（ず）を 洗 ってください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "右手（みぎて）で 箸 を 持 ちます。"
+                },
+                {
+                  "id": "B",
+                  "text": "右手（みぎしゅ）で 箸 を 持 ちます。"
+                },
+                {
+                  "id": "C",
+                  "text": "右手（みぎず）で 箸 を 持 ちます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "兄 は サッカーの 選手（せんて）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "兄 は サッカーの 選手（せんしゅ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "兄 は サッカーの 選手（せんず）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "田中 さんは 料理 が 上手（じょうて）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "田中 さんは 料理 が 上手（うえて）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "田中 さんは 料理 が 上手（じょうず）です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "手紙（てがみ）を 書 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "手紙（てかみ）を 書 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "手紙（しゅがみ）を 書 きました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "左手（ひだりしゅ）で かばんを 持 ちます。"
+                },
+                {
+                  "id": "B",
+                  "text": "左手（ひだりて）で かばんを 持 ちます。"
+                },
+                {
+                  "id": "C",
+                  "text": "左手（ひだりず）で かばんを 持 ちます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 選手（せんしゅ）は とても 有名 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 選手（せんて）は とても 有名 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 選手（せんず）は とても 有名 です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "妹 は 日本語 が 上手（じょうて）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "妹 は 日本語 が 上手（じょうず）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "妹 は 日本語 が 上手（うえて）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "友達 に 手紙（てかみ）を 書 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "友達 に 手紙（てがみ）を 書 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "友達 に 手紙（しゅがみ）を 書 きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "手（て）を 上 げてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "手（しゅ）を 上 げてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "手（ず）を 上 げてください。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "足",
+      "han_viet": "Túc",
+      "kun_reading": [
+        "あし",
+        "た - す"
+      ],
+      "on_reading": [
+        "ソク",
+        "（- ゾク）"
+      ],
+      "topic": "人（ひと）",
+      "examples": [
+        {
+          "sentence": "足（あし）が 痛 いです。",
+          "meaning_vi": "Tôi bị đau chân.",
+          "vocabulary": [
+            "足（あし）= chân"
+          ]
+        },
+        {
+          "sentence": "三 に 二 を 足（た）すと 五 です。",
+          "meaning_vi": "Cộng 2 vào 3 thì bằng 5.",
+          "vocabulary": [
+            "足（た）す = cộng, thêm"
+          ]
+        },
+        {
+          "sentence": "お金 が 不足（ふそく）しています。",
+          "meaning_vi": "Đang thiếu tiền.",
+          "vocabulary": [
+            "不足（ふそく）= thiếu, không đủ"
+          ]
+        },
+        {
+          "sentence": "この 旅行 に 満足（まんぞく）しています。",
+          "meaning_vi": "Tôi hài lòng với chuyến du lịch này.",
+          "vocabulary": [
+            "満足（まんぞく）= hài lòng, thỏa mãn"
+          ]
+        },
+        {
+          "sentence": "お金 が 足（た）りません。",
+          "meaning_vi": "Tiền không đủ.",
+          "vocabulary": [
+            "足（た）りる = đủ"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 足",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あし"
+                },
+                {
+                  "id": "b",
+                  "text": "そく"
+                },
+                {
+                  "id": "c",
+                  "text": "た"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 足す",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あしす"
+                },
+                {
+                  "id": "b",
+                  "text": "たす"
+                },
+                {
+                  "id": "c",
+                  "text": "そくす"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 足りる",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たりる"
+                },
+                {
+                  "id": "b",
+                  "text": "あしりる"
+                },
+                {
+                  "id": "c",
+                  "text": "そくりる"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 不足",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ふぞく"
+                },
+                {
+                  "id": "b",
+                  "text": "ふあし"
+                },
+                {
+                  "id": "c",
+                  "text": "ふそく"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 満足",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "まんそく"
+                },
+                {
+                  "id": "b",
+                  "text": "まんぞく"
+                },
+                {
+                  "id": "c",
+                  "text": "まんあし"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "足（そく）が 痛 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "足（た）が 痛 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "足（あし）が 痛 いです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "三 に 二 を 足（た）すと 五 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "三 に 二 を 足（あし）すと 五 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "三 に 二 を 足（そく）すと 五 です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "お金 が 不足（ふぞく）しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "お金 が 不足（ふそく）しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "お金 が 不足（ふあし）しています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 旅行 に 満足（まんぞく）しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 旅行 に 満足（まんそく）しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 旅行 に 満足（まんあし）しています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "お金 が 足（あし）りません。"
+                },
+                {
+                  "id": "B",
+                  "text": "お金 が 足（そく）りません。"
+                },
+                {
+                  "id": "C",
+                  "text": "お金 が 足（た）りません。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "足（た）を 洗 ってください。"
+                },
+                {
+                  "id": "B",
+                  "text": "足（あし）を 洗 ってください。"
+                },
+                {
+                  "id": "C",
+                  "text": "足（そく）を 洗 ってください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "一 に 三 を 足（そく）すと 四 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "一 に 三 を 足（た）すと 四 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "一 に 三 を 足（あし）すと 四 です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "時間 が 足（た）りません。"
+                },
+                {
+                  "id": "B",
+                  "text": "時間 が 足（あし）りません。"
+                },
+                {
+                  "id": "C",
+                  "text": "時間 が 足（そく）りません。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "睡眠 が 不足（ふぞく）しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "睡眠 が 不足（ふあし）しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "睡眠 が 不足（ふそく）しています。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 結果 に 満足（まんそく）しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 結果 に 満足（まんぞく）しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 結果 に 満足（まんあし）しています。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "力",
+      "han_viet": "Lực",
+      "kun_reading": [
+        "ちから"
+      ],
+      "on_reading": [
+        "リョク",
+        "リキ"
+      ],
+      "topic": "人（ひと）",
+      "examples": [
+        {
+          "sentence": "私 は 力（ちから）が 強 いです。",
+          "meaning_vi": "Tôi khỏe / có sức mạnh.",
+          "vocabulary": [
+            "力（ちから）= sức mạnh, sức lực"
+          ]
+        },
+        {
+          "sentence": "日本語 の 能力（のうりょく）を 上 げたいです。",
+          "meaning_vi": "Tôi muốn nâng cao năng lực tiếng Nhật.",
+          "vocabulary": [
+            "能力（のうりょく）= năng lực, khả năng"
+          ]
+        },
+        {
+          "sentence": "毎日 努力（どりょく）しています。",
+          "meaning_vi": "Tôi cố gắng mỗi ngày.",
+          "vocabulary": [
+            "努力（どりょく）= sự nỗ lực, cố gắng"
+          ]
+        },
+        {
+          "sentence": "みんなで 協力（きょうりょく）して 仕事 をします。",
+          "meaning_vi": "Mọi người hợp tác cùng nhau làm việc.",
+          "vocabulary": [
+            "協力（きょうりょく）= hợp tác"
+          ]
+        },
+        {
+          "sentence": "この 力士（りきし）は とても 強 いです。",
+          "meaning_vi": "Võ sĩ sumo này rất mạnh.",
+          "vocabulary": [
+            "力士（りきし）= võ sĩ sumo"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 力",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ちから"
+                },
+                {
+                  "id": "b",
+                  "text": "りょく"
+                },
+                {
+                  "id": "c",
+                  "text": "りき"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 能力",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "のうりき"
+                },
+                {
+                  "id": "b",
+                  "text": "のうりょく"
+                },
+                {
+                  "id": "c",
+                  "text": "のうちから"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 努力",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "どりょく"
+                },
+                {
+                  "id": "b",
+                  "text": "どりき"
+                },
+                {
+                  "id": "c",
+                  "text": "どちから"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 協力",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きょうりき"
+                },
+                {
+                  "id": "b",
+                  "text": "きょうちから"
+                },
+                {
+                  "id": "c",
+                  "text": "きょうりょく"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 力士",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "りょくし"
+                },
+                {
+                  "id": "b",
+                  "text": "りきし"
+                },
+                {
+                  "id": "c",
+                  "text": "ちからし"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 は 力（りょく）が 強 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 は 力（ちから）が 強 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 は 力（りき）が 強 いです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本語 の 能力（のうりき）を 上 げたいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本語 の 能力（のうちから）を 上 げたいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本語 の 能力（のうりょく）を 上 げたいです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 努力（どりょく）しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 努力（どりき）しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 努力（どちから）しています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "みんなで 協力（きょうりき）して 仕事 をします。"
+                },
+                {
+                  "id": "B",
+                  "text": "みんなで 協力（きょうりょく）して 仕事 をします。"
+                },
+                {
+                  "id": "C",
+                  "text": "みんなで 協力（きょうちから）して 仕事 をします。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 力士（ちからし）は とても 強 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 力士（りょくし）は とても 強 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 力士（りきし）は とても 強 いです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "力（ちから）を 入 れてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "力（りき）を 入 れてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "力（りょく）を 入 れてください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "彼 は 高 い 能力（のうりき）を 持 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "彼 は 高 い 能力（のうりょく）を 持 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "彼 は 高 い 能力（のうちから）を 持 っています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本語 の 勉強 を 毎日 努力（どりき）しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本語 の 勉強 を 毎日 努力（どちから）しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本語 の 勉強 を 毎日 努力（どりょく）しています。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "友達 と 協力（きょうりょく）して 問題 を 解 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "友達 と 協力（きょうりき）して 問題 を 解 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "友達 と 協力（きょうちから）して 問題 を 解 きました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 力士（りょくし）は 有名 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 力士（りきし）は 有名 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 力士（ちからし）は 有名 です。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "level": "N5"
+}

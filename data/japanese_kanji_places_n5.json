@@ -1,0 +1,2145 @@
+{
+  "version": "1.0",
+  "language": "ja",
+  "content_type": "kanji",
+  "items": [
+    {
+      "kanji": "上",
+      "han_viet": "Thượng",
+      "kun_reading": [
+        "うえ",
+        "あ - がる",
+        "のぼ - る"
+      ],
+      "on_reading": [
+        "ジョウ"
+      ],
+      "topic": "ばしょ",
+      "examples": [
+        {
+          "sentence": "机 の 上（うえ）に 本 があります。",
+          "meaning_vi": "Trên bàn có một quyển sách.",
+          "vocabulary": [
+            "上（うえ）= trên, phía trên"
+          ]
+        },
+        {
+          "sentence": "棚 の 上（うえ）に 箱 を 置 きました。",
+          "meaning_vi": "Tôi đã đặt cái hộp lên trên kệ.",
+          "vocabulary": [
+            "上（うえ）= trên, phía trên"
+          ]
+        },
+        {
+          "sentence": "階段 を 上がって（あがって）、二階 へ 行 きます。",
+          "meaning_vi": "Tôi đi lên cầu thang để lên tầng hai.",
+          "vocabulary": [
+            "上がる（あがる）= đi lên, lên"
+          ]
+        },
+        {
+          "sentence": "エレベーターで 最上階（さいじょうかい）へ 行 きます。",
+          "meaning_vi": "Tôi đi thang máy lên tầng cao nhất.",
+          "vocabulary": [
+            "最上階（さいじょうかい）= tầng cao nhất"
+          ]
+        },
+        {
+          "sentence": "地図上（ちずじょう）では 駅 は ここです。",
+          "meaning_vi": "Trên bản đồ, nhà ga nằm ở đây.",
+          "vocabulary": [
+            "地図上（ちずじょう）= trên bản đồ"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 上",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "うえ"
+                },
+                {
+                  "id": "b",
+                  "text": "じょう"
+                },
+                {
+                  "id": "c",
+                  "text": "あ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 上がる",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "うえがる"
+                },
+                {
+                  "id": "b",
+                  "text": "あがる"
+                },
+                {
+                  "id": "c",
+                  "text": "じょうがる"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 最上階",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "さいうえかい"
+                },
+                {
+                  "id": "b",
+                  "text": "さいあかい"
+                },
+                {
+                  "id": "c",
+                  "text": "さいじょうかい"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 地図上",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ちずじょう"
+                },
+                {
+                  "id": "b",
+                  "text": "ちずうえ"
+                },
+                {
+                  "id": "c",
+                  "text": "ちずあ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 上",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あ"
+                },
+                {
+                  "id": "b",
+                  "text": "うえ"
+                },
+                {
+                  "id": "c",
+                  "text": "じょう"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "机 の 上（じょう）に 本 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "机 の 上（うえ）に 本 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "机 の 上（あ）に 本 があります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "棚 の 上（うえ）に 箱 を 置 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "棚 の 上（じょう）に 箱 を 置 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "棚 の 上（あ）に 箱 を 置 きました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "階段 を 上がって（うえがって）、二階 へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "階段 を 上がって（じょうがって）、二階 へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "階段 を 上がって（あがって）、二階 へ 行 きます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "エレベーターで 最上階（さいうえかい）へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "エレベーターで 最上階（さいじょうかい）へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "エレベーターで 最上階（さいあかい）へ 行 きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "地図上（ちずじょう）では 駅 は ここです。"
+                },
+                {
+                  "id": "B",
+                  "text": "地図上（ちずうえ）では 駅 は ここです。"
+                },
+                {
+                  "id": "C",
+                  "text": "地図上（ちずあ）では 駅 は ここです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "テーブルの 上（あ）に コップが あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "テーブルの 上（じょう）に コップが あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "テーブルの 上（うえ）に コップが あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "階段 を 上がる（じょうがる）と、教室 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "階段 を 上がる（あがる）と、教室 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "階段 を 上がる（うえがる）と、教室 があります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "建物 の 最上階（さいじょうかい）に レストランが あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "建物 の 最上階（さいうえかい）に レストランが あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "建物 の 最上階（さいあかい）に レストランが あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "地図上（ちずうえ）で 場所 を 確認 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "地図上（ちずあ）で 場所 を 確認 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "地図上（ちずじょう）で 場所 を 確認 します。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ベッドの 上（じょう）に 猫 が います。"
+                },
+                {
+                  "id": "B",
+                  "text": "ベッドの 上（うえ）に 猫 が います。"
+                },
+                {
+                  "id": "C",
+                  "text": "ベッドの 上（あ）に 猫 が います。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "下",
+      "han_viet": "Hạ",
+      "kun_reading": [
+        "した",
+        "さ - がる",
+        "くだ - る"
+      ],
+      "on_reading": [
+        "ゲ"
+      ],
+      "topic": "ばしょ",
+      "examples": [
+        {
+          "sentence": "机 の 下（した）に かばんが あります。",
+          "meaning_vi": "Dưới bàn có một cái cặp.",
+          "vocabulary": [
+            "下（した）= dưới, phía dưới"
+          ]
+        },
+        {
+          "sentence": "橋 の 下（した）を 川 が 流 れています。",
+          "meaning_vi": "Một con sông chảy dưới cây cầu.",
+          "vocabulary": [
+            "下（した）= dưới, phía dưới"
+          ]
+        },
+        {
+          "sentence": "階段 を 下がって（さがって）、一階 へ 行 きます。",
+          "meaning_vi": "Tôi đi xuống cầu thang để xuống tầng một.",
+          "vocabulary": [
+            "下がる（さがる）= đi xuống, hạ xuống"
+          ]
+        },
+        {
+          "sentence": "地下（ちか）に 駐車場 があります。",
+          "meaning_vi": "Có bãi đỗ xe ở dưới tầng hầm.",
+          "vocabulary": [
+            "地下（ちか）= dưới lòng đất, tầng hầm"
+          ]
+        },
+        {
+          "sentence": "階段 を 下って（くだって）、出口 へ 行 きます。",
+          "meaning_vi": "Tôi đi xuống cầu thang để đến lối ra.",
+          "vocabulary": [
+            "下る（くだる）= đi xuống"
+          ]
+        }
+      ],
+      "exercises": []
+    },
+    {
+      "kanji": "左",
+      "han_viet": "Tả",
+      "kun_reading": [
+        "ひだり"
+      ],
+      "on_reading": [
+        "サ"
+      ],
+      "topic": "ばしょ",
+      "examples": [
+        {
+          "sentence": "駅 は 銀行 の 左（ひだり）に あります。",
+          "meaning_vi": "Nhà ga nằm bên trái ngân hàng.",
+          "vocabulary": [
+            "左（ひだり）= bên trái"
+          ]
+        },
+        {
+          "sentence": "次 の 角 を 左（ひだり）に 曲 がってください。",
+          "meaning_vi": "Hãy rẽ trái ở góc tiếp theo.",
+          "vocabulary": [
+            "左（ひだり）= bên trái, hướng trái"
+          ]
+        },
+        {
+          "sentence": "道 の 左側（ひだりがわ）に コンビニが あります。",
+          "meaning_vi": "Có một cửa hàng tiện lợi ở phía bên trái đường.",
+          "vocabulary": [
+            "左側（ひだりがわ）= phía bên trái"
+          ]
+        },
+        {
+          "sentence": "左右（さゆう）を 見 てから 道 を 渡 ってください。",
+          "meaning_vi": "Hãy nhìn trái phải rồi mới qua đường.",
+          "vocabulary": [
+            "左右（さゆう）= trái và phải, hai bên"
+          ]
+        },
+        {
+          "sentence": "入口 の 左（ひだり）に エレベーターが あります。",
+          "meaning_vi": "Thang máy nằm bên trái lối vào.",
+          "vocabulary": [
+            "左（ひだり）= bên trái"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 左",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ひだり"
+                },
+                {
+                  "id": "b",
+                  "text": "みぎ"
+                },
+                {
+                  "id": "c",
+                  "text": "さ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 左側",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "さがわ"
+                },
+                {
+                  "id": "b",
+                  "text": "ひだりがわ"
+                },
+                {
+                  "id": "c",
+                  "text": "ひだりかわ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 左右",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ひだりみぎ"
+                },
+                {
+                  "id": "b",
+                  "text": "さみぎ"
+                },
+                {
+                  "id": "c",
+                  "text": "さゆう"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 左",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "さ"
+                },
+                {
+                  "id": "b",
+                  "text": "ひだり"
+                },
+                {
+                  "id": "c",
+                  "text": "ゆう"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "5. 左側",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ひだりがわ"
+                },
+                {
+                  "id": "b",
+                  "text": "さそく"
+                },
+                {
+                  "id": "c",
+                  "text": "ひだりそく"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 は 銀行 の 左（さ）に あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 は 銀行 の 左（ひだり）に あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 は 銀行 の 左（みぎ）に あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "次 の 角 を 左（ひだり）に 曲 がってください。"
+                },
+                {
+                  "id": "B",
+                  "text": "次 の 角 を 左（さ）に 曲 がってください。"
+                },
+                {
+                  "id": "C",
+                  "text": "次 の 角 を 左（ゆう）に 曲 がってください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "道 の 左側（ひだりかわ）に コンビニが あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "道 の 左側（さがわ）に コンビニが あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "道 の 左側（ひだりがわ）に コンビニが あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "左右（ひだりみぎ）を 見 てから 道 を 渡 ってください。"
+                },
+                {
+                  "id": "B",
+                  "text": "左右（さゆう）を 見 てから 道 を 渡 ってください。"
+                },
+                {
+                  "id": "C",
+                  "text": "左右（さみぎ）を 見 てから 道 を 渡 ってください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "入口 の 左（ひだり）に エレベーターが あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "入口 の 左（さ）に エレベーターが あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "入口 の 左（ゆう）に エレベーターが あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 の 左（さ）に 公園 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 の 左（ゆう）に 公園 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 の 左（ひだり）に 公園 があります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "左側（さがわ）の ドアから 入 ってください。"
+                },
+                {
+                  "id": "B",
+                  "text": "左側（ひだりがわ）の ドアから 入 ってください。"
+                },
+                {
+                  "id": "C",
+                  "text": "左側（ひだりかわ）の ドアから 入 ってください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "交差点 で 左（ひだり）に 曲 がります。"
+                },
+                {
+                  "id": "B",
+                  "text": "交差点 で 左（さ）に 曲 がります。"
+                },
+                {
+                  "id": "C",
+                  "text": "交差点 で 左（ゆう）に 曲 がります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "道 を 渡 る 前 に 左右（さみぎ）を 確認 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "道 を 渡 る 前 に 左右（ひだりみぎ）を 確認 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "道 を 渡 る 前 に 左右（さゆう）を 確認 します。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 左側（さがわ）に 銀行 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 左側（ひだりがわ）に 銀行 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 左側（ひだりかわ）に 銀行 があります。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "右",
+      "han_viet": "Hữu",
+      "kun_reading": [
+        "みぎ"
+      ],
+      "on_reading": [
+        "ウ"
+      ],
+      "topic": "ばしょ",
+      "examples": [
+        {
+          "sentence": "駅 は 銀行 の 右（みぎ）に あります。",
+          "meaning_vi": "Nhà ga nằm bên phải ngân hàng.",
+          "vocabulary": [
+            "右（みぎ）= bên phải"
+          ]
+        },
+        {
+          "sentence": "次 の 角 を 右（みぎ）に 曲 がってください。",
+          "meaning_vi": "Hãy rẽ phải ở góc tiếp theo.",
+          "vocabulary": [
+            "右（みぎ）= bên phải, hướng phải"
+          ]
+        },
+        {
+          "sentence": "道 の 右側（みぎがわ）に コンビニが あります。",
+          "meaning_vi": "Có một cửa hàng tiện lợi ở phía bên phải đường.",
+          "vocabulary": [
+            "右側（みぎがわ）= phía bên phải"
+          ]
+        },
+        {
+          "sentence": "左右（さゆう）を 見 てから 道 を 渡 ってください。",
+          "meaning_vi": "Hãy nhìn trái phải rồi mới qua đường.",
+          "vocabulary": [
+            "左右（さゆう）= trái và phải, hai bên"
+          ]
+        },
+        {
+          "sentence": "車 は 右折（うせつ）してください。",
+          "meaning_vi": "Xe hãy rẽ phải.",
+          "vocabulary": [
+            "右折（うせつ）= rẽ phải"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 右",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "みぎ"
+                },
+                {
+                  "id": "b",
+                  "text": "ひだり"
+                },
+                {
+                  "id": "c",
+                  "text": "う"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 右側",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "うがわ"
+                },
+                {
+                  "id": "b",
+                  "text": "みぎがわ"
+                },
+                {
+                  "id": "c",
+                  "text": "みぎかわ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 左右",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "さゆう"
+                },
+                {
+                  "id": "b",
+                  "text": "さう"
+                },
+                {
+                  "id": "c",
+                  "text": "ひだりみぎ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "4. 右折",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "みぎせつ"
+                },
+                {
+                  "id": "b",
+                  "text": "ゆうせつ"
+                },
+                {
+                  "id": "c",
+                  "text": "うせつ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "5. 右",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ゆう"
+                },
+                {
+                  "id": "b",
+                  "text": "みぎ"
+                },
+                {
+                  "id": "c",
+                  "text": "う"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 は 銀行 の 右（う）に あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 は 銀行 の 右（みぎ）に あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 は 銀行 の 右（ゆう）に あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "次 の 角 を 右（みぎ）に 曲 がってください。"
+                },
+                {
+                  "id": "B",
+                  "text": "次 の 角 を 右（う）に 曲 がってください。"
+                },
+                {
+                  "id": "C",
+                  "text": "次 の 角 を 右（ゆう）に 曲 がってください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "道 の 右側（みぎかわ）に コンビニが あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "道 の 右側（うがわ）に コンビニが あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "道 の 右側（みぎがわ）に コンビニが あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "左右（さう）を 見 てから 道 を 渡 ってください。"
+                },
+                {
+                  "id": "B",
+                  "text": "左右（さゆう）を 見 てから 道 を 渡 ってください。"
+                },
+                {
+                  "id": "C",
+                  "text": "左右（ひだりみぎ）を 見 てから 道 を 渡 ってください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "次 の 交差点 で 右折（うせつ）してください。"
+                },
+                {
+                  "id": "B",
+                  "text": "次 の 交差点 で 右折（みぎせつ）してください。"
+                },
+                {
+                  "id": "C",
+                  "text": "次 の 交差点 で 右折（ゆうせつ）してください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 の 右（ゆう）に 公園 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 の 右（う）に 公園 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 の 右（みぎ）に 公園 があります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "右側（うがわ）の ドアから 入 ってください。"
+                },
+                {
+                  "id": "B",
+                  "text": "右側（みぎがわ）の ドアから 入 ってください。"
+                },
+                {
+                  "id": "C",
+                  "text": "右側（みぎかわ）の ドアから 入 ってください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 前 で 右折（うせつ）します。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 前 で 右折（ゆうせつ）します。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 前 で 右折（みぎせつ）します。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "道 を 渡 る 前 に 左右（さう）を 確認 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "道 を 渡 る 前 に 左右（ひだりみぎ）を 確認 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "道 を 渡 る 前 に 左右（さゆう）を 確認 します。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "入口 の 右（う）に 階段 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "入口 の 右（みぎ）に 階段 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "入口 の 右（ゆう）に 階段 があります。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "外",
+      "han_viet": "Ngoại",
+      "kun_reading": [
+        "そと",
+        "はず -"
+      ],
+      "on_reading": [
+        "ガイ"
+      ],
+      "topic": "ばしょ",
+      "examples": [
+        {
+          "sentence": "家 の 外（そと）に 車 が あります。",
+          "meaning_vi": "Bên ngoài nhà có một chiếc ô tô.",
+          "vocabulary": [
+            "外（そと）= bên ngoài"
+          ]
+        },
+        {
+          "sentence": "駅 の 外（そと）で 友達 を 待 ちます。",
+          "meaning_vi": "Tôi đợi bạn ở bên ngoài nhà ga.",
+          "vocabulary": [
+            "外（そと）= bên ngoài"
+          ]
+        },
+        {
+          "sentence": "この 店 は 駅 の すぐ 外側（そとがわ）に あります。",
+          "meaning_vi": "Cửa hàng này nằm ngay phía bên ngoài nhà ga.",
+          "vocabulary": [
+            "外側（そとがわ）= phía ngoài, mặt ngoài"
+          ]
+        },
+        {
+          "sentence": "学校 の 校外（こうがい）に 大 きな 公園 があります。",
+          "meaning_vi": "Bên ngoài khuôn viên trường có một công viên lớn.",
+          "vocabulary": [
+            "校外（こうがい）= bên ngoài trường, ngoài khuôn viên trường"
+          ]
+        },
+        {
+          "sentence": "この 場所 は 駅 から 外れています（はずれています）。",
+          "meaning_vi": "Địa điểm này nằm lệch/xa khỏi khu vực nhà ga.",
+          "vocabulary": [
+            "外れる（はずれる）= lệch khỏi, ra khỏi, nằm ngoài"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 外",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "そと"
+                },
+                {
+                  "id": "b",
+                  "text": "がい"
+                },
+                {
+                  "id": "c",
+                  "text": "はず"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 外側",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "がいがわ"
+                },
+                {
+                  "id": "b",
+                  "text": "そとがわ"
+                },
+                {
+                  "id": "c",
+                  "text": "そとかわ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 校外",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こうそと"
+                },
+                {
+                  "id": "b",
+                  "text": "こうげ"
+                },
+                {
+                  "id": "c",
+                  "text": "こうがい"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 外れる",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はずれる"
+                },
+                {
+                  "id": "b",
+                  "text": "そとれる"
+                },
+                {
+                  "id": "c",
+                  "text": "がいれる"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 外",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はず"
+                },
+                {
+                  "id": "b",
+                  "text": "そと"
+                },
+                {
+                  "id": "c",
+                  "text": "がい"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "家 の 外（がい）に 車 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "家 の 外（そと）に 車 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "家 の 外（はず）に 車 が あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 外（そと）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 外（がい）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 外（はず）で 友達 を 待 ちます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "店 は 駅 の 外側（がいがわ）に あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "店 は 駅 の 外側（そとかわ）に あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "店 は 駅 の 外側（そとがわ）に あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "校外（こうそと）に 大 きな 公園 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "校外（こうがい）に 大 きな 公園 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "校外（こうげ）に 大 きな 公園 があります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 場所 は 駅 から 外れています（はずれています）。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 場所 は 駅 から 外れています（そとれています）。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 場所 は 駅 から 外れています（がいれています）。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "子供 が 家 の 外（はず）で 遊 んでいます。"
+                },
+                {
+                  "id": "B",
+                  "text": "子供 が 家 の 外（がい）で 遊 んでいます。"
+                },
+                {
+                  "id": "C",
+                  "text": "子供 が 家 の 外（そと）で 遊 んでいます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "建物 の 外側（そとかわ）に 階段 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "建物 の 外側（そとがわ）に 階段 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "建物 の 外側（がいがわ）に 階段 があります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "校外（こうがい）で 活動 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "校外（こうそと）で 活動 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "校外（こうげ）で 活動 します。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "道 から 外れる（そとれる）と、山 が 見 えます。"
+                },
+                {
+                  "id": "B",
+                  "text": "道 から 外れる（がいれる）と、山 が 見 えます。"
+                },
+                {
+                  "id": "C",
+                  "text": "道 から 外れる（はずれる）と、山 が 見 えます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 外（がい）に コンビニが あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 外（そと）に コンビニが あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 外（はず）に コンビニが あります。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "内",
+      "han_viet": "Nội",
+      "kun_reading": [
+        "うち"
+      ],
+      "on_reading": [
+        "ナイ"
+      ],
+      "topic": "ばしょ",
+      "examples": [
+        {
+          "sentence": "家 の 内（うち）と 外 を 掃除 します。",
+          "meaning_vi": "Tôi dọn dẹp bên trong và bên ngoài nhà.",
+          "vocabulary": [
+            "内（うち）= bên trong, phía trong"
+          ]
+        },
+        {
+          "sentence": "ドアの 内側（うちがわ）に 鍵 が あります。",
+          "meaning_vi": "Có chìa khóa ở phía bên trong cánh cửa.",
+          "vocabulary": [
+            "内側（うちがわ）= phía bên trong, mặt trong"
+          ]
+        },
+        {
+          "sentence": "駅 の 構内（こうない）に コンビニが あります。",
+          "meaning_vi": "Có cửa hàng tiện lợi trong khuôn viên nhà ga.",
+          "vocabulary": [
+            "構内（こうない）= bên trong khuôn viên, bên trong nhà ga"
+          ]
+        },
+        {
+          "sentence": "学校 の 校内（こうない）に 図書館 があります。",
+          "meaning_vi": "Trong khuôn viên trường có thư viện.",
+          "vocabulary": [
+            "校内（こうない）= trong trường, trong khuôn viên trường"
+          ]
+        },
+        {
+          "sentence": "公園内（こうえんない）に トイレが あります。",
+          "meaning_vi": "Trong công viên có nhà vệ sinh.",
+          "vocabulary": [
+            "公園内（こうえんない）= bên trong công viên"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 内",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "うち"
+                },
+                {
+                  "id": "b",
+                  "text": "なか"
+                },
+                {
+                  "id": "c",
+                  "text": "ない"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 内側",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ないがわ"
+                },
+                {
+                  "id": "b",
+                  "text": "うちがわ"
+                },
+                {
+                  "id": "c",
+                  "text": "うちかわ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 構内",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こううち"
+                },
+                {
+                  "id": "b",
+                  "text": "こうない"
+                },
+                {
+                  "id": "c",
+                  "text": "こうなか"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "4. 校内",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こうない"
+                },
+                {
+                  "id": "b",
+                  "text": "こううち"
+                },
+                {
+                  "id": "c",
+                  "text": "がっない"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 公園内",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こうえんうち"
+                },
+                {
+                  "id": "b",
+                  "text": "こうえんなか"
+                },
+                {
+                  "id": "c",
+                  "text": "こうえんない"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "家 の 内（ない）と 外 を 掃除 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "家 の 内（うち）と 外 を 掃除 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "家 の 内（なか）と 外 を 掃除 します。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ドアの 内側（うちがわ）に 鍵 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "ドアの 内側（ないがわ）に 鍵 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "ドアの 内側（うちかわ）に 鍵 が あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 構内（こううち）に コンビニが あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 構内（こうなか）に コンビニが あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 構内（こうない）に コンビニが あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 の 校内（こううち）に 図書館 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 の 校内（こうない）に 図書館 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 の 校内（がっない）に 図書館 があります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "公園内（こうえんない）に トイレが あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "公園内（こうえんうち）に トイレが あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "公園内（こうえんなか）に トイレが あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "箱 の 内側（ないがわ）を 見 てください。"
+                },
+                {
+                  "id": "B",
+                  "text": "箱 の 内側（うちかわ）を 見 てください。"
+                },
+                {
+                  "id": "C",
+                  "text": "箱 の 内側（うちがわ）を 見 てください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 構内（こうない）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 構内（こううち）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 構内（こうなか）で 友達 を 待 ちます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "校内（こううち）では 走 らないでください。"
+                },
+                {
+                  "id": "B",
+                  "text": "校内（こうない）では 走 らないでください。"
+                },
+                {
+                  "id": "C",
+                  "text": "校内（こうなか）では 走 らないでください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "建物内（たてものうち）に 駐車場 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "建物内（たてものなか）に 駐車場 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "建物内（たてものない）に 駐車場 があります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "公園内（こうえんなか）を 自転車 で 走 ります。"
+                },
+                {
+                  "id": "B",
+                  "text": "公園内（こうえんない）を 自転車 で 走 ります。"
+                },
+                {
+                  "id": "C",
+                  "text": "公園内（こうえんうち）を 自転車 で 走 ります。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "中",
+      "han_viet": "Trung",
+      "kun_reading": [
+        "なか"
+      ],
+      "on_reading": [
+        "チュウ",
+        "ジュウ"
+      ],
+      "topic": "ばしょ",
+      "examples": [
+        {
+          "sentence": "箱 の 中（なか）に 本 があります。",
+          "meaning_vi": "Có một quyển sách ở trong hộp.",
+          "vocabulary": [
+            "中（なか）= bên trong, ở trong"
+          ]
+        },
+        {
+          "sentence": "部屋 の 中（なか）に 人 が います。",
+          "meaning_vi": "Có người ở trong phòng.",
+          "vocabulary": [
+            "中（なか）= bên trong"
+          ]
+        },
+        {
+          "sentence": "授業中（じゅぎょうちゅう）は 静 かにしてください。",
+          "meaning_vi": "Trong giờ học, hãy giữ yên lặng.",
+          "vocabulary": [
+            "授業中（じゅぎょうちゅう）= trong giờ học, đang trong giờ học"
+          ]
+        },
+        {
+          "sentence": "一日中（いちにちじゅう）家 に いました。",
+          "meaning_vi": "Tôi đã ở nhà suốt cả ngày.",
+          "vocabulary": [
+            "一日中（いちにちじゅう）= suốt cả ngày"
+          ]
+        },
+        {
+          "sentence": "世界中（せかいじゅう）から 人 が 集 まりました。",
+          "meaning_vi": "Mọi người từ khắp nơi trên thế giới đã tập trung về.",
+          "vocabulary": [
+            "世界中（せかいじゅう）= khắp thế giới"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "1. 中",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "なか"
+                },
+                {
+                  "id": "b",
+                  "text": "ちゅう"
+                },
+                {
+                  "id": "c",
+                  "text": "じゅう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "2. 授業中",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じゅぎょうじゅう"
+                },
+                {
+                  "id": "b",
+                  "text": "じゅぎょうちゅう"
+                },
+                {
+                  "id": "c",
+                  "text": "じゅぎょうなか"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "3. 一日中",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いちにちちゅう"
+                },
+                {
+                  "id": "b",
+                  "text": "いちにちなか"
+                },
+                {
+                  "id": "c",
+                  "text": "いちにちじゅう"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "4. 世界中",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "せかいじゅう"
+                },
+                {
+                  "id": "b",
+                  "text": "せかいちゅう"
+                },
+                {
+                  "id": "c",
+                  "text": "せかいなか"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "5. 中",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じゅう"
+                },
+                {
+                  "id": "b",
+                  "text": "なか"
+                },
+                {
+                  "id": "c",
+                  "text": "ちゅう"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "箱 の 中（ちゅう）に 本 があります。"
+                },
+                {
+                  "id": "B",
+                  "text": "箱 の 中（なか）に 本 があります。"
+                },
+                {
+                  "id": "C",
+                  "text": "箱 の 中（じゅう）に 本 があります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "部屋 の 中（なか）に 人 が います。"
+                },
+                {
+                  "id": "B",
+                  "text": "部屋 の 中（ちゅう）に 人 が います。"
+                },
+                {
+                  "id": "C",
+                  "text": "部屋 の 中（じゅう）に 人 が います。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "授業中（じゅぎょうじゅう）は 静 かにしてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "授業中（じゅぎょうなか）は 静 かにしてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "授業中（じゅぎょうちゅう）は 静 かにしてください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "一日中（いちにちちゅう）家 に いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "一日中（いちにちじゅう）家 に いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "一日中（いちにちなか）家 に いました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "世界中（せかいじゅう）から 人 が 集 まりました。"
+                },
+                {
+                  "id": "B",
+                  "text": "世界中（せかいちゅう）から 人 が 集 まりました。"
+                },
+                {
+                  "id": "C",
+                  "text": "世界中（せかいなか）から 人 が 集 まりました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "かばんの 中（じゅう）に 財布 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "かばんの 中（ちゅう）に 財布 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "かばんの 中（なか）に 財布 が あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "会議中（かいぎちゅう）は 電話 に 出 られません。"
+                },
+                {
+                  "id": "B",
+                  "text": "会議中（かいぎじゅう）は 電話 に 出 られません。"
+                },
+                {
+                  "id": "C",
+                  "text": "会議中（かいぎなか）は 電話 に 出 られません。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "夏休 み 中（じゅう）は 日本 に いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "夏休 み 中（ちゅう）は 日本 に いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "夏休 み 中（なか）は 日本 に いました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "町中（まちちゅう）を 探 しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "町中（まちなか）を 探 しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "町中（まちじゅう）を 探 しました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "世界中（せかいなか）で 日本 の アニメが 人気 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "世界中（せかいじゅう）で 日本 の アニメが 人気 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "世界中（せかいちゅう）で 日本 の アニメが 人気 です。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "level": "N5"
+}

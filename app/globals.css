@@ -1,11 +1,16 @@
 :root{
-  --bg:#f7f7fb;
+  --bg:#f3f5fb;
   --card:#fff;
   --text:#1f2230;
   --muted:#777b8d;
-  --accent:#6940d8;
-  --accent2:#efe9ff;
+  --accent:#5b4bdb;
+  --accent2:rgba(255,255,255,.14);
   --line:#e7e7ee;
+  --sidebar:#1f2a5a;
+  --sidebar-hover:rgba(255,255,255,.12);
+  --sidebar-active:rgba(255,255,255,.18);
+  --sidebar-text:rgba(255,255,255,.92);
+  --sidebar-muted:rgba(255,255,255,.68);
   --ok:#26a269;
   --warn:#a66b00;
 }
@@ -28,22 +33,25 @@ body{
 .app{
   min-height:100vh;
   display:flex;
+  background:var(--card);
 }
 
 .side{
   width:240px;
-  background:#fff;
-  border-right:1px solid var(--line);
+  background:linear-gradient(180deg, #24306a 0%, var(--sidebar) 100%);
+  border-right:1px solid rgba(255,255,255,.08);
   padding:20px;
   position:sticky;
   top:0;
   height:100vh;
+  color:var(--sidebar-text);
 }
 
 .brand{
   font-weight:800;
   font-size:20px;
   margin:0 0 24px;
+  color:#fff;
 }
 
 .nav button{
@@ -53,14 +61,14 @@ body{
   padding:12px 14px;
   text-align:left;
   border-radius:12px;
-  color:#555;
+  color:var(--sidebar-text);
   margin:4px 0;
   cursor:pointer;
 }
 
 .nav button.active,.nav button:hover{
-  background:var(--accent2);
-  color:var(--accent);
+  background:var(--sidebar-hover);
+  color:#fff;
   font-weight:700;
 }
 
@@ -79,7 +87,7 @@ body{
   top:4px;
   bottom:4px;
   width:1px;
-  background:var(--line);
+  background:rgba(255,255,255,.16);
 }
 
 .sidebar-level{
@@ -90,7 +98,7 @@ body{
   padding:8px 12px 8px 18px;
   text-align:left;
   border-radius:12px;
-  color:#666;
+  color:var(--sidebar-muted);
   cursor:pointer;
   display:grid;
   gap:2px;
@@ -103,18 +111,18 @@ body{
   top:50%;
   width:12px;
   height:1px;
-  background:var(--line);
+  background:rgba(255,255,255,.16);
 }
 
 .sidebar-level:hover,
 .sidebar-level.active{
-  background:var(--accent2);
-  color:var(--accent);
-  border-color:#ddd2ff;
+  background:var(--sidebar-active);
+  color:#fff;
+  border-color:rgba(255,255,255,.12);
 }
 
 .sidebar-level.active::before{
-  background:var(--accent);
+  background:#fff;
 }
 
 .sidebar-level-key{
@@ -125,6 +133,7 @@ body{
 .main{
   flex:1;
   min-width:0;
+  background:var(--card);
 }
 
 .brand-mini{
@@ -136,6 +145,7 @@ body{
   max-width:1220px;
   margin:0 auto;
   padding:28px;
+  background:var(--card);
 }
 
 .page{

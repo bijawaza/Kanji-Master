@@ -9,6 +9,7 @@ import natureThumbnail from "../data/thumbnail/自然.png";
 import placesThumbnail from "../data/thumbnail/ばしょ.png";
 import schoolThumbnail from "../data/thumbnail/学校.png";
 import familyThumbnail from "../data/thumbnail/家族.png";
+import verbsThumbnail from "../data/thumbnail/動詞.png";
 
 export type KanjiExample = {
   sentence: string;
@@ -216,6 +217,12 @@ const TOPIC_META: Record<string, TopicMeta> = {
     title: "家族",
     description: "Gia đình và các thành viên trong nhà",
     thumbnail: familyThumbnail,
+  },
+  "どうし": {
+    icon: "DOSHI",
+    title: "動詞",
+    description: "Động từ cơ bản và cách dùng thường gặp",
+    thumbnail: verbsThumbnail,
   },
 };
 

@@ -1,0 +1,4582 @@
+{
+  "version": "1.0",
+  "language": "ja",
+  "content_type": "kanji",
+  "items": [
+    {
+      "kanji": "立",
+      "han_viet": "LẬP",
+      "kun_reading": [
+        "た",
+        "たつ"
+      ],
+      "on_reading": [
+        "リツ"
+      ],
+      "topic": "どうし",
+      "examples": [
+        {
+          "sentence": "ここに 立って（たって）ください。",
+          "meaning_vi": "Hãy đứng ở đây.",
+          "vocabulary": [
+            "立つ（たつ）= đứng"
+          ]
+        },
+        {
+          "sentence": "学生 が 椅子 から 立（た）ちました。",
+          "meaning_vi": "Học sinh đã đứng dậy khỏi ghế.",
+          "vocabulary": [
+            "立つ（たつ）= đứng, đứng dậy"
+          ]
+        },
+        {
+          "sentence": "机 の 上 に 本 を 立（た）てます。",
+          "meaning_vi": "Tôi dựng quyển sách đứng trên bàn.",
+          "vocabulary": [
+            "立てる（たてる）= dựng lên, làm cho đứng"
+          ]
+        },
+        {
+          "sentence": "旅行 の 計画 を 立（た）てます。",
+          "meaning_vi": "Tôi lập kế hoạch cho chuyến du lịch.",
+          "vocabulary": [
+            "立てる（たてる）= lập, lên (kế hoạch)"
+          ]
+        },
+        {
+          "sentence": "兄 は 会社 から 独立（どくりつ）しました。",
+          "meaning_vi": "Anh trai tôi đã tách khỏi công ty để tự lập.",
+          "vocabulary": [
+            "独立（どくりつ）する = độc lập, tự lập"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "立つ",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たつ"
+                },
+                {
+                  "id": "b",
+                  "text": "りつ"
+                },
+                {
+                  "id": "c",
+                  "text": "たてる"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "立てる",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "りてる"
+                },
+                {
+                  "id": "b",
+                  "text": "たてる"
+                },
+                {
+                  "id": "c",
+                  "text": "たつる"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "立ちます",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "りちます"
+                },
+                {
+                  "id": "b",
+                  "text": "たてます"
+                },
+                {
+                  "id": "c",
+                  "text": "たちます"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "独立",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "どくりつ"
+                },
+                {
+                  "id": "b",
+                  "text": "どくたつ"
+                },
+                {
+                  "id": "c",
+                  "text": "どくたて"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "立って",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "りって"
+                },
+                {
+                  "id": "b",
+                  "text": "たって"
+                },
+                {
+                  "id": "c",
+                  "text": "たてって"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ここに 立って（たって）ください。"
+                },
+                {
+                  "id": "B",
+                  "text": "ここに 立って（りって）ください。"
+                },
+                {
+                  "id": "C",
+                  "text": "ここに 立って（たてって）ください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学生 が 椅子 から 立（り）ちました。"
+                },
+                {
+                  "id": "B",
+                  "text": "学生 が 椅子 から 立ち（たて）ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "学生 が 椅子 から 立（た）ちました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "机 の 上 に 本 を 立（たつ）てます。"
+                },
+                {
+                  "id": "B",
+                  "text": "机 の 上 に 本 を 立（た）てます。"
+                },
+                {
+                  "id": "C",
+                  "text": "机 の 上 に 本 を 立（り）てます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "旅行 の 計画 を 立（た）てます。"
+                },
+                {
+                  "id": "B",
+                  "text": "旅行 の 計画 を 立（り）てます。"
+                },
+                {
+                  "id": "C",
+                  "text": "旅行 の 計画 を 立て（たち）ます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "兄 は 会社 から 独立（どくたつ）しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "兄 は 会社 から 独立（どくりつ）しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "兄 は 会社 から 独立（どくたて）しました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 が 教室 の 前 に 立って（りって）います。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 が 教室 の 前 に 立って（たてって）います。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 が 教室 の 前 に 立って（たって）います。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "朝 六時 に 起 きて、すぐ 立ち（たち）ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "朝 六時 に 起 きて、すぐ 立ち（りち）ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "朝 六時 に 起 きて、すぐ 立ち（たて）ます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "壁 に 鏡 を 立て（たち）ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "壁 に 鏡 を 立て（たて）ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "壁 に 鏡 を 立て（りて）ます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来年 の 目標 を 立て（りて）ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "来年 の 目標 を 立て（たち）ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "来年 の 目標 を 立て（たて）ました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "将来 は 独立（どくりつ）して 仕事 をしたいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "将来 は 独立（どくたつ）して 仕事 をしたいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "将来 は 独立（どくたて）して 仕事 をしたいです。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "休",
+      "han_viet": "HƯU",
+      "kun_reading": [
+        "やす - む"
+      ],
+      "on_reading": [
+        "キュウ"
+      ],
+      "topic": "どうし",
+      "examples": [
+        {
+          "sentence": "日曜日 は 家 で 休（やす）みます。",
+          "meaning_vi": "Chủ nhật tôi nghỉ ngơi ở nhà.",
+          "vocabulary": [
+            "休（やす）む = nghỉ, nghỉ ngơi"
+          ]
+        },
+        {
+          "sentence": "今日 は 仕事 を 休（やす）みます。",
+          "meaning_vi": "Hôm nay tôi nghỉ làm.",
+          "vocabulary": [
+            "休（やす）む = nghỉ, vắng"
+          ]
+        },
+        {
+          "sentence": "疲 れたので、少 し 体 を 休（やす）めます。",
+          "meaning_vi": "Vì mệt nên tôi cho cơ thể nghỉ ngơi một chút.",
+          "vocabulary": [
+            "休（やす）める = cho nghỉ, để nghỉ ngơi"
+          ]
+        },
+        {
+          "sentence": "昼 に 一時間 休（きゅう）憩 します。",
+          "meaning_vi": "Buổi trưa tôi nghỉ giải lao một tiếng.",
+          "vocabulary": [
+            "休（きゅう）憩 = nghỉ giải lao"
+          ]
+        },
+        {
+          "sentence": "疲 れたら、ここで 休（やす）んでください。",
+          "meaning_vi": "Nếu mệt thì hãy nghỉ ở đây.",
+          "vocabulary": [
+            "休（やす）む = nghỉ ngơi"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "休む",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "やすむ"
+                },
+                {
+                  "id": "b",
+                  "text": "きゅうむ"
+                },
+                {
+                  "id": "c",
+                  "text": "やむ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "休みます",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きゅうみます"
+                },
+                {
+                  "id": "b",
+                  "text": "やすみます"
+                },
+                {
+                  "id": "c",
+                  "text": "やみます"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "休める",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "やすめる"
+                },
+                {
+                  "id": "b",
+                  "text": "きゅうめる"
+                },
+                {
+                  "id": "c",
+                  "text": "やめる"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "休憩",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "やすけい"
+                },
+                {
+                  "id": "b",
+                  "text": "きゅうけい"
+                },
+                {
+                  "id": "c",
+                  "text": "きゅけい"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "休んで",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きゅうんで"
+                },
+                {
+                  "id": "b",
+                  "text": "やんで"
+                },
+                {
+                  "id": "c",
+                  "text": "やすんで"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日曜日 は 家 で 休（やす）みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "日曜日 は 家 で 休（きゅう）みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "日曜日 は 家 で 休（や）みます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 は 仕事 を 休（きゅう）みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 は 仕事 を 休（やす）みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 は 仕事 を 休（や）みます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "疲 れたので、少 し 体 を 休（や）めます。"
+                },
+                {
+                  "id": "B",
+                  "text": "疲 れたので、少 し 体 を 休（きゅう）めます。"
+                },
+                {
+                  "id": "C",
+                  "text": "疲 れたので、少 し 体 を 休（やす）めます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "昼 に 一時間 休（きゅう）憩 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "昼 に 一時間 休（やす）憩 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "昼 に 一時間 休（や）憩 します。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "疲 れたら、ここで 休（きゅう）んでください。"
+                },
+                {
+                  "id": "B",
+                  "text": "疲 れたら、ここで 休（やす）んでください。"
+                },
+                {
+                  "id": "C",
+                  "text": "疲 れたら、ここで 休（や）んでください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "明日 は 学校 を 休（やす）みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "明日 は 学校 を 休（きゅう）みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "明日 は 学校 を 休（や）みます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "少 し 休（や）んでから 仕事 をします。"
+                },
+                {
+                  "id": "B",
+                  "text": "少 し 休（きゅう）んでから 仕事 をします。"
+                },
+                {
+                  "id": "C",
+                  "text": "少 し 休（やす）んでから 仕事 をします。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "目 が 疲 れたので、少 し 休（やす）めます。"
+                },
+                {
+                  "id": "B",
+                  "text": "目 が 疲 れたので、少 し 休（きゅう）めます。"
+                },
+                {
+                  "id": "C",
+                  "text": "目 が 疲 れたので、少 し 休（や）めます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "授業 の 後 で 休（やす）憩 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "授業 の 後 で 休（きゅう）憩 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "授業 の 後 で 休（や）憩 します。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "疲 れたときは、ゆっくり 休（きゅう）んでください。"
+                },
+                {
+                  "id": "B",
+                  "text": "疲 れたときは、ゆっくり 休（や）んでください。"
+                },
+                {
+                  "id": "C",
+                  "text": "疲 れたときは、ゆっくり 休（やす）んでください。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "見",
+      "han_viet": "KIẾN",
+      "kun_reading": [
+        "み - る",
+        "み - せる"
+      ],
+      "on_reading": [
+        "ケン"
+      ],
+      "topic": "どうし",
+      "examples": [
+        {
+          "sentence": "毎晩 テレビを 見（み）ます。",
+          "meaning_vi": "Mỗi tối tôi xem TV.",
+          "vocabulary": [
+            "見（み）る = xem, nhìn"
+          ]
+        },
+        {
+          "sentence": "休 みの 日 に 映画 を 見（み）ます。",
+          "meaning_vi": "Vào ngày nghỉ tôi xem phim.",
+          "vocabulary": [
+            "見（み）る = xem"
+          ]
+        },
+        {
+          "sentence": "ここから 富士山 が 見（み）えます。",
+          "meaning_vi": "Từ đây có thể nhìn thấy núi Phú Sĩ.",
+          "vocabulary": [
+            "見（み）える = nhìn thấy, có thể thấy"
+          ]
+        },
+        {
+          "sentence": "先生 に 宿題 を 見（み）せます。",
+          "meaning_vi": "Tôi cho giáo viên xem bài tập về nhà.",
+          "vocabulary": [
+            "見（み）せる = cho xem"
+          ]
+        },
+        {
+          "sentence": "来週 工場 を 見（けん）学 します。",
+          "meaning_vi": "Tuần sau tôi sẽ đi tham quan nhà máy để học hỏi.",
+          "vocabulary": [
+            "見（けん）学 する = tham quan, kiến tập"
+          ]
+        }
+      ],
+      "exercises": []
+    },
+    {
+      "kanji": "聞",
+      "han_viet": "VĂN",
+      "kun_reading": [
+        "き・きく・きこえる"
+      ],
+      "on_reading": [
+        "ブン",
+        "モン"
+      ],
+      "topic": "どうし",
+      "examples": [
+        {
+          "sentence": "毎朝 音楽 を 聞（き）きます。",
+          "meaning_vi": "Mỗi sáng tôi nghe nhạc.",
+          "vocabulary": [
+            "聞（き）く = nghe"
+          ]
+        },
+        {
+          "sentence": "分 からないことを 先生 に 聞（き）きます。",
+          "meaning_vi": "Tôi hỏi giáo viên những điều mình không hiểu.",
+          "vocabulary": [
+            "聞（き）く = hỏi"
+          ]
+        },
+        {
+          "sentence": "先生 の 話 を よく 聞（き）いてください。",
+          "meaning_vi": "Hãy nghe kỹ lời của giáo viên.",
+          "vocabulary": [
+            "聞（き）く = nghe"
+          ]
+        },
+        {
+          "sentence": "外 から 鳥 の 声 が 聞（き）こえます。",
+          "meaning_vi": "Có thể nghe thấy tiếng chim từ bên ngoài.",
+          "vocabulary": [
+            "聞（き）こえる = nghe thấy"
+          ]
+        },
+        {
+          "sentence": "毎朝 新聞（ぶん）を 読 みます。",
+          "meaning_vi": "Mỗi sáng tôi đọc báo.",
+          "vocabulary": [
+            "新聞（ぶん）= báo"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "聞く",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きく"
+                },
+                {
+                  "id": "b",
+                  "text": "ぶんく"
+                },
+                {
+                  "id": "c",
+                  "text": "もんく"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "聞きます",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ぶんきます"
+                },
+                {
+                  "id": "b",
+                  "text": "ききます"
+                },
+                {
+                  "id": "c",
+                  "text": "もんきます"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "聞いて",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きいて"
+                },
+                {
+                  "id": "b",
+                  "text": "ぶんいて"
+                },
+                {
+                  "id": "c",
+                  "text": "もんいて"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "聞こえる",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ぶんこえる"
+                },
+                {
+                  "id": "b",
+                  "text": "もんこえる"
+                },
+                {
+                  "id": "c",
+                  "text": "きこえる"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "新聞",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しんもん"
+                },
+                {
+                  "id": "b",
+                  "text": "しんぶん"
+                },
+                {
+                  "id": "c",
+                  "text": "しんき"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎朝 音楽 を 聞（き）きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎朝 音楽 を 聞（ぶん）きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎朝 音楽 を 聞（もん）きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "分 からないことを 先生 に 聞（ぶん）きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "分 からないことを 先生 に 聞（き）きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "分 からないことを 先生 に 聞（もん）きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 の 話 を よく 聞（もん）いてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 の 話 を よく 聞（ぶん）いてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 の 話 を よく 聞（き）いてください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "外 から 鳥 の 声 が 聞（き）こえます。"
+                },
+                {
+                  "id": "B",
+                  "text": "外 から 鳥 の 声 が 聞（ぶん）こえます。"
+                },
+                {
+                  "id": "C",
+                  "text": "外 から 鳥 の 声 が 聞（もん）こえます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎朝 新聞（しんもん）を 読 みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎朝 新聞（しんぶん）を 読 みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎朝 新聞（しんき）を 読 みます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "母 に 今日 の 予定 を 聞（もん）きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "母 に 今日 の 予定 を 聞（き）きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "母 に 今日 の 予定 を 聞（ぶん）きました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎晩 日本語 の 音楽 を 聞（き）いています。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎晩 日本語 の 音楽 を 聞（もん）いています。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎晩 日本語 の 音楽 を 聞（ぶん）いています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "隣 の 部屋 から 音 が 聞（ぶん）こえます。"
+                },
+                {
+                  "id": "B",
+                  "text": "隣 の 部屋 から 音 が 聞（もん）こえます。"
+                },
+                {
+                  "id": "C",
+                  "text": "隣 の 部屋 から 音 が 聞（き）こえます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "名前 が 分 からないので、友達 に 聞（ぶん）きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "名前 が 分 からないので、友達 に 聞（き）きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "名前 が 分 からないので、友達 に 聞（もん）きました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父 は 新聞（しんき）を 読 みながら コーヒーを 飲 みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "父 は 新聞（しんもん）を 読 みながら コーヒーを 飲 みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "父 は 新聞（しんぶん）を 読 みながら コーヒーを 飲 みます。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "行",
+      "han_viet": "HÀNH / HẠNH",
+      "kun_reading": [
+        "い - く",
+        "ゆ - く",
+        "おこな -う"
+      ],
+      "on_reading": [
+        "コウ",
+        "ギョウ"
+      ],
+      "topic": "どうし",
+      "examples": [
+        {
+          "sentence": "毎朝 学校 へ 行（い）きます。",
+          "meaning_vi": "Mỗi sáng tôi đi đến trường.",
+          "vocabulary": [
+            "行（い）く = đi"
+          ]
+        },
+        {
+          "sentence": "日曜日 に 家族 と 公園 へ 行（い）きました。",
+          "meaning_vi": "Chủ nhật tôi đã đi công viên cùng gia đình.",
+          "vocabulary": [
+            "行（い）く = đi"
+          ]
+        },
+        {
+          "sentence": "明日 学校 で 試験 を 行（おこな）います。",
+          "meaning_vi": "Ngày mai trường sẽ tổ chức kỳ thi.",
+          "vocabulary": [
+            "行（おこな）う = tiến hành, tổ chức, thực hiện"
+          ]
+        },
+        {
+          "sentence": "来月 家族 と 旅行（こう）します。",
+          "meaning_vi": "Tháng sau tôi sẽ đi du lịch cùng gia đình.",
+          "vocabulary": [
+            "旅行（りょこう）する = đi du lịch"
+          ]
+        },
+        {
+          "sentence": "毎朝 銀行（銀行）へ 行 って、お金 を 入 れます。",
+          "meaning_vi": "Mỗi sáng tôi đến ngân hàng và gửi tiền vào.",
+          "vocabulary": [
+            "銀行（ぎんこう）= ngân hàng"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "行く",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いく"
+                },
+                {
+                  "id": "b",
+                  "text": "こうく"
+                },
+                {
+                  "id": "c",
+                  "text": "おこなく"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "行きます",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こうきます"
+                },
+                {
+                  "id": "b",
+                  "text": "いきます"
+                },
+                {
+                  "id": "c",
+                  "text": "おこなきます"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "行って",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いって"
+                },
+                {
+                  "id": "b",
+                  "text": "こうって"
+                },
+                {
+                  "id": "c",
+                  "text": "おこなって"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "行う",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いう"
+                },
+                {
+                  "id": "b",
+                  "text": "こうう"
+                },
+                {
+                  "id": "c",
+                  "text": "おこなう"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "旅行",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "りょぎょう"
+                },
+                {
+                  "id": "b",
+                  "text": "りょこう"
+                },
+                {
+                  "id": "c",
+                  "text": "りょい"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎朝 学校 へ 行（い）きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎朝 学校 へ 行（こう）きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎朝 学校 へ 行（おこな）きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日曜日 に 家族 と 公園 へ 行（こう）きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "日曜日 に 家族 と 公園 へ 行（い）きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "日曜日 に 家族 と 公園 へ 行（おこな）きました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "明日 学校 で 試験 を 行（い）います。"
+                },
+                {
+                  "id": "B",
+                  "text": "明日 学校 で 試験 を 行（こう）います。"
+                },
+                {
+                  "id": "C",
+                  "text": "明日 学校 で 試験 を 行（おこな）います。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来月 家族 と 旅行（りょこう）します。"
+                },
+                {
+                  "id": "B",
+                  "text": "来月 家族 と 旅行（りょぎょう）します。"
+                },
+                {
+                  "id": "C",
+                  "text": "来月 家族 と 旅行（りょい）します。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "明日 友達 と 東京 へ 行（こう）きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "明日 友達 と 東京 へ 行（い）きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "明日 友達 と 東京 へ 行（おこな）きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 まで 歩 いて 行（い）きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 まで 歩 いて 行（こう）きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 まで 歩 いて 行（おこな）きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 で 入学式 を 行（こう）います。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 で 入学式 を 行（い）います。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 で 入学式 を 行（おこな）います。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "夏休 みに 日本 へ 旅行（りょぎょう）しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "夏休 みに 日本 へ 旅行（りょこう）しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "夏休 みに 日本 へ 旅行（りょい）しました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 自転車 で 会社 へ 行（おこな）きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 自転車 で 会社 へ 行（こう）きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 自転車 で 会社 へ 行（い）きます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来週 学校 で イベントを 行（おこな）います。"
+                },
+                {
+                  "id": "B",
+                  "text": "来週 学校 で イベントを 行（こう）います。"
+                },
+                {
+                  "id": "C",
+                  "text": "来週 学校 で イベントを 行（い）います。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "来",
+      "han_viet": "LAI",
+      "kun_reading": [
+        "く - る",
+        "き- ます",
+        "こ - ない"
+      ],
+      "on_reading": [
+        "ライ"
+      ],
+      "topic": "どうし",
+      "examples": [
+        {
+          "sentence": "毎朝 先生 が 学校 に 来（き）ます。",
+          "meaning_vi": "Mỗi sáng giáo viên đến trường.",
+          "vocabulary": [
+            "来（く）る = đến"
+          ]
+        },
+        {
+          "sentence": "昨日 友達 が 私 の 家 に 来（き）ました。",
+          "meaning_vi": "Hôm qua bạn tôi đã đến nhà.",
+          "vocabulary": [
+            "来（く）る = đến"
+          ]
+        },
+        {
+          "sentence": "明日 ここに 来（き）てください。",
+          "meaning_vi": "Ngày mai hãy đến đây.",
+          "vocabulary": [
+            "来（く）る = đến"
+          ]
+        },
+        {
+          "sentence": "明日 は 学校 に 来（こ）ないでください。",
+          "meaning_vi": "Ngày mai xin đừng đến trường.",
+          "vocabulary": [
+            "来（く）る = đến"
+          ]
+        },
+        {
+          "sentence": "来（らい）週 また ここに 来（き）ます。",
+          "meaning_vi": "Tuần sau tôi sẽ lại đến đây.",
+          "vocabulary": [
+            "来（らい）週 = tuần sau",
+            "来（く）る = đến"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "来る",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "くる"
+                },
+                {
+                  "id": "b",
+                  "text": "きる"
+                },
+                {
+                  "id": "c",
+                  "text": "こる"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "来ます",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "くます"
+                },
+                {
+                  "id": "b",
+                  "text": "きます"
+                },
+                {
+                  "id": "c",
+                  "text": "こます"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "来て",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きて"
+                },
+                {
+                  "id": "b",
+                  "text": "くて"
+                },
+                {
+                  "id": "c",
+                  "text": "こて"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "来ない",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きない"
+                },
+                {
+                  "id": "b",
+                  "text": "くない"
+                },
+                {
+                  "id": "c",
+                  "text": "こない"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "来週",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きしゅう"
+                },
+                {
+                  "id": "b",
+                  "text": "らいしゅう"
+                },
+                {
+                  "id": "c",
+                  "text": "こしゅう"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎朝 先生 が 学校 に 来（き）ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎朝 先生 が 学校 に 来（く）ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎朝 先生 が 学校 に 来（こ）ます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "昨日 友達 が 私 の 家 に 来（く）ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "昨日 友達 が 私 の 家 に 来（こ）ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "昨日 友達 が 私 の 家 に 来（き）ました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "明日 ここに 来（こ）てください。"
+                },
+                {
+                  "id": "B",
+                  "text": "明日 ここに 来（き）てください。"
+                },
+                {
+                  "id": "C",
+                  "text": "明日 ここに 来（く）てください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "明日 は 学校 に 来（こ）ないでください。"
+                },
+                {
+                  "id": "B",
+                  "text": "明日 は 学校 に 来（き）ないでください。"
+                },
+                {
+                  "id": "C",
+                  "text": "明日 は 学校 に 来（く）ないでください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来（き）週 また ここに 来（き）ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "来（こ）週 また ここに 来（き）ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "来（らい）週 また ここに 来（き）ます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "友達 が 七時 に 来（き）ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "友達 が 七時 に 来（こ）ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "友達 が 七時 に 来（く）ます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "時間 が あったら、家 に 来（く）てください。"
+                },
+                {
+                  "id": "B",
+                  "text": "時間 が あったら、家 に 来（き）てください。"
+                },
+                {
+                  "id": "C",
+                  "text": "時間 が あったら、家 に 来（こ）てください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 は 先生 が 来（き）ないです。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 は 先生 が 来（く）ないです。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 は 先生 が 来（こ）ないです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来（らい）月 兄 が 日本 に 来（き）ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "来（き）月 兄 が 日本 に 来（く）ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "来（こ）月 兄 が 日本 に 来（こ）ます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "また 明日 来（こ）てください。"
+                },
+                {
+                  "id": "B",
+                  "text": "また 明日 来（き）てください。"
+                },
+                {
+                  "id": "C",
+                  "text": "また 明日 来（く）てください。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "帰",
+      "han_viet": "QUY",
+      "kun_reading": [
+        "かえ - る"
+      ],
+      "on_reading": [
+        "キ"
+      ],
+      "topic": "どうし",
+      "examples": [
+        {
+          "sentence": "毎日 六時 に 家 に 帰（かえ）ります。",
+          "meaning_vi": "Mỗi ngày tôi về nhà lúc 6 giờ.",
+          "vocabulary": [
+            "帰（かえ）る = về, trở về"
+          ]
+        },
+        {
+          "sentence": "仕事 が 終 わったら、すぐ 家 に 帰（かえ）ります。",
+          "meaning_vi": "Sau khi công việc kết thúc, tôi sẽ về nhà ngay.",
+          "vocabulary": [
+            "帰（かえ）る = về, trở về"
+          ]
+        },
+        {
+          "sentence": "今日 は 早 く 帰（かえ）ってください。",
+          "meaning_vi": "Hôm nay hãy về sớm.",
+          "vocabulary": [
+            "帰（かえ）る = về, trở về"
+          ]
+        },
+        {
+          "sentence": "昨日 夜 十時 に 家 に 帰（かえ）りました。",
+          "meaning_vi": "Hôm qua tôi đã về nhà lúc 10 giờ tối.",
+          "vocabulary": [
+            "帰（かえ）る = về, trở về"
+          ]
+        },
+        {
+          "sentence": "来月 ベトナムへ 帰国（きこく）します。",
+          "meaning_vi": "Tháng sau tôi sẽ về Việt Nam.",
+          "vocabulary": [
+            "帰国（きこく）する = về nước, hồi hương"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "帰る",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かえる"
+                },
+                {
+                  "id": "b",
+                  "text": "きる"
+                },
+                {
+                  "id": "c",
+                  "text": "かいる"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "帰ります",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きります"
+                },
+                {
+                  "id": "b",
+                  "text": "かえります"
+                },
+                {
+                  "id": "c",
+                  "text": "かります"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "帰って",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かえて"
+                },
+                {
+                  "id": "b",
+                  "text": "きって"
+                },
+                {
+                  "id": "c",
+                  "text": "かえって"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "帰りました",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かえりました"
+                },
+                {
+                  "id": "b",
+                  "text": "きりました"
+                },
+                {
+                  "id": "c",
+                  "text": "かりました"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "帰国",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かえこく"
+                },
+                {
+                  "id": "b",
+                  "text": "きこく"
+                },
+                {
+                  "id": "c",
+                  "text": "きくに"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 六時 に 家 に 帰（かえ）ります。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 六時 に 家 に 帰（き）ります。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 六時 に 家 に 帰（か）ります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "仕事 が 終 わったら、すぐ 家 に 帰（き）ります。"
+                },
+                {
+                  "id": "B",
+                  "text": "仕事 が 終 わったら、すぐ 家 に 帰（かえ）ります。"
+                },
+                {
+                  "id": "C",
+                  "text": "仕事 が 終 わったら、すぐ 家 に 帰（か）ります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 は 早 く 帰（かえ）ってください。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 は 早 く 帰（き）ってください。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 は 早 く 帰（か）ってください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "昨日 夜 十時 に 家 に 帰（き）りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "昨日 夜 十時 に 家 に 帰（か）りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "昨日 夜 十時 に 家 に 帰（かえ）りました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来月 ベトナムへ 帰国（かえこく）します。"
+                },
+                {
+                  "id": "B",
+                  "text": "来月 ベトナムへ 帰国（きこく）します。"
+                },
+                {
+                  "id": "C",
+                  "text": "来月 ベトナムへ 帰国（きくに）します。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "授業 の 後 で 家 に 帰（かえ）ります。"
+                },
+                {
+                  "id": "B",
+                  "text": "授業 の 後 で 家 に 帰（き）ります。"
+                },
+                {
+                  "id": "C",
+                  "text": "授業 の 後 で 家 に 帰（か）ります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 は 疲 れたので、早 く 帰（き）ります。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 は 疲 れたので、早 く 帰（かえ）ります。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 は 疲 れたので、早 く 帰（か）ります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "旅行 の 後、昨日 日本 に 帰国（きこく）しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "旅行 の 後、昨日 日本 に 帰国（かえこく）しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "旅行 の 後、昨日 日本 に 帰国（きくに）しました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "友達 と 一緒 に 家 に 帰（き）りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "友達 と 一緒 に 家 に 帰（か）りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "友達 と 一緒 に 家 に 帰（かえ）りました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "もう 遅 いので、家 に 帰（き）りましょう。"
+                },
+                {
+                  "id": "B",
+                  "text": "もう 遅 いので、家 に 帰（かえ）りましょう。"
+                },
+                {
+                  "id": "C",
+                  "text": "もう 遅 いので、家 に 帰（か）りましょう。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "言",
+      "han_viet": "NGÔN",
+      "kun_reading": [
+        "い -う",
+        "こと"
+      ],
+      "on_reading": [
+        "ゲン",
+        "ゴン"
+      ],
+      "topic": "どうし",
+      "examples": [
+        {
+          "sentence": "先生 に「ありがとう」と 言（い）います。",
+          "meaning_vi": "Tôi nói “cảm ơn” với giáo viên.",
+          "vocabulary": [
+            "言（い）う = nói"
+          ]
+        },
+        {
+          "sentence": "もう 一度 言（い）ってください。",
+          "meaning_vi": "Xin hãy nói lại một lần nữa.",
+          "vocabulary": [
+            "言（い）う = nói"
+          ]
+        },
+        {
+          "sentence": "この 言葉（ことば）は どういう 意味 ですか。",
+          "meaning_vi": "Từ này có nghĩa là gì?",
+          "vocabulary": [
+            "言葉（ことば）= từ, lời nói"
+          ]
+        },
+        {
+          "sentence": "世界 には いろいろな 言語（げんご）が あります。",
+          "meaning_vi": "Trên thế giới có nhiều ngôn ngữ khác nhau.",
+          "vocabulary": [
+            "言語（げんご）= ngôn ngữ"
+          ]
+        },
+        {
+          "sentence": "先生 に 伝言（でんごん）を お願 いします。",
+          "meaning_vi": "Tôi muốn nhờ để lại lời nhắn cho giáo viên.",
+          "vocabulary": [
+            "伝言（でんごん）= lời nhắn, lời nhắn lại"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "言う",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いう"
+                },
+                {
+                  "id": "b",
+                  "text": "こと"
+                },
+                {
+                  "id": "c",
+                  "text": "げん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "言って",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いって"
+                },
+                {
+                  "id": "b",
+                  "text": "ことって"
+                },
+                {
+                  "id": "c",
+                  "text": "ごんって"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 3,
+              "question": "言葉",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "げんば"
+                },
+                {
+                  "id": "b",
+                  "text": "ことば"
+                },
+                {
+                  "id": "c",
+                  "text": "ごんば"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "言語",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "げんご"
+                },
+                {
+                  "id": "b",
+                  "text": "ごんご"
+                },
+                {
+                  "id": "c",
+                  "text": "ことご"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "伝言",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "でんげん"
+                },
+                {
+                  "id": "b",
+                  "text": "でんこと"
+                },
+                {
+                  "id": "c",
+                  "text": "でんごん"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 に「ありがとう」と 言（い）います。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 に「ありがとう」と 言（こと）います。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 に「ありがとう」と 言（ごん）います。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "もう 一度 言（げん）ってください。"
+                },
+                {
+                  "id": "B",
+                  "text": "もう 一度 言（い）ってください。"
+                },
+                {
+                  "id": "C",
+                  "text": "もう 一度 言（こと）ってください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 言葉（げんば）は どういう 意味 ですか。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 言葉（ごんば）は どういう 意味 ですか。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 言葉（ことば）は どういう 意味 ですか。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "世界 には いろいろな 言語（げんご）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "世界 には いろいろな 言語（ごんご）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "世界 には いろいろな 言語（ことご）が あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 に 伝言（でんげん）を お願 いします。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 に 伝言（でんごん）を お願 いします。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 に 伝言（でんこと）を お願 いします。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "名前 を ゆっくり 言（こと）ってください。"
+                },
+                {
+                  "id": "B",
+                  "text": "名前 を ゆっくり 言（ごん）ってください。"
+                },
+                {
+                  "id": "C",
+                  "text": "名前 を ゆっくり 言（い）ってください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 言葉（ことば）の 意味 を 教 えてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 言葉（げんば）の 意味 を 教 えてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 言葉（ごんば）の 意味 を 教 えてください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本語 は 日本 の 言語（ごんご）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本語 は 日本 の 言語（げんご）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本語 は 日本 の 言語（ことご）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "母 に「遅 くなります」と 言（げん）いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "母 に「遅 くなります」と 言（こと）いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "母 に「遅 くなります」と 言（い）いました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "友達 から 伝言（でんごん）が ありました。"
+                },
+                {
+                  "id": "B",
+                  "text": "友達 から 伝言（でんげん）が ありました。"
+                },
+                {
+                  "id": "C",
+                  "text": "友達 から 伝言（でんこと）が ありました。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "書",
+      "han_viet": "THƯ",
+      "kun_reading": [
+        "か - く"
+      ],
+      "on_reading": [
+        "ショ"
+      ],
+      "topic": "どうし",
+      "examples": [
+        {
+          "sentence": "毎日 日記 を 書（か）きます。",
+          "meaning_vi": "Mỗi ngày tôi viết nhật ký.",
+          "vocabulary": [
+            "書（か）く = viết"
+          ]
+        },
+        {
+          "sentence": "ここに 名前 を 書（か）いてください。",
+          "meaning_vi": "Hãy viết tên vào đây.",
+          "vocabulary": [
+            "書（か）く = viết"
+          ]
+        },
+        {
+          "sentence": "昨日 友達 に 手紙 を 書（か）きました。",
+          "meaning_vi": "Hôm qua tôi đã viết thư cho bạn.",
+          "vocabulary": [
+            "書（か）く = viết"
+          ]
+        },
+        {
+          "sentence": "図書館（としょかん）で 本 を 読 みます。",
+          "meaning_vi": "Tôi đọc sách ở thư viện.",
+          "vocabulary": [
+            "図書館（としょかん）= thư viện"
+          ]
+        },
+        {
+          "sentence": "分 からない 言葉 は 辞書（じしょ）で 調 べます。",
+          "meaning_vi": "Những từ không hiểu thì tôi tra bằng từ điển.",
+          "vocabulary": [
+            "辞書（じしょ）= từ điển"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "書く",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かく"
+                },
+                {
+                  "id": "b",
+                  "text": "しょく"
+                },
+                {
+                  "id": "c",
+                  "text": "かき"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "書きます",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しょきます"
+                },
+                {
+                  "id": "b",
+                  "text": "かきます"
+                },
+                {
+                  "id": "c",
+                  "text": "かくます"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "書いて",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かいて"
+                },
+                {
+                  "id": "b",
+                  "text": "かって"
+                },
+                {
+                  "id": "c",
+                  "text": "しょいて"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "図書館",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ずしょかん"
+                },
+                {
+                  "id": "b",
+                  "text": "としょうかん"
+                },
+                {
+                  "id": "c",
+                  "text": "としょかん"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "辞書",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じしょ"
+                },
+                {
+                  "id": "b",
+                  "text": "じかき"
+                },
+                {
+                  "id": "c",
+                  "text": "じしょう"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 日記 を 書（しょ）きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 日記 を 書（か）きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 日記 を 書（かく）きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ここに 名前 を 書（か）いてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "ここに 名前 を 書（しょ）いてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "ここに 名前 を 書（かく）いてください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "昨日 友達 に 手紙 を 書（しょ）きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "昨日 友達 に 手紙 を 書（かく）きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "昨日 友達 に 手紙 を 書（か）きました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "図書館（ずしょかん）で 本 を 読 みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "図書館（としょかん）で 本 を 読 みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "図書館（としょうかん）で 本 を 読 みます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "分 からない 言葉 は 辞書（じしょ）で 調 べます。"
+                },
+                {
+                  "id": "B",
+                  "text": "分 からない 言葉 は 辞書（じしょう）で 調 べます。"
+                },
+                {
+                  "id": "C",
+                  "text": "分 からない 言葉 は 辞書（じかき）で 調 べます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ノートに 住所 を 書（しょ）きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "ノートに 住所 を 書（か）きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "ノートに 住所 を 書（かく）きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "黒板 に 漢字 を 書（か）いてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "黒板 に 漢字 を 書（しょ）いてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "黒板 に 漢字 を 書（かく）いてください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "放課後 図書館（としょうかん）へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "放課後 図書館（ずしょかん）へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "放課後 図書館（としょかん）へ 行 きます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 漢字 は 辞書（じしょう）で 調 べます。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 漢字 は 辞書（じしょ）で 調 べます。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 漢字 は 辞書（じかき）で 調 べます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 が 黒板 に 名前 を 書（かく）きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 が 黒板 に 名前 を 書（しょ）きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 が 黒板 に 名前 を 書（か）きました。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "読",
+      "han_viet": "ĐỘC",
+      "kun_reading": [
+        "よ - む"
+      ],
+      "on_reading": [
+        "ドク"
+      ],
+      "topic": "どうし",
+      "examples": [
+        {
+          "sentence": "毎晩 本 を 読（よ）みます。",
+          "meaning_vi": "Mỗi tối tôi đọc sách.",
+          "vocabulary": [
+            "読（よ）む = đọc"
+          ]
+        },
+        {
+          "sentence": "毎朝 新聞 を 読（よ）みます。",
+          "meaning_vi": "Mỗi sáng tôi đọc báo.",
+          "vocabulary": [
+            "読（よ）む = đọc"
+          ]
+        },
+        {
+          "sentence": "この 本 を 読（よ）んでください。",
+          "meaning_vi": "Hãy đọc quyển sách này.",
+          "vocabulary": [
+            "読（よ）む = đọc"
+          ]
+        },
+        {
+          "sentence": "昨日 図書館 で 小説 を 読（よ）みました。",
+          "meaning_vi": "Hôm qua tôi đã đọc tiểu thuyết ở thư viện.",
+          "vocabulary": [
+            "読（よ）む = đọc"
+          ]
+        },
+        {
+          "sentence": "私 の 趣味 は 読書（どくしょ）です。",
+          "meaning_vi": "Sở thích của tôi là đọc sách.",
+          "vocabulary": [
+            "読書（どくしょ）= đọc sách, việc đọc sách"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "読む",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "よむ"
+                },
+                {
+                  "id": "b",
+                  "text": "どくむ"
+                },
+                {
+                  "id": "c",
+                  "text": "よみ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "読みます",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "よみます"
+                },
+                {
+                  "id": "b",
+                  "text": "どくみます"
+                },
+                {
+                  "id": "c",
+                  "text": "よむます"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 3,
+              "question": "読んで",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "よって"
+                },
+                {
+                  "id": "b",
+                  "text": "よんで"
+                },
+                {
+                  "id": "c",
+                  "text": "どんで"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "読みました",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "どくみました"
+                },
+                {
+                  "id": "b",
+                  "text": "よみました"
+                },
+                {
+                  "id": "c",
+                  "text": "よむました"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "読書",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "よしょ"
+                },
+                {
+                  "id": "b",
+                  "text": "とうしょ"
+                },
+                {
+                  "id": "c",
+                  "text": "どくしょ"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎晩 寝 る 前 に 漫画 を 読（よ）みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎晩 寝 る 前 に 漫画 を 読（どく）みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎晩 寝 る 前 に 漫画 を 読（とう）みます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "朝 電車 の 中 で 新聞 を 読（どく）みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "朝 電車 の 中 で 新聞 を 読（よ）みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "朝 電車 の 中 で 新聞 を 読（とう）みます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 からの メールを 読（とう）んでください。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 からの メールを 読（どく）んでください。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 からの メールを 読（よ）んでください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "図書館 で 日本 の 雑誌 を 読（よ）みました。"
+                },
+                {
+                  "id": "B",
+                  "text": "図書館 で 日本 の 雑誌 を 読（どく）みました。"
+                },
+                {
+                  "id": "C",
+                  "text": "図書館 で 日本 の 雑誌 を 読（とう）みました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 の 趣味 は 読書（よしょ）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 の 趣味 は 読書（どくしょ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 の 趣味 は 読書（とうしょ）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 手紙 を ゆっくり 読（どく）んでください。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 手紙 を ゆっくり 読（よ）んでください。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 手紙 を ゆっくり 読（とう）んでください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "電車 で 小説 を 読（よ）みました。"
+                },
+                {
+                  "id": "B",
+                  "text": "電車 で 小説 を 読（とう）みました。"
+                },
+                {
+                  "id": "C",
+                  "text": "電車 で 小説 を 読（どく）みました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 日本語 の ニュースを 読（どく）みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 日本語 の ニュースを 読（とう）みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 日本語 の ニュースを 読（よ）みます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "休 みの 日 は 読書（とうしょ）をします。"
+                },
+                {
+                  "id": "B",
+                  "text": "休 みの 日 は 読書（どくしょ）をします。"
+                },
+                {
+                  "id": "C",
+                  "text": "休 みの 日 は 読書（よしょ）をします。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 漢字 を 読（よ）んでください。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 漢字 を 読（どく）んでください。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 漢字 を 読（とう）んでください。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "話",
+      "han_viet": "THOẠI",
+      "kun_reading": [
+        "はな - す",
+        "はなし"
+      ],
+      "on_reading": [
+        "ワ"
+      ],
+      "topic": "どうし",
+      "examples": [
+        {
+          "sentence": "毎日 友達 と 日本語 で 話（はな）します。",
+          "meaning_vi": "Mỗi ngày tôi nói chuyện với bạn bằng tiếng Nhật.",
+          "vocabulary": [
+            "話（はな）す = nói, nói chuyện"
+          ]
+        },
+        {
+          "sentence": "先生 は ゆっくり 話（はな）してくださいました。",
+          "meaning_vi": "Giáo viên đã nói chậm cho chúng tôi.",
+          "vocabulary": [
+            "話（はな）す = nói"
+          ]
+        },
+        {
+          "sentence": "先生 の 話（はなし）は とても 面白 いです。",
+          "meaning_vi": "Câu chuyện của giáo viên rất thú vị.",
+          "vocabulary": [
+            "話（はなし）= câu chuyện, lời nói"
+          ]
+        },
+        {
+          "sentence": "毎晩 家族 に 電話（でんわ）します。",
+          "meaning_vi": "Mỗi tối tôi gọi điện cho gia đình.",
+          "vocabulary": [
+            "電話（でんわ）する = gọi điện thoại"
+          ]
+        },
+        {
+          "sentence": "日本語 の 会話（かいわ）を 練習 します。",
+          "meaning_vi": "Tôi luyện tập hội thoại tiếng Nhật.",
+          "vocabulary": [
+            "会話（かいわ）= hội thoại"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "話す",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はなす"
+                },
+                {
+                  "id": "b",
+                  "text": "はなし"
+                },
+                {
+                  "id": "c",
+                  "text": "わす"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "話します",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "わします"
+                },
+                {
+                  "id": "b",
+                  "text": "はなします"
+                },
+                {
+                  "id": "c",
+                  "text": "はなしします"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "話",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はなし"
+                },
+                {
+                  "id": "b",
+                  "text": "はな"
+                },
+                {
+                  "id": "c",
+                  "text": "わ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "電話",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "でんはな"
+                },
+                {
+                  "id": "b",
+                  "text": "でんわ"
+                },
+                {
+                  "id": "c",
+                  "text": "でんば"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "会話",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かいはなし"
+                },
+                {
+                  "id": "b",
+                  "text": "かいば"
+                },
+                {
+                  "id": "c",
+                  "text": "かいわ"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 友達 と 日本語 で 話（はな）します。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 友達 と 日本語 で 話（はなし）します。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 友達 と 日本語 で 話（わ）します。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 と ゆっくり 話（わ）しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 と ゆっくり 話（はな）しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 と ゆっくり 話（はなし）しました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 の 話（はなし）は とても 面白 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 の 話（はな）は とても 面白 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 の 話（わ）は とても 面白 いです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎晩 家族 に 電話（でんはな）します。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎晩 家族 に 電話（でんば）します。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎晩 家族 に 電話（でんわ）します。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本語 の 会話（かいわ）を 練習 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本語 の 会話（かいはな）を 練習 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本語 の 会話（かいはなし）を 練習 します。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "友達 と 映画 について 話（はなし）します。"
+                },
+                {
+                  "id": "B",
+                  "text": "友達 と 映画 について 話（はな）します。"
+                },
+                {
+                  "id": "C",
+                  "text": "友達 と 映画 について 話（わ）します。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "面白 い 話（はなし）を 聞 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "面白 い 話（はな）を 聞 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "面白 い 話（わ）を 聞 きました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "昨日 母 と 電話（でんば）で 話 しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "昨日 母 と 電話（でんわ）で 話 しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "昨日 母 と 電話（でんはな）で 話 しました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "教室 で 日本語 の 会話（かいはなし）を 練習 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "教室 で 日本語 の 会話（かいはな）を 練習 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "教室 で 日本語 の 会話（かいわ）を 練習 します。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "大 きな 声 で 話（わ）してください。"
+                },
+                {
+                  "id": "B",
+                  "text": "大 きな 声 で 話（はなし）してください。"
+                },
+                {
+                  "id": "C",
+                  "text": "大 きな 声 で 話（はな）してください。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "食",
+      "han_viet": "THỰC",
+      "kun_reading": [
+        "たべ - る",
+        "く- う"
+      ],
+      "on_reading": [
+        "ショク"
+      ],
+      "topic": "どうし",
+      "examples": [
+        {
+          "sentence": "毎朝 パンを 食（た）べます。",
+          "meaning_vi": "Mỗi sáng tôi ăn bánh mì.",
+          "vocabulary": [
+            "食（た）べる = ăn"
+          ]
+        },
+        {
+          "sentence": "おなかが すいたので、何 か 食（た）べたいです。",
+          "meaning_vi": "Vì đói nên tôi muốn ăn gì đó.",
+          "vocabulary": [
+            "食（た）べる = ăn"
+          ]
+        },
+        {
+          "sentence": "毎日 家族 と 食事（しょくじ）をします。",
+          "meaning_vi": "Mỗi ngày tôi dùng bữa cùng gia đình.",
+          "vocabulary": [
+            "食事（しょくじ）= bữa ăn, việc ăn uống"
+          ]
+        },
+        {
+          "sentence": "昼 は 学校 の 食堂（しょくどう）で 食（た）べます。",
+          "meaning_vi": "Buổi trưa tôi ăn ở nhà ăn của trường.",
+          "vocabulary": [
+            "食堂（しょくどう）= nhà ăn, căng tin",
+            "食（た）べる = ăn"
+          ]
+        },
+        {
+          "sentence": "兄 は「たくさん 食（く）うぞ」と 言 いました。",
+          "meaning_vi": "Anh trai tôi nói: “Tôi sẽ ăn thật nhiều đấy.”",
+          "vocabulary": [
+            "食（く）う = ăn (cách nói thân mật, thường dùng bởi nam giới)"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "食べる",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たべる"
+                },
+                {
+                  "id": "b",
+                  "text": "くべる"
+                },
+                {
+                  "id": "c",
+                  "text": "しょくべる"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "食べます",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "くべます"
+                },
+                {
+                  "id": "b",
+                  "text": "たべます"
+                },
+                {
+                  "id": "c",
+                  "text": "しょくべます"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "食う",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たう"
+                },
+                {
+                  "id": "b",
+                  "text": "しょう"
+                },
+                {
+                  "id": "c",
+                  "text": "くう"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "食事",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しょくじ"
+                },
+                {
+                  "id": "b",
+                  "text": "たじ"
+                },
+                {
+                  "id": "c",
+                  "text": "くじ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "食堂",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たどう"
+                },
+                {
+                  "id": "b",
+                  "text": "しょくどう"
+                },
+                {
+                  "id": "c",
+                  "text": "くどう"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎朝 パンを 食（く）べます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎朝 パンを 食（た）べます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎朝 パンを 食（しょく）べます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "おなかが すいたので、何 か 食（た）べたいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "おなかが すいたので、何 か 食（く）べたいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "おなかが すいたので、何 か 食（しょく）べたいです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 家族 と 食事（たじ）をします。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 家族 と 食事（くじ）をします。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 家族 と 食事（しょくじ）をします。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "昼 は 学校 の 食堂（しょくどう）で 食（た）べます。"
+                },
+                {
+                  "id": "B",
+                  "text": "昼 は 学校 の 食堂（たどう）で 食（く）べます。"
+                },
+                {
+                  "id": "C",
+                  "text": "昼 は 学校 の 食堂（くどう）で 食（しょく）べます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "兄 は「たくさん 食（た）うぞ」と 言 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "兄 は「たくさん 食（く）うぞ」と 言 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "兄 は「たくさん 食（しょく）うぞ」と 言 いました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 は 家 で 魚 を 食（しょく）べます。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 は 家 で 魚 を 食（く）べます。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 は 家 で 魚 を 食（た）べます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "十二時 に 食事（しょくじ）をします。"
+                },
+                {
+                  "id": "B",
+                  "text": "十二時 に 食事（たじ）をします。"
+                },
+                {
+                  "id": "C",
+                  "text": "十二時 に 食事（くじ）をします。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学生 は 食堂（たどう）で 昼 ご飯 を 食 べます。"
+                },
+                {
+                  "id": "B",
+                  "text": "学生 は 食堂（しょくどう）で 昼 ご飯 を 食 べます。"
+                },
+                {
+                  "id": "C",
+                  "text": "学生 は 食堂（くどう）で 昼 ご飯 を 食 べます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "野菜 も たくさん 食（た）べてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "野菜 も たくさん 食（く）べてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "野菜 も たくさん 食（しょく）べてください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "弟 は「もう 食（しょく）った」と 言 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "弟 は「もう 食（た）った」と 言 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "弟 は「もう 食（く）った」と 言 いました。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "飲",
+      "han_viet": "ẨM",
+      "kun_reading": [
+        "の - む"
+      ],
+      "on_reading": [
+        "イン"
+      ],
+      "topic": "どうし",
+      "examples": [
+        {
+          "sentence": "毎朝 コーヒーを 飲（の）みます。",
+          "meaning_vi": "Mỗi sáng tôi uống cà phê.",
+          "vocabulary": [
+            "飲（の）む = uống"
+          ]
+        },
+        {
+          "sentence": "暑 いので、水 を 飲（の）んでください。",
+          "meaning_vi": "Vì trời nóng nên hãy uống nước.",
+          "vocabulary": [
+            "飲（の）む = uống"
+          ]
+        },
+        {
+          "sentence": "昨日 友達 と ジュースを 飲（の）みました。",
+          "meaning_vi": "Hôm qua tôi đã uống nước trái cây cùng bạn.",
+          "vocabulary": [
+            "飲（の）む = uống"
+          ]
+        },
+        {
+          "sentence": "この 店 では 飲料（いんりょう）を 売 っています。",
+          "meaning_vi": "Cửa hàng này bán đồ uống.",
+          "vocabulary": [
+            "飲料（いんりょう）= đồ uống"
+          ]
+        },
+        {
+          "sentence": "この 店 では 飲食（いんしょく）が できます。",
+          "meaning_vi": "Ở cửa hàng này có thể ăn uống.",
+          "vocabulary": [
+            "飲食（いんしょく）= ăn uống"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "飲む",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "のむ"
+                },
+                {
+                  "id": "b",
+                  "text": "いんむ"
+                },
+                {
+                  "id": "c",
+                  "text": "のみ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "飲みます",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いんみます"
+                },
+                {
+                  "id": "b",
+                  "text": "のみます"
+                },
+                {
+                  "id": "c",
+                  "text": "のむます"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "飲んで",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "のんで"
+                },
+                {
+                  "id": "b",
+                  "text": "のって"
+                },
+                {
+                  "id": "c",
+                  "text": "いんで"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "飲料",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "のりょう"
+                },
+                {
+                  "id": "b",
+                  "text": "いんりょう"
+                },
+                {
+                  "id": "c",
+                  "text": "いんりゅう"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "飲食",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いんしょく"
+                },
+                {
+                  "id": "b",
+                  "text": "のしょく"
+                },
+                {
+                  "id": "c",
+                  "text": "いんじき"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎朝 コーヒーを 飲（いん）みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎朝 コーヒーを 飲（の）みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎朝 コーヒーを 飲（のみ）みます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "暑 いので、水 を 飲（の）んでください。"
+                },
+                {
+                  "id": "B",
+                  "text": "暑 いので、水 を 飲（いん）んでください。"
+                },
+                {
+                  "id": "C",
+                  "text": "暑 いので、水 を 飲（のみ）んでください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "昨日 友達 と ジュースを 飲（いん）みました。"
+                },
+                {
+                  "id": "B",
+                  "text": "昨日 友達 と ジュースを 飲（のみ）みました。"
+                },
+                {
+                  "id": "C",
+                  "text": "昨日 友達 と ジュースを 飲（の）みました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 店 では 飲料（のりょう）を 売 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 店 では 飲料（いんりょう）を 売 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 店 では 飲料（いんりゅう）を 売 っています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 店 では 飲食（いんしょく）が できます。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 店 では 飲食（のしょく）が できます。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 店 では 飲食（いんじき）が できます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 朝 ご飯 の 後 で お茶 を 飲（いん）みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 朝 ご飯 の 後 で お茶 を 飲（の）みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 朝 ご飯 の 後 で お茶 を 飲（のみ）みます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "薬 を 水 と 一緒 に 飲（の）んでください。"
+                },
+                {
+                  "id": "B",
+                  "text": "薬 を 水 と 一緒 に 飲（いん）んでください。"
+                },
+                {
+                  "id": "C",
+                  "text": "薬 を 水 と 一緒 に 飲（のみ）んでください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 で 飲料（いんりゅう）を 買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 で 飲料（のりょう）を 買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 で 飲料（いんりょう）を 買 いました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 部屋 では 飲食（のしょく）は できません。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 部屋 では 飲食（いんしょく）は できません。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 部屋 では 飲食（いんじき）は できません。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "運動 の 後 で 水 を たくさん 飲（の）みました。"
+                },
+                {
+                  "id": "B",
+                  "text": "運動 の 後 で 水 を たくさん 飲（いん）みました。"
+                },
+                {
+                  "id": "C",
+                  "text": "運動 の 後 で 水 を たくさん 飲（のみ）みました。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "買",
+      "han_viet": "MÃI",
+      "kun_reading": [
+        "か - う"
+      ],
+      "on_reading": [
+        "バイ"
+      ],
+      "topic": "どうし",
+      "examples": [
+        {
+          "sentence": "スーパーで 野菜 を 買（か）います。",
+          "meaning_vi": "Tôi mua rau ở siêu thị.",
+          "vocabulary": [
+            "買（か）う = mua"
+          ]
+        },
+        {
+          "sentence": "昨日 新 しい 靴 を 買（か）いました。",
+          "meaning_vi": "Hôm qua tôi đã mua một đôi giày mới.",
+          "vocabulary": [
+            "買（か）う = mua"
+          ]
+        },
+        {
+          "sentence": "駅 で 切符 を 買（か）ってください。",
+          "meaning_vi": "Hãy mua vé ở nhà ga.",
+          "vocabulary": [
+            "買（か）う = mua"
+          ]
+        },
+        {
+          "sentence": "誕生日 に 母 へ プレゼントを 買（か）います。",
+          "meaning_vi": "Tôi mua quà tặng mẹ vào dịp sinh nhật.",
+          "vocabulary": [
+            "買（か）う = mua"
+          ]
+        },
+        {
+          "sentence": "この 会社 は 土地 の 売買（ばいばい）をしています。",
+          "meaning_vi": "Công ty này thực hiện việc mua bán đất đai.",
+          "vocabulary": [
+            "売買（ばいばい）= mua bán, giao dịch"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "買う",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かう"
+                },
+                {
+                  "id": "b",
+                  "text": "ばいう"
+                },
+                {
+                  "id": "c",
+                  "text": "かい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "買います",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ばいます"
+                },
+                {
+                  "id": "b",
+                  "text": "かいます"
+                },
+                {
+                  "id": "c",
+                  "text": "かうます"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "買って",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かいて"
+                },
+                {
+                  "id": "b",
+                  "text": "かって"
+                },
+                {
+                  "id": "c",
+                  "text": "ばって"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "買いました",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かいました"
+                },
+                {
+                  "id": "b",
+                  "text": "ばいました"
+                },
+                {
+                  "id": "c",
+                  "text": "かうました"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "売買",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "うりかい"
+                },
+                {
+                  "id": "b",
+                  "text": "ばいかい"
+                },
+                {
+                  "id": "c",
+                  "text": "ばいばい"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "スーパーで 野菜 を 買（ばい）います。"
+                },
+                {
+                  "id": "B",
+                  "text": "スーパーで 野菜 を 買（か）います。"
+                },
+                {
+                  "id": "C",
+                  "text": "スーパーで 野菜 を 買（かい）います。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "昨日 新 しい 靴 を 買（か）いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "昨日 新 しい 靴 を 買（ばい）いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "昨日 新 しい 靴 を 買（かい）いました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 で 切符 を 買（ばい）ってください。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 で 切符 を 買（かい）ってください。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 で 切符 を 買（か）ってください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "誕生日 に 母 へ プレゼントを 買（かい）います。"
+                },
+                {
+                  "id": "B",
+                  "text": "誕生日 に 母 へ プレゼントを 買（か）います。"
+                },
+                {
+                  "id": "C",
+                  "text": "誕生日 に 母 へ プレゼントを 買（ばい）います。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 会社 は 土地 の 売買（ばいばい）をしています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 会社 は 土地 の 売買（うりかい）をしています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 会社 は 土地 の 売買（ばいかい）をしています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "コンビニで 水 を 買（ばい）いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "コンビニで 水 を 買（か）いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "コンビニで 水 を 買（かい）いました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 本 を 買（か）いたいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 本 を 買（ばい）いたいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 本 を 買（かい）いたいです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "デパートで 新 しい 服 を 買（かい）います。"
+                },
+                {
+                  "id": "B",
+                  "text": "デパートで 新 しい 服 を 買（ばい）います。"
+                },
+                {
+                  "id": "C",
+                  "text": "デパートで 新 しい 服 を 買（か）います。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "インターネットで 商品 の 売買（ばいかい）が できます。"
+                },
+                {
+                  "id": "B",
+                  "text": "インターネットで 商品 の 売買（ばいばい）が できます。"
+                },
+                {
+                  "id": "C",
+                  "text": "インターネットで 商品 の 売買（うりかい）が できます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "帰 る 前 に 牛乳 を 買（ばい）ってください。"
+                },
+                {
+                  "id": "B",
+                  "text": "帰 る 前 に 牛乳 を 買（かい）ってください。"
+                },
+                {
+                  "id": "C",
+                  "text": "帰 る 前 に 牛乳 を 買（か）ってください。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "level": "N5"
+}

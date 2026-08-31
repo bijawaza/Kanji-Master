@@ -10,6 +10,7 @@ import placesThumbnail from "../data/thumbnail/ばしょ.png";
 import schoolThumbnail from "../data/thumbnail/学校.png";
 import familyThumbnail from "../data/thumbnail/家族.png";
 import verbsThumbnail from "../data/thumbnail/動詞.png";
+import foodThumbnail from "../data/thumbnail/たべもの.png";
 
 export type KanjiExample = {
   sentence: string;
@@ -223,6 +224,12 @@ const TOPIC_META: Record<string, TopicMeta> = {
     title: "動詞",
     description: "Động từ cơ bản và cách dùng thường gặp",
     thumbnail: verbsThumbnail,
+  },
+  "たべもの": {
+    icon: "TABEMONO",
+    title: "食べもの",
+    description: "Đồ ăn, nguyên liệu và món ăn cơ bản",
+    thumbnail: foodThumbnail,
   },
 };
 

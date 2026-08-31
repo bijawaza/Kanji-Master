@@ -1,0 +1,2784 @@
+{
+  "version": "1.0",
+  "language": "ja",
+  "content_type": "kanji",
+  "items": [
+    {
+      "kanji": "米",
+      "han_viet": "Mễ",
+      "kun_reading": [
+        "こめ"
+      ],
+      "on_reading": [
+        "マイ"
+      ],
+      "topic": "たべもの",
+      "examples": [
+        {
+          "sentence": "スーパーで 米（こめ）を 買 います。",
+          "meaning_vi": "Tôi mua gạo ở siêu thị.",
+          "vocabulary": [
+            "米（こめ）= gạo"
+          ]
+        },
+        {
+          "sentence": "毎日 米（こめ）を 食 べます。",
+          "meaning_vi": "Mỗi ngày tôi ăn cơm/gạo.",
+          "vocabulary": [
+            "米（こめ）= gạo"
+          ]
+        },
+        {
+          "sentence": "この 米（こめ）は とても おいしいです。",
+          "meaning_vi": "Gạo này rất ngon.",
+          "vocabulary": [
+            "米（こめ）= gạo"
+          ]
+        },
+        {
+          "sentence": "兄 は 米国（べいこく）で 働 いています。",
+          "meaning_vi": "Anh trai tôi đang làm việc ở Mỹ.",
+          "vocabulary": [
+            "米国（べいこく）= Hoa Kỳ, nước Mỹ"
+          ]
+        },
+        {
+          "sentence": "秋 に 新米（しんまい）を 食 べます。",
+          "meaning_vi": "Vào mùa thu tôi ăn gạo mới.",
+          "vocabulary": [
+            "新米（しんまい）= gạo mới"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "米",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こめ"
+                },
+                {
+                  "id": "b",
+                  "text": "べい"
+                },
+                {
+                  "id": "c",
+                  "text": "まい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "米国",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "まいこく"
+                },
+                {
+                  "id": "b",
+                  "text": "べいこく"
+                },
+                {
+                  "id": "c",
+                  "text": "こめこく"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "新米",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しんまい"
+                },
+                {
+                  "id": "b",
+                  "text": "しんべい"
+                },
+                {
+                  "id": "c",
+                  "text": "しんこめ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "米を買います",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "べい"
+                },
+                {
+                  "id": "b",
+                  "text": "まい"
+                },
+                {
+                  "id": "c",
+                  "text": "こめ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "米国で働きます",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "べいこく"
+                },
+                {
+                  "id": "b",
+                  "text": "まいこく"
+                },
+                {
+                  "id": "c",
+                  "text": "こめこく"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "スーパーで 米（べい）を 買 います。"
+                },
+                {
+                  "id": "B",
+                  "text": "スーパーで 米（こめ）を 買 います。"
+                },
+                {
+                  "id": "C",
+                  "text": "スーパーで 米（まい）を 買 います。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 米（こめ）を 食 べます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 米（べい）を 食 べます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 米（まい）を 食 べます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 米（まい）は とても おいしいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 米（べい）は とても おいしいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 米（こめ）は とても おいしいです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "兄 は 米国（まいこく）で 働 いています。"
+                },
+                {
+                  "id": "B",
+                  "text": "兄 は 米国（べいこく）で 働 いています。"
+                },
+                {
+                  "id": "C",
+                  "text": "兄 は 米国（こめこく）で 働 いています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "秋 に 新米（しんまい）を 食 べます。"
+                },
+                {
+                  "id": "B",
+                  "text": "秋 に 新米（しんべい）を 食 べます。"
+                },
+                {
+                  "id": "C",
+                  "text": "秋 に 新米（しんこめ）を 食 べます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "母 は 米（まい）を 洗 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "母 は 米（こめ）を 洗 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "母 は 米（べい）を 洗 っています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 店 では 日本 の 米（こめ）を 売 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 店 では 日本 の 米（まい）を 売 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 店 では 日本 の 米（べい）を 売 っています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "米国（こめこく）へ 旅行 に 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "米国（まいこく）へ 旅行 に 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "米国（べいこく）へ 旅行 に 行 きます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今年 の 新米（しんべい）は おいしいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "今年 の 新米（しんまい）は おいしいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "今年 の 新米（しんこめ）は おいしいです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "米（べい）を 二 キロ 買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "米（まい）を 二 キロ 買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "米（こめ）を 二 キロ 買 いました。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "茶",
+      "han_viet": "Trà",
+      "kun_reading": [],
+      "on_reading": [
+        "チャ",
+        "サ"
+      ],
+      "topic": "たべもの",
+      "examples": [
+        {
+          "sentence": "毎朝 お茶（おちゃ）を 飲 みます。",
+          "meaning_vi": "Mỗi sáng tôi uống trà.",
+          "vocabulary": [
+            "お茶（おちゃ）= trà"
+          ]
+        },
+        {
+          "sentence": "食事 の 後 で 温 かい お茶（おちゃ）を 飲 みます。",
+          "meaning_vi": "Sau bữa ăn tôi uống trà nóng.",
+          "vocabulary": [
+            "お茶（おちゃ）= trà"
+          ]
+        },
+        {
+          "sentence": "母 は 紅茶（こうちゃ）が 好 きです。",
+          "meaning_vi": "Mẹ tôi thích trà đen.",
+          "vocabulary": [
+            "紅茶（こうちゃ）= trà đen"
+          ]
+        },
+        {
+          "sentence": "この 店 で 日本茶（にほんちゃ）を 買 いました。",
+          "meaning_vi": "Tôi đã mua trà Nhật ở cửa hàng này.",
+          "vocabulary": [
+            "日本茶（にほんちゃ）= trà Nhật"
+          ]
+        },
+        {
+          "sentence": "姉 は 茶道（さどう）を 習 っています。",
+          "meaning_vi": "Chị gái tôi đang học trà đạo.",
+          "vocabulary": [
+            "茶道（さどう）= trà đạo"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "お茶",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おちゃ"
+                },
+                {
+                  "id": "b",
+                  "text": "おさ"
+                },
+                {
+                  "id": "c",
+                  "text": "おじゃ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "紅茶",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こうさ"
+                },
+                {
+                  "id": "b",
+                  "text": "こうちゃ"
+                },
+                {
+                  "id": "c",
+                  "text": "こうじゃ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "日本茶",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "にほんちゃ"
+                },
+                {
+                  "id": "b",
+                  "text": "にほんさ"
+                },
+                {
+                  "id": "c",
+                  "text": "にほんじゃ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "茶道",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ちゃどう"
+                },
+                {
+                  "id": "b",
+                  "text": "さどう"
+                },
+                {
+                  "id": "c",
+                  "text": "さみち"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "お茶を飲みます",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おさ"
+                },
+                {
+                  "id": "b",
+                  "text": "おちゃ"
+                },
+                {
+                  "id": "c",
+                  "text": "おじゃ"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎朝 お茶（おさ）を 飲 みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎朝 お茶（おちゃ）を 飲 みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎朝 お茶（おじゃ）を 飲 みます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "食事 の 後 で 温 かい お茶（おちゃ）を 飲 みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "食事 の 後 で 温 かい お茶（おさ）を 飲 みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "食事 の 後 で 温 かい お茶（おじゃ）を 飲 みます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "母 は 紅茶（こうさ）が 好 きです。"
+                },
+                {
+                  "id": "B",
+                  "text": "母 は 紅茶（こうじゃ）が 好 きです。"
+                },
+                {
+                  "id": "C",
+                  "text": "母 は 紅茶（こうちゃ）が 好 きです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 店 で 日本茶（にほんさ）を 買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 店 で 日本茶（にほんちゃ）を 買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 店 で 日本茶（にほんじゃ）を 買 いました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "姉 は 茶道（さどう）を 習 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "姉 は 茶道（ちゃどう）を 習 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "姉 は 茶道（さみち）を 習 っています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "お客 さんに お茶（おさ）を 出 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "お客 さんに お茶（おじゃ）を 出 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "お客 さんに お茶（おちゃ）を 出 します。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ケーキと 紅茶（こうちゃ）を お願 いします。"
+                },
+                {
+                  "id": "B",
+                  "text": "ケーキと 紅茶（こうさ）を お願 いします。"
+                },
+                {
+                  "id": "C",
+                  "text": "ケーキと 紅茶（こうじゃ）を お願 いします。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父 は 毎日 日本茶（にほんさ）を 飲 みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "父 は 毎日 日本茶（にほんちゃ）を 飲 みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "父 は 毎日 日本茶（にほんじゃ）を 飲 みます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本 で 茶道（ちゃどう）を 勉強 しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本 で 茶道（さみち）を 勉強 しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本 で 茶道（さどう）を 勉強 しています。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "暑 い 日 は 冷 たい お茶（おちゃ）を 飲 みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "暑 い 日 は 冷 たい お茶（おさ）を 飲 みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "暑 い 日 は 冷 たい お茶（おじゃ）を 飲 みます。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "牛",
+      "han_viet": "Ngưu",
+      "kun_reading": [
+        "うし"
+      ],
+      "on_reading": [
+        "ギュウ"
+      ],
+      "topic": "たべもの",
+      "examples": [
+        {
+          "sentence": "牧場 に 牛（うし）が たくさん います。",
+          "meaning_vi": "Ở trang trại có nhiều con bò.",
+          "vocabulary": [
+            "牛（うし）= bò"
+          ]
+        },
+        {
+          "sentence": "あの 牛（うし）は とても 大 きいです。",
+          "meaning_vi": "Con bò kia rất lớn.",
+          "vocabulary": [
+            "牛（うし）= bò"
+          ]
+        },
+        {
+          "sentence": "毎朝 牛乳（ぎゅうにゅう）を 飲 みます。",
+          "meaning_vi": "Mỗi sáng tôi uống sữa bò.",
+          "vocabulary": [
+            "牛乳（ぎゅうにゅう）= sữa bò"
+          ]
+        },
+        {
+          "sentence": "スーパーで 牛肉（ぎゅうにく）を 買 いました。",
+          "meaning_vi": "Tôi đã mua thịt bò ở siêu thị.",
+          "vocabulary": [
+            "牛肉（ぎゅうにく）= thịt bò"
+          ]
+        },
+        {
+          "sentence": "今日 の 晩 ご飯 は 牛丼（ぎゅうどん）です。",
+          "meaning_vi": "Bữa tối hôm nay là cơm bò Gyudon.",
+          "vocabulary": [
+            "牛丼（ぎゅうどん）= cơm thịt bò Gyudon"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "牛",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "うし"
+                },
+                {
+                  "id": "b",
+                  "text": "ぎゅう"
+                },
+                {
+                  "id": "c",
+                  "text": "うま"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "牛乳",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "うしにゅう"
+                },
+                {
+                  "id": "b",
+                  "text": "ぎゅうにゅう"
+                },
+                {
+                  "id": "c",
+                  "text": "ぎゅうちち"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "牛肉",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ぎゅうにく"
+                },
+                {
+                  "id": "b",
+                  "text": "うしにく"
+                },
+                {
+                  "id": "c",
+                  "text": "ぎゅうにゅう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "牛丼",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "うしどん"
+                },
+                {
+                  "id": "b",
+                  "text": "ぎゅうどん"
+                },
+                {
+                  "id": "c",
+                  "text": "ぎゅうばん"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "大きい牛",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おおきい ぎゅう"
+                },
+                {
+                  "id": "b",
+                  "text": "おおきい うし"
+                },
+                {
+                  "id": "c",
+                  "text": "おおきい うま"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "牧場 に 牛（ぎゅう）が たくさん います。"
+                },
+                {
+                  "id": "B",
+                  "text": "牧場 に 牛（うし）が たくさん います。"
+                },
+                {
+                  "id": "C",
+                  "text": "牧場 に 牛（うま）が たくさん います。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 牛（うし）は とても 大 きいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 牛（ぎゅう）は とても 大 きいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 牛（うま）は とても 大 きいです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎朝 牛乳（うしにゅう）を 飲 みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎朝 牛乳（ぎゅうちち）を 飲 みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎朝 牛乳（ぎゅうにゅう）を 飲 みます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "スーパーで 牛肉（うしにく）を 買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "スーパーで 牛肉（ぎゅうにく）を 買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "スーパーで 牛肉（ぎゅうにゅう）を 買 いました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 の 晩 ご飯 は 牛丼（ぎゅうどん）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 の 晩 ご飯 は 牛丼（うしどん）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 の 晩 ご飯 は 牛丼（ぎゅうばん）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "子供 が 牛（ぎゅう）を 見 ています。"
+                },
+                {
+                  "id": "B",
+                  "text": "子供 が 牛（うま）を 見 ています。"
+                },
+                {
+                  "id": "C",
+                  "text": "子供 が 牛（うし）を 見 ています。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "冷蔵庫 に 牛乳（ぎゅうちち）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "冷蔵庫 に 牛乳（ぎゅうにゅう）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "冷蔵庫 に 牛乳（うしにゅう）が あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父 は 牛肉（ぎゅうにく）が 好 きです。"
+                },
+                {
+                  "id": "B",
+                  "text": "父 は 牛肉（うしにく）が 好 きです。"
+                },
+                {
+                  "id": "C",
+                  "text": "父 は 牛肉（ぎゅうにゅう）が 好 きです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "昼 ご飯 に 牛丼（うしどん）を 食 べました。"
+                },
+                {
+                  "id": "B",
+                  "text": "昼 ご飯 に 牛丼（ぎゅうばん）を 食 べました。"
+                },
+                {
+                  "id": "C",
+                  "text": "昼 ご飯 に 牛丼（ぎゅうどん）を 食 べました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 牛（ぎゅう）は 白 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 牛（うし）は 白 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 牛（うま）は 白 いです。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "肉",
+      "han_viet": "Nhục",
+      "kun_reading": [],
+      "on_reading": [
+        "ニク"
+      ],
+      "topic": "たべもの",
+      "examples": [
+        {
+          "sentence": "私 は 肉（にく）が 好 きです。",
+          "meaning_vi": "Tôi thích thịt.",
+          "vocabulary": [
+            "肉（にく）= thịt"
+          ]
+        },
+        {
+          "sentence": "スーパーで 牛肉（ぎゅうにく）を 買 います。",
+          "meaning_vi": "Tôi mua thịt bò ở siêu thị.",
+          "vocabulary": [
+            "牛肉（ぎゅうにく）= thịt bò"
+          ]
+        },
+        {
+          "sentence": "今日 の 晩 ご飯 は 豚肉（ぶたにく）です。",
+          "meaning_vi": "Bữa tối hôm nay có thịt heo.",
+          "vocabulary": [
+            "豚肉（ぶたにく）= thịt heo"
+          ]
+        },
+        {
+          "sentence": "母 は 鶏肉（とりにく）を 料理 しています。",
+          "meaning_vi": "Mẹ đang nấu thịt gà.",
+          "vocabulary": [
+            "鶏肉（とりにく）= thịt gà"
+          ]
+        },
+        {
+          "sentence": "この 店 の 焼肉（やきにく）は とても おいしいです。",
+          "meaning_vi": "Thịt nướng ở quán này rất ngon.",
+          "vocabulary": [
+            "焼肉（やきにく）= thịt nướng, yakiniku"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "肉",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "にく"
+                },
+                {
+                  "id": "b",
+                  "text": "ぎゅう"
+                },
+                {
+                  "id": "c",
+                  "text": "にゅう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "牛肉",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "うしにく"
+                },
+                {
+                  "id": "b",
+                  "text": "ぎゅうにく"
+                },
+                {
+                  "id": "c",
+                  "text": "ぎゅうにゅう"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "豚肉",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ぶたにく"
+                },
+                {
+                  "id": "b",
+                  "text": "とりにく"
+                },
+                {
+                  "id": "c",
+                  "text": "ぶたにゅう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "鶏肉",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "けいにく"
+                },
+                {
+                  "id": "b",
+                  "text": "とりにく"
+                },
+                {
+                  "id": "c",
+                  "text": "とりにゅう"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "焼肉",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "やくにく"
+                },
+                {
+                  "id": "b",
+                  "text": "やきにゅう"
+                },
+                {
+                  "id": "c",
+                  "text": "やきにく"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 は 肉（にゅう）が 好 きです。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 は 肉（にく）が 好 きです。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 は 肉（ぎゅう）が 好 きです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "スーパーで 牛肉（ぎゅうにく）を 買 います。"
+                },
+                {
+                  "id": "B",
+                  "text": "スーパーで 牛肉（うしにく）を 買 います。"
+                },
+                {
+                  "id": "C",
+                  "text": "スーパーで 牛肉（ぎゅうにゅう）を 買 います。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 の 晩 ご飯 は 豚肉（とりにく）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 の 晩 ご飯 は 豚肉（ぶたにゅう）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 の 晩 ご飯 は 豚肉（ぶたにく）です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "母 は 鶏肉（けいにく）を 料理 しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "母 は 鶏肉（とりにく）を 料理 しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "母 は 鶏肉（とりにゅう）を 料理 しています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 店 の 焼肉（やきにく）は とても おいしいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 店 の 焼肉（やくにく）は とても おいしいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 店 の 焼肉（やきにゅう）は とても おいしいです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 は 肉（ぎゅう）を 食 べません。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 は 肉（にゅう）を 食 べません。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 は 肉（にく）を 食 べません。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父 は 牛肉（うしにく）が 好 きです。"
+                },
+                {
+                  "id": "B",
+                  "text": "父 は 牛肉（ぎゅうにく）が 好 きです。"
+                },
+                {
+                  "id": "C",
+                  "text": "父 は 牛肉（ぎゅうにゅう）が 好 きです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "スーパーで 豚肉（ぶたにく）を 買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "スーパーで 豚肉（とりにく）を 買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "スーパーで 豚肉（ぶたにゅう）を 買 いました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "晩 ご飯 に 鶏肉（けいにく）を 食 べました。"
+                },
+                {
+                  "id": "B",
+                  "text": "晩 ご飯 に 鶏肉（とりにゅう）を 食 べました。"
+                },
+                {
+                  "id": "C",
+                  "text": "晩 ご飯 に 鶏肉（とりにく）を 食 べました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "家族 と 焼肉（やくにく）を 食 べに 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "家族 と 焼肉（やきにく）を 食 べに 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "家族 と 焼肉（やきにゅう）を 食 べに 行 きます。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "魚",
+      "han_viet": "Ngư",
+      "kun_reading": [
+        "うお",
+        "さかな",
+        "(-ざかな)"
+      ],
+      "on_reading": [
+        "ギョ"
+      ],
+      "topic": "たべもの",
+      "examples": [
+        {
+          "sentence": "私 は 魚（さかな）が 好 きです。",
+          "meaning_vi": "Tôi thích cá.",
+          "vocabulary": [
+            "魚（さかな）= cá"
+          ]
+        },
+        {
+          "sentence": "今日 の 晩 ご飯 に 焼き魚（やきざかな）を 食 べます。",
+          "meaning_vi": "Bữa tối hôm nay tôi ăn cá nướng.",
+          "vocabulary": [
+            "焼き魚（やきざかな）= cá nướng"
+          ]
+        },
+        {
+          "sentence": "水槽 に 金魚（きんぎょ）が 三匹 います。",
+          "meaning_vi": "Trong bể có ba con cá vàng.",
+          "vocabulary": [
+            "金魚（きんぎょ）= cá vàng"
+          ]
+        },
+        {
+          "sentence": "朝、魚市場（うおいちば）へ 行 きました。",
+          "meaning_vi": "Buổi sáng tôi đã đi đến chợ cá.",
+          "vocabulary": [
+            "魚市場（うおいちば）= chợ cá"
+          ]
+        },
+        {
+          "sentence": "母 は 煮魚（にざかな）を 作 りました。",
+          "meaning_vi": "Mẹ đã làm món cá nấu.",
+          "vocabulary": [
+            "煮魚（にざかな）= cá nấu, cá kho"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "魚",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "さかな"
+                },
+                {
+                  "id": "b",
+                  "text": "うお"
+                },
+                {
+                  "id": "c",
+                  "text": "ぎょ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "焼き魚",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "やきさかな"
+                },
+                {
+                  "id": "b",
+                  "text": "やきざかな"
+                },
+                {
+                  "id": "c",
+                  "text": "やきぎょ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "金魚",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きんうお"
+                },
+                {
+                  "id": "b",
+                  "text": "きんさかな"
+                },
+                {
+                  "id": "c",
+                  "text": "きんぎょ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "魚市場",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "うおいちば"
+                },
+                {
+                  "id": "b",
+                  "text": "さかないちば"
+                },
+                {
+                  "id": "c",
+                  "text": "ぎょいちば"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "煮魚",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "にさかな"
+                },
+                {
+                  "id": "b",
+                  "text": "にざかな"
+                },
+                {
+                  "id": "c",
+                  "text": "にぎょ"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 は 魚（ぎょ）が 好 きです。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 は 魚（うお）が 好 きです。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 は 魚（さかな）が 好 きです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 の 晩 ご飯 に 焼き魚（やきざかな）を 食 べます。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 の 晩 ご飯 に 焼き魚（やきさかな）を 食 べます。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 の 晩 ご飯 に 焼き魚（やきぎょ）を 食 べます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "水槽 に 金魚（きんうお）が 三匹 います。"
+                },
+                {
+                  "id": "B",
+                  "text": "水槽 に 金魚（きんぎょ）が 三匹 います。"
+                },
+                {
+                  "id": "C",
+                  "text": "水槽 に 金魚（きんさかな）が 三匹 います。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "朝、魚市場（さかないちば）へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "朝、魚市場（ぎょいちば）へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "朝、魚市場（うおいちば）へ 行 きました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "母 は 煮魚（にざかな）を 作 りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "母 は 煮魚（にさかな）を 作 りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "母 は 煮魚（にぎょ）を 作 りました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "スーパーで 魚（うお）を 買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "スーパーで 魚（さかな）を 買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "スーパーで 魚（ぎょ）を 買 いました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "朝 ご飯 に 焼き魚（やきぎょ）を 食 べました。"
+                },
+                {
+                  "id": "B",
+                  "text": "朝 ご飯 に 焼き魚（やきさかな）を 食 べました。"
+                },
+                {
+                  "id": "C",
+                  "text": "朝 ご飯 に 焼き魚（やきざかな）を 食 べました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "子供 が 金魚（きんぎょ）を 見 ています。"
+                },
+                {
+                  "id": "B",
+                  "text": "子供 が 金魚（きんさかな）を 見 ています。"
+                },
+                {
+                  "id": "C",
+                  "text": "子供 が 金魚（きんうお）を 見 ています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父 は 魚市場（ぎょいちば）で 働 いています。"
+                },
+                {
+                  "id": "B",
+                  "text": "父 は 魚市場（うおいちば）で 働 いています。"
+                },
+                {
+                  "id": "C",
+                  "text": "父 は 魚市場（さかないちば）で 働 いています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 店 の 煮魚（にさかな）は おいしいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 店 の 煮魚（にぎょ）は おいしいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 店 の 煮魚（にざかな）は おいしいです。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "貝",
+      "han_viet": "Bối",
+      "kun_reading": [
+        "かい",
+        "(-がい)"
+      ],
+      "on_reading": [],
+      "topic": "たべもの",
+      "examples": [
+        {
+          "sentence": "海 で 貝（かい）を 見 つけました。",
+          "meaning_vi": "Tôi đã tìm thấy một con sò ở biển.",
+          "vocabulary": [
+            "貝（かい）= sò, động vật có vỏ"
+          ]
+        },
+        {
+          "sentence": "この 貝（かい）は とても 小 さいです。",
+          "meaning_vi": "Con sò này rất nhỏ.",
+          "vocabulary": [
+            "貝（かい）= sò"
+          ]
+        },
+        {
+          "sentence": "子供 が 海 で 貝殻（かいがら）を 拾 いました。",
+          "meaning_vi": "Đứa trẻ đã nhặt vỏ sò ở biển.",
+          "vocabulary": [
+            "貝殻（かいがら）= vỏ sò, vỏ ốc"
+          ]
+        },
+        {
+          "sentence": "スーパーで 赤貝（あかがい）を 買 いました。",
+          "meaning_vi": "Tôi đã mua sò huyết ở siêu thị.",
+          "vocabulary": [
+            "赤貝（あかがい）= sò huyết"
+          ]
+        },
+        {
+          "sentence": "この 店 では いろいろな 貝類（かいるい）を 売 っています。",
+          "meaning_vi": "Cửa hàng này bán nhiều loại động vật có vỏ.",
+          "vocabulary": [
+            "貝類（かいるい）= các loài động vật có vỏ"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "貝",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かい"
+                },
+                {
+                  "id": "b",
+                  "text": "がい"
+                },
+                {
+                  "id": "c",
+                  "text": "ばい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "貝殻",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かいがら"
+                },
+                {
+                  "id": "b",
+                  "text": "がいがら"
+                },
+                {
+                  "id": "c",
+                  "text": "かいから"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 3,
+              "question": "赤貝",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あかかい"
+                },
+                {
+                  "id": "b",
+                  "text": "あかがい"
+                },
+                {
+                  "id": "c",
+                  "text": "あかばい"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "貝類",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "がいるい"
+                },
+                {
+                  "id": "b",
+                  "text": "かいれい"
+                },
+                {
+                  "id": "c",
+                  "text": "かいるい"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "大きい貝",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おおきい がい"
+                },
+                {
+                  "id": "b",
+                  "text": "おおきい かい"
+                },
+                {
+                  "id": "c",
+                  "text": "おおきい ばい"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "海 で 貝（がい）を 見 つけました。"
+                },
+                {
+                  "id": "B",
+                  "text": "海 で 貝（かい）を 見 つけました。"
+                },
+                {
+                  "id": "C",
+                  "text": "海 で 貝（ばい）を 見 つけました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 貝（かい）は とても 小 さいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 貝（がい）は とても 小 さいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 貝（ばい）は とても 小 さいです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "子供 が 海 で 貝殻（かいから）を 拾 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "子供 が 海 で 貝殻（かいがら）を 拾 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "子供 が 海 で 貝殻（がいがら）を 拾 いました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "スーパーで 赤貝（あかかい）を 買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "スーパーで 赤貝（あかばい）を 買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "スーパーで 赤貝（あかがい）を 買 いました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 店 では 貝類（かいるい）を 売 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 店 では 貝類（がいるい）を 売 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 店 では 貝類（かいれい）を 売 っています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "海 の 近 くで 大 きな 貝（がい）を 見 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "海 の 近 くで 大 きな 貝（かい）を 見 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "海 の 近 くで 大 きな 貝（ばい）を 見 ました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "妹 は 貝殻（がいがら）を 集 めています。"
+                },
+                {
+                  "id": "B",
+                  "text": "妹 は 貝殻（かいから）を 集 めています。"
+                },
+                {
+                  "id": "C",
+                  "text": "妹 は 貝殻（かいがら）を 集 めています。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "赤貝（あかがい）は 海 に 住 んでいます。"
+                },
+                {
+                  "id": "B",
+                  "text": "赤貝（あかかい）は 海 に 住 んでいます。"
+                },
+                {
+                  "id": "C",
+                  "text": "赤貝（あかばい）は 海 に 住 んでいます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "スーパーで 貝類（がいるい）を 買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "スーパーで 貝類（かいるい）を 買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "スーパーで 貝類（かいれい）を 買 いました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 赤貝（あかばい）は おいしいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 赤貝（あかがい）は おいしいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 赤貝（あかかい）は おいしいです。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "好",
+      "han_viet": "Hảo",
+      "kun_reading": [
+        "す - き",
+        "この - む"
+      ],
+      "on_reading": [
+        "コウ"
+      ],
+      "topic": "たべもの",
+      "examples": [
+        {
+          "sentence": "私 は 日本 の 料理 が 好（す）きです。",
+          "meaning_vi": "Tôi thích món ăn Nhật Bản.",
+          "vocabulary": [
+            "好（す）き = thích, yêu thích"
+          ]
+        },
+        {
+          "sentence": "妹 は 甘 い 物 が 好（す）きです。",
+          "meaning_vi": "Em gái tôi thích đồ ngọt.",
+          "vocabulary": [
+            "好（す）き = thích"
+          ]
+        },
+        {
+          "sentence": "父 は 静 かな 場所 を 好（この）みます。",
+          "meaning_vi": "Bố tôi thích những nơi yên tĩnh.",
+          "vocabulary": [
+            "好（この）む = thích, ưa chuộng"
+          ]
+        },
+        {
+          "sentence": "ラーメンは 兄 の 好物（こうぶつ）です。",
+          "meaning_vi": "Ramen là món ăn yêu thích của anh trai tôi.",
+          "vocabulary": [
+            "好物（こうぶつ）= món yêu thích, thứ yêu thích"
+          ]
+        },
+        {
+          "sentence": "彼 は 先生 に 好意（こうい）を 持 っています。",
+          "meaning_vi": "Anh ấy có thiện cảm với giáo viên.",
+          "vocabulary": [
+            "好意（こうい）= thiện cảm, cảm tình"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "好き",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "すき"
+                },
+                {
+                  "id": "b",
+                  "text": "このき"
+                },
+                {
+                  "id": "c",
+                  "text": "こうき"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "好む",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "すむ"
+                },
+                {
+                  "id": "b",
+                  "text": "このむ"
+                },
+                {
+                  "id": "c",
+                  "text": "こうむ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "好みます",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "このみます"
+                },
+                {
+                  "id": "b",
+                  "text": "すみます"
+                },
+                {
+                  "id": "c",
+                  "text": "こうみます"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "好物",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "すぶつ"
+                },
+                {
+                  "id": "b",
+                  "text": "このもの"
+                },
+                {
+                  "id": "c",
+                  "text": "こうぶつ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "好意",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こうい"
+                },
+                {
+                  "id": "b",
+                  "text": "すい"
+                },
+                {
+                  "id": "c",
+                  "text": "このい"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 は 日本 の 料理 が 好（この）きです。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 は 日本 の 料理 が 好（す）きです。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 は 日本 の 料理 が 好（こう）きです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "妹 は 甘 い 物 が 好（す）きです。"
+                },
+                {
+                  "id": "B",
+                  "text": "妹 は 甘 い 物 が 好（この）きです。"
+                },
+                {
+                  "id": "C",
+                  "text": "妹 は 甘 い 物 が 好（こう）きです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父 は 静 かな 場所 を 好（す）みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "父 は 静 かな 場所 を 好（こう）みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "父 は 静 かな 場所 を 好（この）みます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ラーメンは 兄 の 好物（このもの）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "ラーメンは 兄 の 好物（こうぶつ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "ラーメンは 兄 の 好物（すぶつ）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "彼 は 先生 に 好意（こうい）を 持 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "彼 は 先生 に 好意（すい）を 持 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "彼 は 先生 に 好意（このい）を 持 っています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 は 音楽 が 好（こう）きです。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 は 音楽 が 好（す）きです。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 は 音楽 が 好（この）きです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "母 は 甘 くない 料理 を 好（この）みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "母 は 甘 くない 料理 を 好（す）みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "母 は 甘 くない 料理 を 好（こう）みます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "カレーは 私 の 好物（すぶつ）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "カレーは 私 の 好物（このもの）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "カレーは 私 の 好物（こうぶつ）です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "子供 は 動物 が 好（この）きです。"
+                },
+                {
+                  "id": "B",
+                  "text": "子供 は 動物 が 好（こう）きです。"
+                },
+                {
+                  "id": "C",
+                  "text": "子供 は 動物 が 好（す）きです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "彼女 は 静 かな 音楽 を 好（この）みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "彼女 は 静 かな 音楽 を 好（こう）みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "彼女 は 静 かな 音楽 を 好（す）みます。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "物",
+      "han_viet": "Vật",
+      "kun_reading": [
+        "もの"
+      ],
+      "on_reading": [
+        "ブツ",
+        "モツ",
+        "（ブッ-）"
+      ],
+      "topic": "たべもの",
+      "examples": [
+        {
+          "sentence": "机 の 上 に いろいろな 物（もの）が あります。",
+          "meaning_vi": "Trên bàn có nhiều đồ vật khác nhau.",
+          "vocabulary": [
+            "物（もの）= đồ vật, thứ"
+          ]
+        },
+        {
+          "sentence": "私 は 甘 い 食べ物（たべもの）が 好 きです。",
+          "meaning_vi": "Tôi thích đồ ăn ngọt.",
+          "vocabulary": [
+            "食べ物（たべもの）= đồ ăn, thức ăn"
+          ]
+        },
+        {
+          "sentence": "東京 は 物価（ぶっか）が 高 いです。",
+          "meaning_vi": "Giá cả ở Tokyo cao.",
+          "vocabulary": [
+            "物価（ぶっか）= giá cả, mức giá"
+          ]
+        },
+        {
+          "sentence": "パンダは 人気 の 動物（どうぶつ）です。",
+          "meaning_vi": "Gấu trúc là một loài động vật được yêu thích.",
+          "vocabulary": [
+            "動物（どうぶつ）= động vật"
+          ]
+        },
+        {
+          "sentence": "ラーメンは 兄 の 好物（こうぶつ）です。",
+          "meaning_vi": "Ramen là món ăn yêu thích của anh trai tôi.",
+          "vocabulary": [
+            "好物（こうぶつ）= món yêu thích, thứ yêu thích"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "物",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "もの"
+                },
+                {
+                  "id": "b",
+                  "text": "ぶつ"
+                },
+                {
+                  "id": "c",
+                  "text": "もつ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "食べ物",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たべぶつ"
+                },
+                {
+                  "id": "b",
+                  "text": "たべもの"
+                },
+                {
+                  "id": "c",
+                  "text": "たべもつ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "動物",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "どうもの"
+                },
+                {
+                  "id": "b",
+                  "text": "どうぶつ"
+                },
+                {
+                  "id": "c",
+                  "text": "どうもつ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "好物",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こうもの"
+                },
+                {
+                  "id": "b",
+                  "text": "こうもつ"
+                },
+                {
+                  "id": "c",
+                  "text": "こうぶつ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "物価",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ものか"
+                },
+                {
+                  "id": "b",
+                  "text": "ぶつか"
+                },
+                {
+                  "id": "c",
+                  "text": "ぶっか"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "机 の 上 に いろいろな 物（ぶつ）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "机 の 上 に いろいろな 物（もの）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "机 の 上 に いろいろな 物（もつ）が あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 は 甘 い 食べ物（たべもの）が 好 きです。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 は 甘 い 食べ物（たべぶつ）が 好 きです。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 は 甘 い 食べ物（たべもつ）が 好 きです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "東京 は 物価（ぶつか）が 高 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "東京 は 物価（ものか）が 高 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "東京 は 物価（ぶっか）が 高 いです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "パンダは 人気 の 動物（どうもの）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "パンダは 人気 の 動物（どうぶつ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "パンダは 人気 の 動物（どうもつ）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ラーメンは 兄 の 好物（こうぶつ）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "ラーメンは 兄 の 好物（こうもの）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "ラーメンは 兄 の 好物（こうもつ）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "大切 な 物（もの）は 箱 の 中 に あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "大切 な 物（ぶつ）は 箱 の 中 に あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "大切 な 物（もつ）は 箱 の 中 に あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 店 には おいしい 食べ物（たべぶつ）が たくさん あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 店 には おいしい 食べ物（たべもつ）が たくさん あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 店 には おいしい 食べ物（たべもの）が たくさん あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "動物（どうもの）が 好 きです。"
+                },
+                {
+                  "id": "B",
+                  "text": "動物（どうぶつ）が 好 きです。"
+                },
+                {
+                  "id": "C",
+                  "text": "動物（どうもつ）が 好 きです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 国 は 物価（ぶっか）が 安 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 国 は 物価（ぶつか）が 安 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 国 は 物価（ものか）が 安 いです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "カレーは 私 の 好物（こうもの）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "カレーは 私 の 好物（こうぶつ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "カレーは 私 の 好物（こうもつ）です。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

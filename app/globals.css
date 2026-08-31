@@ -228,26 +228,28 @@ body{
 
 .stroke-stage{
   position:relative;
-  min-height:72px;
+  min-height:168px;
   border:1px solid var(--line);
   border-radius:12px;
   background:
     radial-gradient(circle at 20% 20%, rgba(105,64,216,.08), transparent 30%),
     linear-gradient(180deg,#fff 0%,#fafaff 100%);
-  overflow:hidden;
+  overflow:auto;
 }
 
 .stroke-host{
-  min-height:72px;
-  display:grid;
-  place-items:center;
-  padding:4px;
+  min-height:168px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:14px;
 }
 
 .stroke-host svg{
-  width:min(100%,108px);
+  width:min(100%,180px);
   height:auto;
   display:block;
+  flex:0 0 auto;
 }
 
 .stroke-svg *{
@@ -267,7 +269,7 @@ body{
 .stroke-svg ellipse{
   fill:none;
   stroke:var(--accent);
-  stroke-width:3;
+  stroke-width:2.4;
   stroke-linecap:round;
   stroke-linejoin:round;
 }
@@ -300,8 +302,7 @@ body{
   grid-template-columns:minmax(260px,.85fr) minmax(0,1.15fr);
   gap:0;
   overflow:hidden;
-  height:33vh;
-  min-height:220px;
+  min-height:280px;
 }
 
 .card{

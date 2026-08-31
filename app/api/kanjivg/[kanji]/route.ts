@@ -13,9 +13,8 @@ function toKanjivgCode(kanji: string): string | null {
 function sanitizeKanjivgSvg(svg: string): string {
   return String(svg || "")
     .replace(/<\?xml[\s\S]*?\?>/gi, "")
-    .replace(/<!DOCTYPE[\s\S]*?>/gi, "")
+    .replace(/<!DOCTYPE[\s\S]*?(?:\[[\s\S]*?\]\s*)?>/gi, "")
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/gi, "$1")
-    .replace(/\]\>/g, "")
     .trim();
 }
 

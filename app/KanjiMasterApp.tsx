@@ -477,6 +477,7 @@ function KanjiStrokeAnimator({ kanji }: { kanji: string }) {
 
     svg.setAttribute("class", "stroke-svg");
     svg.setAttribute("aria-hidden", "true");
+    svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
 
     const shapes = Array.from(
       svg.querySelectorAll('g[id^="kvg:StrokePaths"] path, g[id^="kvg:StrokePaths"] line, g[id^="kvg:StrokePaths"] polyline, g[id^="kvg:StrokePaths"] polygon, g[id^="kvg:StrokePaths"] rect, g[id^="kvg:StrokePaths"] circle, g[id^="kvg:StrokePaths"] ellipse'),
@@ -485,7 +486,7 @@ function KanjiStrokeAnimator({ kanji }: { kanji: string }) {
     shapes.forEach((shape, index) => {
       shape.style.fill = "none";
       shape.style.stroke = strokePalette[index % strokePalette.length];
-      shape.style.strokeWidth = "5";
+      shape.style.strokeWidth = "2.4";
       shape.style.strokeLinecap = "round";
       shape.style.strokeLinejoin = "round";
       shape.style.opacity = "1";

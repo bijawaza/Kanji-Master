@@ -867,15 +867,69 @@ export default function KanjiMasterApp({
   }, [selectedCalendarDay, selectedCalendarMonth, selectedCalendarSection]);
 
   useEffect(() => {
-    const onClick = (e: MouseEvent) => {
-      const target = e.target as HTMLElement | null;
-      const word = target?.closest(".kanji-word") as HTMLElement | null;
-      if (!word) return;
+    let lastTouchToggleAt = 0;
+    let touchStartX = 0;
+    let touchStartY = 0;
+
+    const findWord = (target: EventTarget | null) => {
+      if (!target) return null;
+
+      const element =
+        target instanceof HTMLElement
+          ? target
+          : target instanceof Text
+            ? target.parentElement
+            : null;
+
+      return element?.closest(".kanji-word") as HTMLElement | null;
+    };
+
+    const toggleWord = (target: EventTarget | null) => {
+      const word = findWord(target);
+      if (!word) return false;
+
+      const selection = window.getSelection?.();
+      if (selection && selection.toString().trim()) return false;
+
       word.classList.toggle("show-furigana");
+      return true;
+    };
+
+    const onClick = (e: MouseEvent) => {
+      if (Date.now() - lastTouchToggleAt < 500) return;
+      toggleWord(e.target);
+    };
+
+    const onTouchStart = (e: TouchEvent) => {
+      const touch = e.changedTouches[0];
+      if (!touch) return;
+      touchStartX = touch.clientX;
+      touchStartY = touch.clientY;
+    };
+
+    const onTouchEnd = (e: TouchEvent) => {
+      const touch = e.changedTouches[0];
+      if (!touch) return;
+
+      const moved =
+        Math.abs(touch.clientX - touchStartX) > 10 ||
+        Math.abs(touch.clientY - touchStartY) > 10;
+      if (moved) return;
+
+      if (toggleWord(e.target)) {
+        lastTouchToggleAt = Date.now();
+        e.preventDefault();
+      }
     };
 
     document.addEventListener("click", onClick);
-    return () => document.removeEventListener("click", onClick);
+    document.addEventListener("touchstart", onTouchStart, { passive: true });
+    document.addEventListener("touchend", onTouchEnd, { passive: false });
+    return () => {
+      document.removeEventListener("click", onClick);
+      document.removeEventListener("touchstart", onTouchStart);
+      document.removeEventListener("touchend", onTouchEnd);
+    };
   }, []);
 
   useEffect(() => {
@@ -1408,6 +1462,19 @@ export default function KanjiMasterApp({
               <p className="sub">
                 Chọn cấp độ và học Kanji theo từng chủ đề, bài bổ sung và bài tập.
               </p>
+
+              <div className="mobile-level-picker" aria-label="Chọn cấp độ JLPT">
+                {JLPT_LEVELS.map((level) => (
+                  <button
+                    key={level.key}
+                    type="button"
+                    className={`mobile-level-chip ${selectedLevel === level.key ? "active" : ""}`}
+                    onClick={() => chooseLevel(level.key)}
+                  >
+                    <span>{level.key}</span>
+                  </button>
+                ))}
+              </div>
 
               <div className="section-head">
                 <h2>{`Chủ đề ${selectedLevel}`}</h2>

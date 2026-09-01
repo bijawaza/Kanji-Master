@@ -1,0 +1,2784 @@
+{
+  "version": "1.0",
+  "language": "ja",
+  "content_type": "kanji",
+  "topic": "時間",
+  "items": [
+    {
+      "kanji": "時",
+      "han_viet": "Thì, Thời",
+      "kun_reading": [
+        "とき",
+        "と"
+      ],
+      "on_reading": [
+        "ジ"
+      ],
+      "topic": "時間",
+      "examples": [
+        {
+          "sentence": "暇 な 時（とき）、本 を 読 みます。",
+          "meaning_vi": "Khi rảnh, tôi đọc sách.",
+          "vocabulary": [
+            "時（とき）= lúc, khi"
+          ]
+        },
+        {
+          "sentence": "新 しい 時計（とけい）を 買 いました。",
+          "meaning_vi": "Tôi đã mua một chiếc đồng hồ mới.",
+          "vocabulary": [
+            "時計（とけい）= đồng hồ"
+          ]
+        },
+        {
+          "sentence": "毎朝 七時（しちじ）に 起 きます。",
+          "meaning_vi": "Mỗi sáng tôi thức dậy lúc 7 giờ.",
+          "vocabulary": [
+            "七時（しちじ）= 7 giờ"
+          ]
+        },
+        {
+          "sentence": "毎日 一時間（いちじかん）日本語 を 勉強 します。",
+          "meaning_vi": "Mỗi ngày tôi học tiếng Nhật một tiếng.",
+          "vocabulary": [
+            "一時間（いちじかん）= một tiếng, một giờ"
+          ]
+        },
+        {
+          "sentence": "昼休 みの 時間（じかん）は 一時間 です。",
+          "meaning_vi": "Thời gian nghỉ trưa là một tiếng.",
+          "vocabulary": [
+            "時間（じかん）= thời gian"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "時",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "とき"
+                },
+                {
+                  "id": "b",
+                  "text": "じ"
+                },
+                {
+                  "id": "c",
+                  "text": "とけ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "時計",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じけい"
+                },
+                {
+                  "id": "b",
+                  "text": "とけい"
+                },
+                {
+                  "id": "c",
+                  "text": "ときけい"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "七時",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ななじ"
+                },
+                {
+                  "id": "b",
+                  "text": "しちじ"
+                },
+                {
+                  "id": "c",
+                  "text": "しちとき"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "時間",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じかん"
+                },
+                {
+                  "id": "b",
+                  "text": "ときかん"
+                },
+                {
+                  "id": "c",
+                  "text": "じけん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "一時間",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いちときかん"
+                },
+                {
+                  "id": "b",
+                  "text": "いちじけん"
+                },
+                {
+                  "id": "c",
+                  "text": "いちじかん"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "暇 な 時（じ）、本 を 読 みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "暇 な 時（とき）、本 を 読 みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "暇 な 時（とけ）、本 を 読 みます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "新 しい 時計（とけい）を 買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "新 しい 時計（じけい）を 買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "新 しい 時計（ときけい）を 買 いました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎朝 七時（ななじ）に 起 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎朝 七時（しちとき）に 起 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎朝 七時（しちじ）に 起 きます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 一時間（いちじけん）日本語 を 勉強 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 一時間（いちじかん）日本語 を 勉強 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 一時間（いちときかん）日本語 を 勉強 します。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "昼休 みの 時間（じかん）は 一時間 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "昼休 みの 時間（ときかん）は 一時間 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "昼休 みの 時間（じけん）は 一時間 です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "時間（じけん）が ありません。"
+                },
+                {
+                  "id": "B",
+                  "text": "時間（ときかん）が ありません。"
+                },
+                {
+                  "id": "C",
+                  "text": "時間（じかん）が ありません。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "寝 る 時（とき）、電気 を 消 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "寝 る 時（じ）、電気 を 消 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "寝 る 時（とけ）、電気 を 消 します。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "時計（じけい）を 見 てください。"
+                },
+                {
+                  "id": "B",
+                  "text": "時計（とけい）を 見 てください。"
+                },
+                {
+                  "id": "C",
+                  "text": "時計（ときけい）を 見 てください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 は 九時（くじ）からです。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 は 九時（きゅうじ）からです。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 は 九時（きゅうとき）からです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 まで 一時間（いちときかん）かかります。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 まで 一時間（いちじかん）かかります。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 まで 一時間（いちじけん）かかります。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "間",
+      "han_viet": "Gian",
+      "kun_reading": [
+        "あいだ",
+        "ま"
+      ],
+      "on_reading": [
+        "カン"
+      ],
+      "topic": "時間",
+      "examples": [
+        {
+          "sentence": "学校 と 駅 の 間（あいだ）に 公園 が あります。",
+          "meaning_vi": "Giữa trường học và nhà ga có một công viên.",
+          "vocabulary": [
+            "間（あいだ）= giữa, khoảng giữa"
+          ]
+        },
+        {
+          "sentence": "少 し 間（ま）を あけてください。",
+          "meaning_vi": "Hãy để một khoảng trống nhỏ.",
+          "vocabulary": [
+            "間（ま）= khoảng, khoảng cách"
+          ]
+        },
+        {
+          "sentence": "毎日 二時間（にじかん）日本語 を 勉強 します。",
+          "meaning_vi": "Mỗi ngày tôi học tiếng Nhật hai tiếng.",
+          "vocabulary": [
+            "二時間（にじかん）= hai tiếng, hai giờ"
+          ]
+        },
+        {
+          "sentence": "日本 に 一週間（いっしゅうかん）いました。",
+          "meaning_vi": "Tôi đã ở Nhật một tuần.",
+          "vocabulary": [
+            "一週間（いっしゅうかん）= một tuần"
+          ]
+        },
+        {
+          "sentence": "昼休 みの 時間（じかん）は 一時間 です。",
+          "meaning_vi": "Thời gian nghỉ trưa là một tiếng.",
+          "vocabulary": [
+            "時間（じかん）= thời gian"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "間",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あいだ"
+                },
+                {
+                  "id": "b",
+                  "text": "かん"
+                },
+                {
+                  "id": "c",
+                  "text": "あいた"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "間をあける",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あいだを あける"
+                },
+                {
+                  "id": "b",
+                  "text": "まを あける"
+                },
+                {
+                  "id": "c",
+                  "text": "かんを あける"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "二時間",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "にじかん"
+                },
+                {
+                  "id": "b",
+                  "text": "にじま"
+                },
+                {
+                  "id": "c",
+                  "text": "にじあいだ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "一週間",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いちしゅうかん"
+                },
+                {
+                  "id": "b",
+                  "text": "いっしゅうかん"
+                },
+                {
+                  "id": "c",
+                  "text": "いっしゅうま"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "時間",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じかん"
+                },
+                {
+                  "id": "b",
+                  "text": "じあいだ"
+                },
+                {
+                  "id": "c",
+                  "text": "じま"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 と 駅 の 間（かん）に 公園 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 と 駅 の 間（ま）に 公園 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 と 駅 の 間（あいだ）に 公園 が あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "少 し 間（ま）を あけてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "少 し 間（あいだ）を あけてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "少 し 間（かん）を あけてください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 二時間（にじま）日本語 を 勉強 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 二時間（にじかん）日本語 を 勉強 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 二時間（にじあいだ）日本語 を 勉強 します。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本 に 一週間（いっしゅうま）いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本 に 一週間（いちしゅうかん）いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本 に 一週間（いっしゅうかん）いました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "昼休 みの 時間（じかん）は 一時間 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "昼休 みの 時間（じま）は 一時間 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "昼休 みの 時間（じあいだ）は 一時間 です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "夏休 みの 間（かん）、毎日 泳 ぎました。"
+                },
+                {
+                  "id": "B",
+                  "text": "夏休 みの 間（あいだ）、毎日 泳 ぎました。"
+                },
+                {
+                  "id": "C",
+                  "text": "夏休 みの 間（ま）、毎日 泳 ぎました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "電車 が 来 るまで 少 し 時間（じかん）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "電車 が 来 るまで 少 し 時間（じま）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "電車 が 来 るまで 少 し 時間（じあいだ）が あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "東京 から 大阪 まで 三時間（さんじま）かかります。"
+                },
+                {
+                  "id": "B",
+                  "text": "東京 から 大阪 まで 三時間（さんじかん）かかります。"
+                },
+                {
+                  "id": "C",
+                  "text": "東京 から 大阪 まで 三時間（さんじあいだ）かかります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "二人 の 間（かん）に 机 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "二人 の 間（ま）に 机 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "二人 の 間（あいだ）に 机 が あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "一週間（いっしゅうかん）学校 を 休 みました。"
+                },
+                {
+                  "id": "B",
+                  "text": "一週間（いっしゅうま）学校 を 休 みました。"
+                },
+                {
+                  "id": "C",
+                  "text": "一週間（いちしゅうかん）学校 を 休 みました。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "半",
+      "han_viet": "Bán",
+      "kun_reading": [],
+      "on_reading": [
+        "ハン"
+      ],
+      "topic": "時間",
+      "examples": [
+        {
+          "sentence": "毎朝 七時半（しちじはん）に 起 きます。",
+          "meaning_vi": "Mỗi sáng tôi thức dậy lúc 7 giờ rưỡi.",
+          "vocabulary": [
+            "七時半（しちじはん）= 7 giờ 30 phút"
+          ]
+        },
+        {
+          "sentence": "学校 まで 一時間半（いちじかんはん）かかります。",
+          "meaning_vi": "Đến trường mất một tiếng rưỡi.",
+          "vocabulary": [
+            "一時間半（いちじかんはん）= một tiếng rưỡi"
+          ]
+        },
+        {
+          "sentence": "ケーキを 半分（はんぶん）食 べました。",
+          "meaning_vi": "Tôi đã ăn một nửa chiếc bánh.",
+          "vocabulary": [
+            "半分（はんぶん）= một nửa, phân nửa"
+          ]
+        },
+        {
+          "sentence": "日本 に 半年（はんとし）住 んでいました。",
+          "meaning_vi": "Tôi đã sống ở Nhật nửa năm.",
+          "vocabulary": [
+            "半年（はんとし）= nửa năm, sáu tháng"
+          ]
+        },
+        {
+          "sentence": "九時半（くじはん）に 会社 へ 行 きます。",
+          "meaning_vi": "Tôi đi đến công ty lúc 9 giờ 30 phút.",
+          "vocabulary": [
+            "九時半（くじはん）= 9 giờ 30 phút"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "七時半",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しちじはん"
+                },
+                {
+                  "id": "b",
+                  "text": "ななじはん"
+                },
+                {
+                  "id": "c",
+                  "text": "しちじぶん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "一時間半",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いちじかんぶん"
+                },
+                {
+                  "id": "b",
+                  "text": "いちじかんはん"
+                },
+                {
+                  "id": "c",
+                  "text": "いちじはんかん"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "半分",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はんぶん"
+                },
+                {
+                  "id": "b",
+                  "text": "はんぷん"
+                },
+                {
+                  "id": "c",
+                  "text": "はんふん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "半年",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はんねん"
+                },
+                {
+                  "id": "b",
+                  "text": "はんとし"
+                },
+                {
+                  "id": "c",
+                  "text": "はんどし"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "九時半",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きゅうじはん"
+                },
+                {
+                  "id": "b",
+                  "text": "くじぶん"
+                },
+                {
+                  "id": "c",
+                  "text": "くじはん"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎朝 七時半（しちじはん）に 起 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎朝 七時半（ななじはん）に 起 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎朝 七時半（しちじぶん）に 起 きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 まで 一時間半（いちじはんかん）かかります。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 まで 一時間半（いちじかんぶん）かかります。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 まで 一時間半（いちじかんはん）かかります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ケーキを 半分（はんぷん）食 べました。"
+                },
+                {
+                  "id": "B",
+                  "text": "ケーキを 半分（はんぶん）食 べました。"
+                },
+                {
+                  "id": "C",
+                  "text": "ケーキを 半分（はんふん）食 べました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本 に 半年（はんとし）住 んでいました。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本 に 半年（はんどし）住 んでいました。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本 に 半年（はんねん）住 んでいました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "九時半（きゅうじはん）に 会社 へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "九時半（くじはん）に 会社 へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "九時半（くじぶん）に 会社 へ 行 きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "りんごを 半分（はんぶん）に 切 りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "りんごを 半分（はんぷん）に 切 りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "りんごを 半分（はんふん）に 切 りました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "映画 は 二時間半（にじかんぶん）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "映画 は 二時間半（にじかんはん）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "映画 は 二時間半（にじはんかん）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "八時半（はちじぶん）に 家 を 出 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "八時半（はちじはん）に 家 を 出 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "八時半（はちじばん）に 家 を 出 ます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "パンを 半分（はんぶん）ください。"
+                },
+                {
+                  "id": "B",
+                  "text": "パンを 半分（はんぷん）ください。"
+                },
+                {
+                  "id": "C",
+                  "text": "パンを 半分（はんふん）ください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本語 を 半年（はんどし）勉強 しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本語 を 半年（はんねん）勉強 しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本語 を 半年（はんとし）勉強 しました。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "分",
+      "han_viet": "Phân, Phần, Phận",
+      "kun_reading": [
+        "わ - ける"
+      ],
+      "on_reading": [
+        "フン",
+        "ブン",
+        "（-プン）"
+      ],
+      "topic": "時間",
+      "examples": [
+        {
+          "sentence": "駅 まで 十分（じゅっぷん）かかります。",
+          "meaning_vi": "Đến nhà ga mất 10 phút.",
+          "vocabulary": [
+            "十分（じゅっぷん）= 10 phút"
+          ]
+        },
+        {
+          "sentence": "毎朝 六時五分（ろくじごふん）に 起 きます。",
+          "meaning_vi": "Mỗi sáng tôi thức dậy lúc 6 giờ 5 phút.",
+          "vocabulary": [
+            "五分（ごふん）= 5 phút"
+          ]
+        },
+        {
+          "sentence": "ケーキを 半分（はんぶん）食 べました。",
+          "meaning_vi": "Tôi đã ăn một nửa chiếc bánh.",
+          "vocabulary": [
+            "半分（はんぶん）= một nửa, phân nửa"
+          ]
+        },
+        {
+          "sentence": "この 仕事 は 二人 で 分（わ）けます。",
+          "meaning_vi": "Công việc này được chia cho hai người.",
+          "vocabulary": [
+            "分（わ）ける = chia, phân chia"
+          ]
+        },
+        {
+          "sentence": "先生 の 話 が よく 分（わ）かりました。",
+          "meaning_vi": "Tôi đã hiểu rõ lời của giáo viên.",
+          "vocabulary": [
+            "分（わ）かる = hiểu"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "五分",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ごぷん"
+                },
+                {
+                  "id": "b",
+                  "text": "ごふん"
+                },
+                {
+                  "id": "c",
+                  "text": "ごぶん"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 2,
+              "question": "十分",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じゅっぷん"
+                },
+                {
+                  "id": "b",
+                  "text": "じゅうふん"
+                },
+                {
+                  "id": "c",
+                  "text": "じゅうぶん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 3,
+              "question": "半分",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "はんふん"
+                },
+                {
+                  "id": "b",
+                  "text": "はんぷん"
+                },
+                {
+                  "id": "c",
+                  "text": "はんぶん"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "分ける",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ぶんける"
+                },
+                {
+                  "id": "b",
+                  "text": "わける"
+                },
+                {
+                  "id": "c",
+                  "text": "ふんける"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "分かる",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "わかる"
+                },
+                {
+                  "id": "b",
+                  "text": "ぶんかる"
+                },
+                {
+                  "id": "c",
+                  "text": "ふんかる"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 まで 五分（ごぷん）かかります。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 まで 五分（ごふん）かかります。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 まで 五分（ごぶん）かかります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 まで 十分（じゅうふん）かかります。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 まで 十分（じゅうぶん）かかります。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 まで 十分（じゅっぷん）かかります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ケーキを 半分（はんぶん）食 べました。"
+                },
+                {
+                  "id": "B",
+                  "text": "ケーキを 半分（はんぷん）食 べました。"
+                },
+                {
+                  "id": "C",
+                  "text": "ケーキを 半分（はんふん）食 べました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 仕事 は 二人 で 分（ぶん）けます。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 仕事 は 二人 で 分（わ）けます。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 仕事 は 二人 で 分（ふん）けます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "先生 の 話 が よく 分（ふん）かりました。"
+                },
+                {
+                  "id": "B",
+                  "text": "先生 の 話 が よく 分（ぶん）かりました。"
+                },
+                {
+                  "id": "C",
+                  "text": "先生 の 話 が よく 分（わ）かりました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "電車 で 駅 まで 三分（さんぷん）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "電車 で 駅 まで 三分（さんふん）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "電車 で 駅 まで 三分（さんぶん）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "七時 十五分（じゅうごぷん）に 家 を 出 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "七時 十五分（じゅうごふん）に 家 を 出 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "七時 十五分（じゅうごぶん）に 家 を 出 ます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "りんごを 二人 で 分（わ）けました。"
+                },
+                {
+                  "id": "B",
+                  "text": "りんごを 二人 で 分（ぶん）けました。"
+                },
+                {
+                  "id": "C",
+                  "text": "りんごを 二人 で 分（ぷん）けました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 問題 は よく 分（ぶん）かりません。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 問題 は よく 分（わ）かりません。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 問題 は よく 分（ふん）かりません。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "パンを 半分（はんぷん）ください。"
+                },
+                {
+                  "id": "B",
+                  "text": "パンを 半分（はんふん）ください。"
+                },
+                {
+                  "id": "C",
+                  "text": "パンを 半分（はんぶん）ください。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "今",
+      "han_viet": "Kim",
+      "kun_reading": [
+        "いま"
+      ],
+      "on_reading": [
+        "コン"
+      ],
+      "topic": "時間",
+      "examples": [
+        {
+          "sentence": "今（いま）、日本語 を 勉強 しています。",
+          "meaning_vi": "Bây giờ tôi đang học tiếng Nhật.",
+          "vocabulary": [
+            "今（いま）= bây giờ, hiện tại"
+          ]
+        },
+        {
+          "sentence": "今日（きょう）は とても 暑 いです。",
+          "meaning_vi": "Hôm nay trời rất nóng.",
+          "vocabulary": [
+            "今日（きょう）= hôm nay"
+          ]
+        },
+        {
+          "sentence": "今朝（けさ）六時 に 起 きました。",
+          "meaning_vi": "Sáng nay tôi đã thức dậy lúc 6 giờ.",
+          "vocabulary": [
+            "今朝（けさ）= sáng nay"
+          ]
+        },
+        {
+          "sentence": "今週（こんしゅう）は 仕事 が 忙 しいです。",
+          "meaning_vi": "Tuần này công việc bận rộn.",
+          "vocabulary": [
+            "今週（こんしゅう）= tuần này"
+          ]
+        },
+        {
+          "sentence": "今月（こんげつ）日本 へ 旅行 します。",
+          "meaning_vi": "Tháng này tôi sẽ đi du lịch Nhật Bản.",
+          "vocabulary": [
+            "今月（こんげつ）= tháng này"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "今",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "いま"
+                },
+                {
+                  "id": "b",
+                  "text": "こん"
+                },
+                {
+                  "id": "c",
+                  "text": "きん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "今日",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こんじつ"
+                },
+                {
+                  "id": "b",
+                  "text": "きょう"
+                },
+                {
+                  "id": "c",
+                  "text": "いまひ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "今朝",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "けさ"
+                },
+                {
+                  "id": "b",
+                  "text": "こんあさ"
+                },
+                {
+                  "id": "c",
+                  "text": "いまあさ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "今週",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きんしゅう"
+                },
+                {
+                  "id": "b",
+                  "text": "いましゅう"
+                },
+                {
+                  "id": "c",
+                  "text": "こんしゅう"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "今月",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こんげつ"
+                },
+                {
+                  "id": "b",
+                  "text": "きんげつ"
+                },
+                {
+                  "id": "c",
+                  "text": "いまつき"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今（こん）、日本語 を 勉強 しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "今（いま）、日本語 を 勉強 しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "今（きん）、日本語 を 勉強 しています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日（きょう）は とても 暑 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日（こんじつ）は とても 暑 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日（いまひ）は とても 暑 いです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今朝（こんあさ）六時 に 起 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "今朝（いまあさ）六時 に 起 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "今朝（けさ）六時 に 起 きました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今週（きんしゅう）は 仕事 が 忙 しいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "今週（こんしゅう）は 仕事 が 忙 しいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "今週（いましゅう）は 仕事 が 忙 しいです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今月（こんげつ）日本 へ 旅行 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "今月（きんげつ）日本 へ 旅行 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "今月（いまつき）日本 へ 旅行 します。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今（きん）、何時 ですか。"
+                },
+                {
+                  "id": "B",
+                  "text": "今（こん）、何時 ですか。"
+                },
+                {
+                  "id": "C",
+                  "text": "今（いま）、何時 ですか。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日（いまひ）は 学校 が 休 みです。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日（きょう）は 学校 が 休 みです。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日（こんじつ）は 学校 が 休 みです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今朝（けさ）パンを 食 べました。"
+                },
+                {
+                  "id": "B",
+                  "text": "今朝（いまあさ）パンを 食 べました。"
+                },
+                {
+                  "id": "C",
+                  "text": "今朝（こんあさ）パンを 食 べました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今週（いましゅう）友達 と 映画 を 見 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "今週（きんしゅう）友達 と 映画 を 見 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "今週（こんしゅう）友達 と 映画 を 見 ます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今月（いまつき）は 仕事 が 多 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "今月（こんげつ）は 仕事 が 多 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "今月（きんげつ）は 仕事 が 多 いです。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "何",
+      "han_viet": "Hà",
+      "kun_reading": [
+        "なに",
+        "なん"
+      ],
+      "on_reading": [],
+      "topic": "時間",
+      "examples": [
+        {
+          "sentence": "これは 何（なん）ですか。",
+          "meaning_vi": "Đây là cái gì?",
+          "vocabulary": [
+            "何（なん）= cái gì"
+          ]
+        },
+        {
+          "sentence": "今日 は 何（なに）を 食 べますか。",
+          "meaning_vi": "Hôm nay bạn sẽ ăn gì?",
+          "vocabulary": [
+            "何（なに）= cái gì"
+          ]
+        },
+        {
+          "sentence": "今 何時（なんじ）ですか。",
+          "meaning_vi": "Bây giờ là mấy giờ?",
+          "vocabulary": [
+            "何時（なんじ）= mấy giờ"
+          ]
+        },
+        {
+          "sentence": "家族 は 何人（なんにん）ですか。",
+          "meaning_vi": "Gia đình bạn có mấy người?",
+          "vocabulary": [
+            "何人（なんにん）= mấy người, bao nhiêu người"
+          ]
+        },
+        {
+          "sentence": "今日 は 何曜日（なんようび）ですか。",
+          "meaning_vi": "Hôm nay là thứ mấy?",
+          "vocabulary": [
+            "何曜日（なんようび）= thứ mấy"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "何",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "なに"
+                },
+                {
+                  "id": "b",
+                  "text": "な"
+                },
+                {
+                  "id": "c",
+                  "text": "なり"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "何ですか",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "なにですか"
+                },
+                {
+                  "id": "b",
+                  "text": "なんですか"
+                },
+                {
+                  "id": "c",
+                  "text": "なんにですか"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "何時",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "なにじ"
+                },
+                {
+                  "id": "b",
+                  "text": "なんじ"
+                },
+                {
+                  "id": "c",
+                  "text": "なんとき"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "何人",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "なんにん"
+                },
+                {
+                  "id": "b",
+                  "text": "なににん"
+                },
+                {
+                  "id": "c",
+                  "text": "なんじん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "何曜日",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "なにようび"
+                },
+                {
+                  "id": "b",
+                  "text": "なんようび"
+                },
+                {
+                  "id": "c",
+                  "text": "なんしゅうび"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "これは 何（なに）ですか。"
+                },
+                {
+                  "id": "B",
+                  "text": "これは 何（なん）ですか。"
+                },
+                {
+                  "id": "C",
+                  "text": "これは 何（な）ですか。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 は 何（なん）を 食 べますか。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 は 何（な）を 食 べますか。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 は 何（なに）を 食 べますか。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今 何時（なんじ）ですか。"
+                },
+                {
+                  "id": "B",
+                  "text": "今 何時（なにじ）ですか。"
+                },
+                {
+                  "id": "C",
+                  "text": "今 何時（なんとき）ですか。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "家族 は 何人（なににん）ですか。"
+                },
+                {
+                  "id": "B",
+                  "text": "家族 は 何人（なんにん）ですか。"
+                },
+                {
+                  "id": "C",
+                  "text": "家族 は 何人（なんじん）ですか。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 は 何曜日（なにようび）ですか。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 は 何曜日（なんしゅうび）ですか。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 は 何曜日（なんようび）ですか。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "箱 の 中 に 何（なん）が ありますか。"
+                },
+                {
+                  "id": "B",
+                  "text": "箱 の 中 に 何（なに）が ありますか。"
+                },
+                {
+                  "id": "C",
+                  "text": "箱 の 中 に 何（な）が ありますか。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "朝ご飯 は 何（なに）を 飲 みましたか。"
+                },
+                {
+                  "id": "B",
+                  "text": "朝ご飯 は 何（なん）を 飲 みましたか。"
+                },
+                {
+                  "id": "C",
+                  "text": "朝ご飯 は 何（な）を 飲 みましたか。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 は 何時（なにじ）からですか。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 は 何時（なんじ）からですか。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 は 何時（なんとき）からですか。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "教室 に 学生 が 何人（なんにん）いますか。"
+                },
+                {
+                  "id": "B",
+                  "text": "教室 に 学生 が 何人（なににん）いますか。"
+                },
+                {
+                  "id": "C",
+                  "text": "教室 に 学生 が 何人（なんじん）いますか。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "明日 は 何曜日（なにようび）ですか。"
+                },
+                {
+                  "id": "B",
+                  "text": "明日 は 何曜日（なんようび）ですか。"
+                },
+                {
+                  "id": "C",
+                  "text": "明日 は 何曜日（なんしゅうび）ですか。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "夕",
+      "han_viet": "Tịch",
+      "kun_reading": [
+        "ゆう"
+      ],
+      "on_reading": [],
+      "topic": "時間",
+      "examples": [
+        {
+          "sentence": "夕方（ゆうがた）、友達 と 公園 を 散歩 します。",
+          "meaning_vi": "Chiều tối, tôi đi dạo trong công viên với bạn.",
+          "vocabulary": [
+            "夕方（ゆうがた）= chiều tối, chập tối"
+          ]
+        },
+        {
+          "sentence": "今日 の 夕食（ゆうしょく）は カレーです。",
+          "meaning_vi": "Bữa tối hôm nay là cà ri.",
+          "vocabulary": [
+            "夕食（ゆうしょく）= bữa tối"
+          ]
+        },
+        {
+          "sentence": "海 で きれいな 夕日（ゆうひ）を 見 ました。",
+          "meaning_vi": "Tôi đã ngắm hoàng hôn đẹp ở biển.",
+          "vocabulary": [
+            "夕日（ゆうひ）= mặt trời chiều, hoàng hôn"
+          ]
+        },
+        {
+          "sentence": "毎日 夕方（ゆうがた）六時 に 家 へ 帰 ります。",
+          "meaning_vi": "Mỗi ngày vào khoảng chiều tối, tôi về nhà lúc 6 giờ.",
+          "vocabulary": [
+            "夕方（ゆうがた）= chiều tối, chập tối"
+          ]
+        },
+        {
+          "sentence": "家族 と 一緒 に 夕食（ゆうしょく）を 食 べます。",
+          "meaning_vi": "Tôi ăn tối cùng gia đình.",
+          "vocabulary": [
+            "夕食（ゆうしょく）= bữa tối"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "夕方",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ゆうがた"
+                },
+                {
+                  "id": "b",
+                  "text": "ゆがた"
+                },
+                {
+                  "id": "c",
+                  "text": "せきがた"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "夕食",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "せきしょく"
+                },
+                {
+                  "id": "b",
+                  "text": "ゆうしょく"
+                },
+                {
+                  "id": "c",
+                  "text": "ゆうじき"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "夕日",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ゆうひ"
+                },
+                {
+                  "id": "b",
+                  "text": "ゆうび"
+                },
+                {
+                  "id": "c",
+                  "text": "せきひ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "夕方六時",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ゆがた ろくじ"
+                },
+                {
+                  "id": "b",
+                  "text": "せきがた ろくじ"
+                },
+                {
+                  "id": "c",
+                  "text": "ゆうがた ろくじ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "今日の夕食",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きょうの ゆうしょく"
+                },
+                {
+                  "id": "b",
+                  "text": "きょうの せきしょく"
+                },
+                {
+                  "id": "c",
+                  "text": "きょうの ゆうじき"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "夕方（ゆがた）、友達 と 公園 を 散歩 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "夕方（ゆうがた）、友達 と 公園 を 散歩 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "夕方（せきがた）、友達 と 公園 を 散歩 します。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 の 夕食（せきしょく）は カレーです。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 の 夕食（ゆうじき）は カレーです。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 の 夕食（ゆうしょく）は カレーです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "海 で きれいな 夕日（ゆうひ）を 見 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "海 で きれいな 夕日（せきひ）を 見 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "海 で きれいな 夕日（ゆうび）を 見 ました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 夕方（せきがた）六時 に 家 へ 帰 ります。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 夕方（ゆうがた）六時 に 家 へ 帰 ります。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 夕方（ゆがた）六時 に 家 へ 帰 ります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "家族 と 一緒 に 夕食（ゆうしょく）を 食 べます。"
+                },
+                {
+                  "id": "B",
+                  "text": "家族 と 一緒 に 夕食（せきしょく）を 食 べます。"
+                },
+                {
+                  "id": "C",
+                  "text": "家族 と 一緒 に 夕食（ゆうじき）を 食 べます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "夕方（ゆがた）から 雨 が 降 りました。"
+                },
+                {
+                  "id": "B",
+                  "text": "夕方（せきがた）から 雨 が 降 りました。"
+                },
+                {
+                  "id": "C",
+                  "text": "夕方（ゆうがた）から 雨 が 降 りました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "山 から 夕日（ゆうひ）を 見 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "山 から 夕日（ゆうび）を 見 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "山 から 夕日（せきひ）を 見 ました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "夕食（せきしょく）の 後 で テレビを 見 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "夕食（ゆうしょく）の 後 で テレビを 見 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "夕食（ゆうじき）の 後 で テレビを 見 ます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "夕方（ゆうがた）に スーパーへ 買 い物 に 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "夕方（せきがた）に スーパーへ 買 い物 に 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "夕方（ゆがた）に スーパーへ 買 い物 に 行 きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 は 七時 に 夕食（せきしょく）を 食 べます。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 は 七時 に 夕食（ゆうじき）を 食 べます。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 は 七時 に 夕食（ゆうしょく）を 食 べます。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "方",
+      "han_viet": "Phương",
+      "kun_reading": [
+        "かた",
+        "（-がた）"
+      ],
+      "on_reading": [
+        "ホウ"
+      ],
+      "topic": "時間",
+      "examples": [
+        {
+          "sentence": "あの 方（かた）は 日本語 の 先生 です。",
+          "meaning_vi": "Vị kia là giáo viên tiếng Nhật.",
+          "vocabulary": [
+            "方（かた）= vị, người (cách nói lịch sự)"
+          ]
+        },
+        {
+          "sentence": "この 漢字 の 読み方（よみかた）を 教 えてください。",
+          "meaning_vi": "Hãy chỉ cho tôi cách đọc chữ Kanji này.",
+          "vocabulary": [
+            "読み方（よみかた）= cách đọc"
+          ]
+        },
+        {
+          "sentence": "駅 は あの 方（ほう）に あります。",
+          "meaning_vi": "Nhà ga ở phía đằng kia.",
+          "vocabulary": [
+            "方（ほう）= phía, hướng"
+          ]
+        },
+        {
+          "sentence": "夕方（ゆうがた）、友達 と 公園 を 散歩 します。",
+          "meaning_vi": "Chiều tối, tôi đi dạo trong công viên với bạn.",
+          "vocabulary": [
+            "夕方（ゆうがた）= chiều tối, chập tối"
+          ]
+        },
+        {
+          "sentence": "朝、駅 の 方向（ほうこう）へ 歩 きます。",
+          "meaning_vi": "Buổi sáng, tôi đi bộ về hướng nhà ga.",
+          "vocabulary": [
+            "方向（ほうこう）= phương hướng, hướng"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "方",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かた"
+                },
+                {
+                  "id": "b",
+                  "text": "がた"
+                },
+                {
+                  "id": "c",
+                  "text": "こう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "読み方",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "よみほう"
+                },
+                {
+                  "id": "b",
+                  "text": "よみかた"
+                },
+                {
+                  "id": "c",
+                  "text": "よみがた"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "夕方",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ゆうほう"
+                },
+                {
+                  "id": "b",
+                  "text": "ゆうかた"
+                },
+                {
+                  "id": "c",
+                  "text": "ゆうがた"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "方向",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ほうこう"
+                },
+                {
+                  "id": "b",
+                  "text": "かたこう"
+                },
+                {
+                  "id": "c",
+                  "text": "ほうごう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "使い方",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "つかいほう"
+                },
+                {
+                  "id": "b",
+                  "text": "つかいかた"
+                },
+                {
+                  "id": "c",
+                  "text": "つかいがた"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 方（ほう）は 日本語 の 先生 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 方（かた）は 日本語 の 先生 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 方（がた）は 日本語 の 先生 です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 漢字 の 読み方（よみかた）を 教 えてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 漢字 の 読み方（よみほう）を 教 えてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 漢字 の 読み方（よみがた）を 教 えてください。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 は あちらの 方（かた）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 は あちらの 方（がた）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 は あちらの 方（ほう）です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この パソコンの 使い方（つかいほう）が 分 かりません。"
+                },
+                {
+                  "id": "B",
+                  "text": "この パソコンの 使い方（つかいかた）が 分 かりません。"
+                },
+                {
+                  "id": "C",
+                  "text": "この パソコンの 使い方（つかいがた）が 分 かりません。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "夕方（ゆうがた）に スーパーへ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "夕方（ゆうかた）に スーパーへ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "夕方（ゆうほう）に スーパーへ 行 きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 方向（かたこう）へ 歩 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 方向（ほうこう）へ 歩 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 方向（ほうごう）へ 歩 きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 料理 の 作り方（つくりがた）を 教 えてください。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 料理 の 作り方（つくりほう）を 教 えてください。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 料理 の 作り方（つくりかた）を 教 えてください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "電車 の 方（ほう）が バスより 速 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "電車 の 方（かた）が バスより 速 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "電車 の 方（がた）が バスより 速 いです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "あの 方（がた）は 私 の 父 の 友達 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "あの 方（かた）は 私 の 父 の 友達 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "あの 方（ほう）は 私 の 父 の 友達 です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "名前 の 書き方（かきほう）が 分 かりません。"
+                },
+                {
+                  "id": "B",
+                  "text": "名前 の 書き方（かきがた）が 分 かりません。"
+                },
+                {
+                  "id": "C",
+                  "text": "名前 の 書き方（かきかた）が 分 かりません。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

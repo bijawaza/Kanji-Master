@@ -12,6 +12,7 @@ import familyThumbnail from "../data/thumbnail/家族.png";
 import verbsThumbnail from "../data/thumbnail/動詞.png";
 import foodThumbnail from "../data/thumbnail/たべもの.png";
 import townThumbnail from "../data/thumbnail/町.png";
+import timeThumbnail from "../data/thumbnail/時間.png";
 
 export type KanjiExample = {
   sentence: string;
@@ -237,6 +238,12 @@ const TOPIC_META: Record<string, TopicMeta> = {
     title: "町",
     description: "Phố xá, phương hướng và địa điểm trong thị trấn",
     thumbnail: townThumbnail,
+  },
+  "時間": {
+    icon: "JIKAN",
+    title: "時間",
+    description: "Thời gian, giờ giấc và cách nói mốc thời gian cơ bản",
+    thumbnail: timeThumbnail,
   },
 };
 

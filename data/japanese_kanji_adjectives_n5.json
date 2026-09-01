@@ -1,0 +1,2784 @@
+{
+  "version": "1.0",
+  "language": "ja",
+  "content_type": "kanji",
+  "items": [
+    {
+      "kanji": "新",
+      "han_viet": "Tân",
+      "kun_reading": [
+        "あたら - しい"
+      ],
+      "on_reading": [
+        "シン"
+      ],
+      "topic": "けいようし",
+      "examples": [
+        {
+          "sentence": "新（あたら）しい 靴 を 買 いました。",
+          "meaning_vi": "Tôi đã mua đôi giày mới.",
+          "vocabulary": [
+            "新（あたら）しい = mới"
+          ]
+        },
+        {
+          "sentence": "来月 新（あたら）しい 会社 で 働 きます。",
+          "meaning_vi": "Tháng sau tôi sẽ làm việc ở một công ty mới.",
+          "vocabulary": [
+            "新（あたら）しい = mới"
+          ]
+        },
+        {
+          "sentence": "父 は 毎朝 新聞（しんぶん）を 読 みます。",
+          "meaning_vi": "Bố tôi đọc báo mỗi sáng.",
+          "vocabulary": [
+            "新聞（しんぶん）= báo, báo chí"
+          ]
+        },
+        {
+          "sentence": "新年（しんねん）に 家族 と 神社 へ 行 きました。",
+          "meaning_vi": "Vào năm mới, tôi đã đi đền Thần đạo cùng gia đình.",
+          "vocabulary": [
+            "新年（しんねん）= năm mới"
+          ]
+        },
+        {
+          "sentence": "田中 さんは 会社 の 新人（しんじん）です。",
+          "meaning_vi": "Anh/chị Tanaka là nhân viên mới của công ty.",
+          "vocabulary": [
+            "新人（しんじん）= người mới, nhân viên mới"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "新しい",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あたらしい"
+                },
+                {
+                  "id": "b",
+                  "text": "あらしい"
+                },
+                {
+                  "id": "c",
+                  "text": "しんしい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "新聞",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しんもん"
+                },
+                {
+                  "id": "b",
+                  "text": "しんぶん"
+                },
+                {
+                  "id": "c",
+                  "text": "あたらぶん"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "新年",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しんねん"
+                },
+                {
+                  "id": "b",
+                  "text": "あたらねん"
+                },
+                {
+                  "id": "c",
+                  "text": "しんとし"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "新人",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しんにん"
+                },
+                {
+                  "id": "b",
+                  "text": "あたらじん"
+                },
+                {
+                  "id": "c",
+                  "text": "しんじん"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "新しい車",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しんしいくるま"
+                },
+                {
+                  "id": "b",
+                  "text": "あたらしいくるま"
+                },
+                {
+                  "id": "c",
+                  "text": "あらたしいくるま"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "新（あたら）しい 靴 を 買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "新（しん）しい 靴 を 買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "新（あら）しい 靴 を 買 いました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父 は 毎朝 新聞（しんもん）を 読 みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "父 は 毎朝 新聞（しんぶん）を 読 みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "父 は 毎朝 新聞（あたらぶん）を 読 みます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "新年（しんねん）に 家族 と 神社 へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "新年（しんとし）に 家族 と 神社 へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "新年（あたらねん）に 家族 と 神社 へ 行 きました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "田中 さんは 会社 の 新人（しんにん）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "田中 さんは 会社 の 新人（しんじん）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "田中 さんは 会社 の 新人（あたらじん）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "新（しん）しい パソコンが 欲 しいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "新（あら）しい パソコンが 欲 しいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "新（あたら）しい パソコンが 欲 しいです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 前 に 新（あたら）しい 店 が できました。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 前 に 新（しん）しい 店 が できました。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 前 に 新（あら）しい 店 が できました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 新聞（しんもん）を 読 んでいます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 新聞（あたらぶん）を 読 んでいます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 新聞（しんぶん）を 読 んでいます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "新年（しんねん）の 挨拶 を します。"
+                },
+                {
+                  "id": "B",
+                  "text": "新年（しんとし）の 挨拶 を します。"
+                },
+                {
+                  "id": "C",
+                  "text": "新年（あたらねん）の 挨拶 を します。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "弟 は 会社 の 新人（あたらじん）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "弟 は 会社 の 新人（しんじん）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "弟 は 会社 の 新人（しんにん）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来週 新（あら）しい 先生 が 来 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "来週 新（しん）しい 先生 が 来 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "来週 新（あたら）しい 先生 が 来 ます。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "古",
+      "han_viet": "Cổ",
+      "kun_reading": [
+        "ふる - い"
+      ],
+      "on_reading": [
+        "コ"
+      ],
+      "topic": "けいようし",
+      "examples": [
+        {
+          "sentence": "この 家 は とても 古（ふる）いです。",
+          "meaning_vi": "Ngôi nhà này rất cũ.",
+          "vocabulary": [
+            "古（ふる）い = cũ"
+          ]
+        },
+        {
+          "sentence": "京都 には 古（ふる）い 寺 が たくさん あります。",
+          "meaning_vi": "Ở Kyoto có rất nhiều ngôi chùa cổ.",
+          "vocabulary": [
+            "古（ふる）い = cổ, cũ"
+          ]
+        },
+        {
+          "sentence": "古本（ふるほん）を 安 く 買 いました。",
+          "meaning_vi": "Tôi đã mua một cuốn sách cũ với giá rẻ.",
+          "vocabulary": [
+            "古本（ふるほん）= sách cũ"
+          ]
+        },
+        {
+          "sentence": "この 店 では 中古（ちゅうこ）の 車 を 売 っています。",
+          "meaning_vi": "Cửa hàng này bán xe đã qua sử dụng.",
+          "vocabulary": [
+            "中古（ちゅうこ）= đồ cũ, đã qua sử dụng"
+          ]
+        },
+        {
+          "sentence": "父 は 古（ふる）い 写真 を 見 ています。",
+          "meaning_vi": "Bố tôi đang xem những bức ảnh cũ.",
+          "vocabulary": [
+            "古（ふる）い = cũ"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "古い",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ふるい"
+                },
+                {
+                  "id": "b",
+                  "text": "こい"
+                },
+                {
+                  "id": "c",
+                  "text": "ふりい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "古本",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こほん"
+                },
+                {
+                  "id": "b",
+                  "text": "ふるほん"
+                },
+                {
+                  "id": "c",
+                  "text": "ふるぼん"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "中古",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ちゅうこ"
+                },
+                {
+                  "id": "b",
+                  "text": "ちゅうふる"
+                },
+                {
+                  "id": "c",
+                  "text": "なかこ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "古い町",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こいまち"
+                },
+                {
+                  "id": "b",
+                  "text": "ふるいまち"
+                },
+                {
+                  "id": "c",
+                  "text": "ふるまち"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "中古車",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ちゅうふるしゃ"
+                },
+                {
+                  "id": "b",
+                  "text": "ちゅうこぐるま"
+                },
+                {
+                  "id": "c",
+                  "text": "ちゅうこしゃ"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 家 は とても 古（こ）いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 家 は とても 古（ふる）いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 家 は とても 古（ふり）いです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "京都 には 古（ふる）い 寺 が たくさん あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "京都 には 古（こ）い 寺 が たくさん あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "京都 には 古（ふり）い 寺 が たくさん あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "古本（こほん）を 安 く 買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "古本（ふるぼん）を 安 く 買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "古本（ふるほん）を 安 く 買 いました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "中古（ちゅうふる）の 車 を 買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "中古（ちゅうこ）の 車 を 買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "中古（なかこ）の 車 を 買 いました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 時計 は 古（ふる）いですが、まだ 使 えます。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 時計 は 古（こ）いですが、まだ 使 えます。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 時計 は 古（ふり）いですが、まだ 使 えます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 近 くに 古（こ）い 建物 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 近 くに 古（ふる）い 建物 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 近 くに 古（ふり）い 建物 が あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "古本（ふるほん）の 店 で 漫画 を 買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "古本（こほん）の 店 で 漫画 を 買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "古本（ふるぼん）の 店 で 漫画 を 買 いました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "兄 は 中古（ちゅうふる）の パソコンを 使 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "兄 は 中古（なかこ）の パソコンを 使 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "兄 は 中古（ちゅうこ）の パソコンを 使 っています。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "祖父 の 家 には 古（ふり）い 写真 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "祖父 の 家 には 古（ふる）い 写真 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "祖父 の 家 には 古（こ）い 写真 が あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 店 では 中古車（ちゅうこしゃ）を 売 っています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 店 では 中古車（ちゅうふるしゃ）を 売 っています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 店 では 中古車（なかこしゃ）を 売 っています。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "長",
+      "han_viet": "Trường, Trưởng",
+      "kun_reading": [
+        "なが - い"
+      ],
+      "on_reading": [
+        "チョウ"
+      ],
+      "topic": "けいようし",
+      "examples": [
+        {
+          "sentence": "この 川 は とても 長（なが）いです。",
+          "meaning_vi": "Con sông này rất dài.",
+          "vocabulary": [
+            "長（なが）い = dài"
+          ]
+        },
+        {
+          "sentence": "夏休 みは 一 か月 ぐらいで、長（なが）いです。",
+          "meaning_vi": "Kỳ nghỉ hè kéo dài khoảng một tháng, khá dài.",
+          "vocabulary": [
+            "長（なが）い = dài, lâu"
+          ]
+        },
+        {
+          "sentence": "校長（こうちょう）が 学生 に 話 を しました。",
+          "meaning_vi": "Hiệu trưởng đã nói chuyện với học sinh.",
+          "vocabulary": [
+            "校長（こうちょう）= hiệu trưởng"
+          ]
+        },
+        {
+          "sentence": "父 は 小 さい 会社 の 社長（しゃちょう）です。",
+          "meaning_vi": "Bố tôi là giám đốc của một công ty nhỏ.",
+          "vocabulary": [
+            "社長（しゃちょう）= giám đốc, chủ tịch công ty"
+          ]
+        },
+        {
+          "sentence": "兄 は 家族 の 長男（ちょうなん）です。",
+          "meaning_vi": "Anh trai tôi là con trai trưởng trong gia đình.",
+          "vocabulary": [
+            "長男（ちょうなん）= con trai trưởng"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "長い",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ながい"
+                },
+                {
+                  "id": "b",
+                  "text": "ちょうい"
+                },
+                {
+                  "id": "c",
+                  "text": "なかい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "校長",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "こうなが"
+                },
+                {
+                  "id": "b",
+                  "text": "こうちょう"
+                },
+                {
+                  "id": "c",
+                  "text": "がっちょう"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "社長",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しゃちょう"
+                },
+                {
+                  "id": "b",
+                  "text": "しゃなが"
+                },
+                {
+                  "id": "c",
+                  "text": "しゃじょう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "長男",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ながなん"
+                },
+                {
+                  "id": "b",
+                  "text": "ちょうだん"
+                },
+                {
+                  "id": "c",
+                  "text": "ちょうなん"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "長い時間",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ながいじかん"
+                },
+                {
+                  "id": "b",
+                  "text": "ちょういじかん"
+                },
+                {
+                  "id": "c",
+                  "text": "なかいじかん"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 道 は とても 長（ちょう）いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 道 は とても 長（なが）いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 道 は とても 長（なか）いです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "髪 が 長（なが）い 人 は 姉 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "髪 が 長（ちょう）い 人 は 姉 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "髪 が 長（なか）い 人 は 姉 です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "校長（こうなが）は 今 教室 に います。"
+                },
+                {
+                  "id": "B",
+                  "text": "校長（がっちょう）は 今 教室 に います。"
+                },
+                {
+                  "id": "C",
+                  "text": "校長（こうちょう）は 今 教室 に います。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "田中 さんは この 会社 の 社長（しゃちょう）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "田中 さんは この 会社 の 社長（しゃなが）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "田中 さんは この 会社 の 社長（しゃじょう）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 の 兄 は 家族 の 長男（ながなん）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 の 兄 は 家族 の 長男（ちょうなん）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 の 兄 は 家族 の 長男（ちょうだん）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 映画 は 少 し 長（なか）いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 映画 は 少 し 長（ちょう）いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 映画 は 少 し 長（なが）いです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "校長（こうちょう）が 朝 の 挨拶 を しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "校長（こうなが）が 朝 の 挨拶 を しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "校長（がっちょう）が 朝 の 挨拶 を しました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父 は 社長（しゃなが）と 話 しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "父 は 社長（しゃちょう）と 話 しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "父 は 社長（しゃじょう）と 話 しています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本 は 南北 に 長（なが）い 国 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本 は 南北 に 長（ちょう）い 国 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本 は 南北 に 長（なか）い 国 です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "長男（ちょうだん）は 東京 で 働 いています。"
+                },
+                {
+                  "id": "B",
+                  "text": "長男（ながなん）は 東京 で 働 いています。"
+                },
+                {
+                  "id": "C",
+                  "text": "長男（ちょうなん）は 東京 で 働 いています。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "安",
+      "han_viet": "An, Yên",
+      "kun_reading": [
+        "やす - い"
+      ],
+      "on_reading": [
+        "アン"
+      ],
+      "topic": "けいようし",
+      "examples": [
+        {
+          "sentence": "この 店 の 野菜 は 安（やす）いです。",
+          "meaning_vi": "Rau ở cửa hàng này rẻ.",
+          "vocabulary": [
+            "安（やす）い = rẻ"
+          ]
+        },
+        {
+          "sentence": "この 靴 は 安（やす）くて、きれいです。",
+          "meaning_vi": "Đôi giày này rẻ và đẹp.",
+          "vocabulary": [
+            "安（やす）い = rẻ"
+          ]
+        },
+        {
+          "sentence": "家族 の 声 を 聞 いて、安心（あんしん）しました。",
+          "meaning_vi": "Nghe giọng của gia đình, tôi cảm thấy yên tâm.",
+          "vocabulary": [
+            "安心（あんしん）する = yên tâm"
+          ]
+        },
+        {
+          "sentence": "この 町 は 静 かで、安全（あんぜん）です。",
+          "meaning_vi": "Thị trấn này yên tĩnh và an toàn.",
+          "vocabulary": [
+            "安全（あんぜん）= an toàn"
+          ]
+        },
+        {
+          "sentence": "安全（あんぜん）のため、ここで 待 ってください。",
+          "meaning_vi": "Vì lý do an toàn, hãy đợi ở đây.",
+          "vocabulary": [
+            "安全（あんぜん）= an toàn"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "安い",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "やすい"
+                },
+                {
+                  "id": "b",
+                  "text": "あんい"
+                },
+                {
+                  "id": "c",
+                  "text": "やさい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "安心",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "やすしん"
+                },
+                {
+                  "id": "b",
+                  "text": "あんしん"
+                },
+                {
+                  "id": "c",
+                  "text": "あんじん"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "安全",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あんぜん"
+                },
+                {
+                  "id": "b",
+                  "text": "やすぜん"
+                },
+                {
+                  "id": "c",
+                  "text": "あんせん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "安い店",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "あんいてん"
+                },
+                {
+                  "id": "b",
+                  "text": "やすいみせ"
+                },
+                {
+                  "id": "c",
+                  "text": "やさいみせ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "安全な場所",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "やすぜんなばしょ"
+                },
+                {
+                  "id": "b",
+                  "text": "あんせんなばしょ"
+                },
+                {
+                  "id": "c",
+                  "text": "あんぜんなばしょ"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 店 の 野菜 は 安（あん）いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 店 の 野菜 は 安（やす）いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 店 の 野菜 は 安（や）いです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この シャツは 安（やす）くて、きれいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この シャツは 安（あん）くて、きれいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この シャツは 安（や）くて、きれいです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "母 の 声 を 聞 いて、安心（やすしん）しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "母 の 声 を 聞 いて、安心（あんじん）しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "母 の 声 を 聞 いて、安心（あんしん）しました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 公園 は 安全（あんぜん）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 公園 は 安全（やすぜん）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 公園 は 安全（あんせん）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この スーパーは 駅 の 前 の 店 より 安（あん）いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この スーパーは 駅 の 前 の 店 より 安（やす）いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この スーパーは 駅 の 前 の 店 より 安（や）いです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "子供 が 家 に 帰 って、安心（あんしん）しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "子供 が 家 に 帰 って、安心（やすしん）しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "子供 が 家 に 帰 って、安心（あんじん）しました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "安全（やすぜん）のため、ここで 待 ってください。"
+                },
+                {
+                  "id": "B",
+                  "text": "安全（あんせん）のため、ここで 待 ってください。"
+                },
+                {
+                  "id": "C",
+                  "text": "安全（あんぜん）のため、ここで 待 ってください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この ホテルは 安（やす）くて、駅 からも 近 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この ホテルは 安（あん）くて、駅 からも 近 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この ホテルは 安（や）くて、駅 からも 近 いです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "夜 は 安全（あんせん）な 道 を 歩 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "夜 は 安全（あんぜん）な 道 を 歩 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "夜 は 安全（やすぜん）な 道 を 歩 きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "家族 と 一緒 なら 安心（やすしん）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "家族 と 一緒 なら 安心（あんじん）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "家族 と 一緒 なら 安心（あんしん）です。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "多",
+      "han_viet": "Đa",
+      "kun_reading": [
+        "おお - い"
+      ],
+      "on_reading": [
+        "タ"
+      ],
+      "topic": "けいようし",
+      "examples": [
+        {
+          "sentence": "この 町 は 人 が 多（おお）いです。",
+          "meaning_vi": "Thị trấn này có nhiều người.",
+          "vocabulary": [
+            "多（おお）い = nhiều"
+          ]
+        },
+        {
+          "sentence": "日本 は 雨 の 多（おお）い 国 です。",
+          "meaning_vi": "Nhật Bản là một đất nước có nhiều mưa.",
+          "vocabulary": [
+            "多（おお）い = nhiều"
+          ]
+        },
+        {
+          "sentence": "駅 の 前 は 車 が 多（おお）いです。",
+          "meaning_vi": "Trước nhà ga có nhiều xe.",
+          "vocabulary": [
+            "多（おお）い = nhiều"
+          ]
+        },
+        {
+          "sentence": "日曜日 は 店 に お客 さんが 多（おお）いです。",
+          "meaning_vi": "Vào Chủ nhật, cửa hàng có nhiều khách.",
+          "vocabulary": [
+            "多（おお）い = nhiều"
+          ]
+        },
+        {
+          "sentence": "多数（たすう）の 学生 が 参加 しました。",
+          "meaning_vi": "Nhiều học sinh đã tham gia.",
+          "vocabulary": [
+            "多数（たすう）= số đông, số lượng lớn"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "多い",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おおい"
+                },
+                {
+                  "id": "b",
+                  "text": "たい"
+                },
+                {
+                  "id": "c",
+                  "text": "おい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "多分",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おおぶん"
+                },
+                {
+                  "id": "b",
+                  "text": "たぶん"
+                },
+                {
+                  "id": "c",
+                  "text": "たふん"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "多数",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "たすう"
+                },
+                {
+                  "id": "b",
+                  "text": "おおすう"
+                },
+                {
+                  "id": "c",
+                  "text": "たかず"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "人が多い",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ひとがおい"
+                },
+                {
+                  "id": "b",
+                  "text": "ひとがたい"
+                },
+                {
+                  "id": "c",
+                  "text": "ひとがおおい"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "車が多い",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "くるまがおおい"
+                },
+                {
+                  "id": "b",
+                  "text": "くるまがたい"
+                },
+                {
+                  "id": "c",
+                  "text": "くるまがおい"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "東京 は 人 が 多（た）いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "東京 は 人 が 多（おお）いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "東京 は 人 が 多（お）いです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 道 は 車 が 多（おお）いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 道 は 車 が 多（た）いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 道 は 車 が 多（お）いです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "多分（おおぶん）、明日 は 雨 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "多分（たふん）、明日 は 雨 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "多分（たぶん）、明日 は 雨 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 店 は 夜、お客 さんが 多（た）いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 店 は 夜、お客 さんが 多（おお）いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 店 は 夜、お客 さんが 多（お）いです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "多数（たすう）の 学生 が 参加 しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "多数（おおすう）の 学生 が 参加 しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "多数（たかず）の 学生 が 参加 しました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "夏 は 雨 の 多（た）い 日 が 続 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "夏 は 雨 の 多（お）い 日 が 続 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "夏 は 雨 の 多（おお）い 日 が 続 きます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "多分（たぶん）、田中 さんも 来 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "多分（おおぶん）、田中 さんも 来 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "多分（たふん）、田中 さんも 来 ます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日曜日 は 電車 に 人 が 多（お）いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "日曜日 は 電車 に 人 が 多（おお）いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "日曜日 は 電車 に 人 が 多（た）いです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 学校 は 外国 の 学生 が 多（た）いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 学校 は 外国 の 学生 が 多（おお）いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 学校 は 外国 の 学生 が 多（お）いです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "多分（たふん）、父 は 九時 に 帰 ります。"
+                },
+                {
+                  "id": "B",
+                  "text": "多分（おおぶん）、父 は 九時 に 帰 ります。"
+                },
+                {
+                  "id": "C",
+                  "text": "多分（たぶん）、父 は 九時 に 帰 ります。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "少",
+      "han_viet": "Thiểu, Thiếu",
+      "kun_reading": [
+        "すく - ない",
+        "すこ - し"
+      ],
+      "on_reading": [
+        "ショウ"
+      ],
+      "topic": "けいようし",
+      "examples": [
+        {
+          "sentence": "この 町 は 人 が 少（すく）ないです。",
+          "meaning_vi": "Thị trấn này có ít người.",
+          "vocabulary": [
+            "少（すく）ない = ít, không nhiều"
+          ]
+        },
+        {
+          "sentence": "今日 は 仕事 が 少（すく）ないです。",
+          "meaning_vi": "Hôm nay công việc ít.",
+          "vocabulary": [
+            "少（すく）ない = ít, không nhiều"
+          ]
+        },
+        {
+          "sentence": "コーヒーに 砂糖 を 少（すこ）し 入 れます。",
+          "meaning_vi": "Tôi cho một ít đường vào cà phê.",
+          "vocabulary": [
+            "少（すこ）し = một chút, một ít"
+          ]
+        },
+        {
+          "sentence": "少（すこ）し 休 んでから、勉強 します。",
+          "meaning_vi": "Tôi nghỉ một chút rồi học.",
+          "vocabulary": [
+            "少（すこ）し = một chút"
+          ]
+        },
+        {
+          "sentence": "この クラスでは 男子 は 少数（しょうすう）です。",
+          "meaning_vi": "Trong lớp này, học sinh nam chiếm số ít.",
+          "vocabulary": [
+            "少数（しょうすう）= số ít, thiểu số"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "少ない",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "すこない"
+                },
+                {
+                  "id": "b",
+                  "text": "すくない"
+                },
+                {
+                  "id": "c",
+                  "text": "しょうない"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 2,
+              "question": "少し",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "すこし"
+                },
+                {
+                  "id": "b",
+                  "text": "すくし"
+                },
+                {
+                  "id": "c",
+                  "text": "しょうし"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 3,
+              "question": "少年",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しょうねん"
+                },
+                {
+                  "id": "b",
+                  "text": "すくねん"
+                },
+                {
+                  "id": "c",
+                  "text": "すこねん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "少女",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "すくじょ"
+                },
+                {
+                  "id": "b",
+                  "text": "しょうじょ"
+                },
+                {
+                  "id": "c",
+                  "text": "すこじょ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "少数",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "すくすう"
+                },
+                {
+                  "id": "b",
+                  "text": "しょうすう"
+                },
+                {
+                  "id": "c",
+                  "text": "すこすう"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 は 宿題 が 少（すこ）ないです。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 は 宿題 が 少（しょう）ないです。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 は 宿題 が 少（すく）ないです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "水 を 少（すこ）し 飲 みました。"
+                },
+                {
+                  "id": "B",
+                  "text": "水 を 少（すく）し 飲 みました。"
+                },
+                {
+                  "id": "C",
+                  "text": "水 を 少（しょう）し 飲 みました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "公園 で 少年（すくねん）が サッカーを しています。"
+                },
+                {
+                  "id": "B",
+                  "text": "公園 で 少年（しょうねん）が サッカーを しています。"
+                },
+                {
+                  "id": "C",
+                  "text": "公園 で 少年（すこねん）が サッカーを しています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "少女（しょうじょ）が 犬 と 遊 んでいます。"
+                },
+                {
+                  "id": "B",
+                  "text": "少女（すこじょ）が 犬 と 遊 んでいます。"
+                },
+                {
+                  "id": "C",
+                  "text": "少女（すくじょ）が 犬 と 遊 んでいます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "朝 は 電車 に 人 が 少（しょう）ないです。"
+                },
+                {
+                  "id": "B",
+                  "text": "朝 は 電車 に 人 が 少（すく）ないです。"
+                },
+                {
+                  "id": "C",
+                  "text": "朝 は 電車 に 人 が 少（すこ）ないです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "もう 少（しょう）し ゆっくり 話 してください。"
+                },
+                {
+                  "id": "B",
+                  "text": "もう 少（すく）し ゆっくり 話 してください。"
+                },
+                {
+                  "id": "C",
+                  "text": "もう 少（すこ）し ゆっくり 話 してください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "少数（しょうすう）の 学生 が 参加 しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "少数（すくすう）の 学生 が 参加 しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "少数（すこすう）の 学生 が 参加 しました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 店 は お客 さんが 少（すこ）ないです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 店 は お客 さんが 少（しょう）ないです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 店 は お客 さんが 少（すく）ないです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "コーヒーに 砂糖 を 少（すく）し 入 れます。"
+                },
+                {
+                  "id": "B",
+                  "text": "コーヒーに 砂糖 を 少（すこ）し 入 れます。"
+                },
+                {
+                  "id": "C",
+                  "text": "コーヒーに 砂糖 を 少（しょう）し 入 れます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "少年（しょうねん）と 少女（しょうじょ）が 公園 で 遊 んでいます。"
+                },
+                {
+                  "id": "B",
+                  "text": "少年（すくねん）と 少女（すくじょ）が 公園 で 遊 んでいます。"
+                },
+                {
+                  "id": "C",
+                  "text": "少年（すこねん）と 少女（すこじょ）が 公園 で 遊 んでいます。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "元",
+      "han_viet": "Nguyên",
+      "kun_reading": [
+        "もと"
+      ],
+      "on_reading": [
+        "ゲン",
+        "ガン"
+      ],
+      "topic": "けいようし",
+      "examples": [
+        {
+          "sentence": "使 った 本 を 元（もと）の 場所 に 戻 してください。",
+          "meaning_vi": "Hãy trả cuốn sách đã dùng về chỗ cũ.",
+          "vocabulary": [
+            "元（もと）= chỗ ban đầu, trạng thái ban đầu"
+          ]
+        },
+        {
+          "sentence": "母 は 毎日 元気（げんき）に 働 いています。",
+          "meaning_vi": "Mẹ tôi mỗi ngày đều làm việc khỏe khoắn.",
+          "vocabulary": [
+            "元気（げんき）= khỏe mạnh, khỏe khoắn"
+          ]
+        },
+        {
+          "sentence": "風邪 が 治 って、元気（げんき）に なりました。",
+          "meaning_vi": "Tôi đã khỏi cảm và khỏe lại.",
+          "vocabulary": [
+            "元気（げんき）= khỏe, khỏe mạnh"
+          ]
+        },
+        {
+          "sentence": "この 店 は 元（もと）は 小 さい 本屋 でした。",
+          "meaning_vi": "Cửa hàng này trước đây vốn là một hiệu sách nhỏ.",
+          "vocabulary": [
+            "元（もと）= trước đây, vốn là"
+          ]
+        },
+        {
+          "sentence": "元日（がんじつ）に 家族 と 神社 へ 行 きます。",
+          "meaning_vi": "Vào ngày mùng 1 Tết, tôi đi đền Thần đạo cùng gia đình.",
+          "vocabulary": [
+            "元日（がんじつ）= ngày mùng 1 tháng 1, ngày đầu năm"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "元気",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "もとき"
+                },
+                {
+                  "id": "b",
+                  "text": "げんき"
+                },
+                {
+                  "id": "c",
+                  "text": "がんき"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 2,
+              "question": "元",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "もと"
+                },
+                {
+                  "id": "b",
+                  "text": "げん"
+                },
+                {
+                  "id": "c",
+                  "text": "がん"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 3,
+              "question": "元日",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "げんじつ"
+                },
+                {
+                  "id": "b",
+                  "text": "がんにち"
+                },
+                {
+                  "id": "c",
+                  "text": "がんじつ"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "元の場所",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "げんのばしょ"
+                },
+                {
+                  "id": "b",
+                  "text": "もとのばしょ"
+                },
+                {
+                  "id": "c",
+                  "text": "がんのばしょ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "元気な人",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "げんきなひと"
+                },
+                {
+                  "id": "b",
+                  "text": "もときなひと"
+                },
+                {
+                  "id": "c",
+                  "text": "がんきなひと"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "祖父 は とても 元気（げんき）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "祖父 は とても 元気（もとき）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "祖父 は とても 元気（がんき）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "本 を 読 んだら、元（げん）の 場所 に 戻 してください。"
+                },
+                {
+                  "id": "B",
+                  "text": "本 を 読 んだら、元（もと）の 場所 に 戻 してください。"
+                },
+                {
+                  "id": "C",
+                  "text": "本 を 読 んだら、元（がん）の 場所 に 戻 してください。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "元日（げんじつ）に 家族 と 神社 へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "元日（がんじつ）に 家族 と 神社 へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "元日（もとひ）に 家族 と 神社 へ 行 きました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "母 は 毎朝 元気（がんき）に 散歩 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "母 は 毎朝 元気（もとき）に 散歩 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "母 は 毎朝 元気（げんき）に 散歩 します。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "使 った 物 を 元（もと）の 場所 に 戻 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "使 った 物 を 元（げん）の 場所 に 戻 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "使 った 物 を 元（がん）の 場所 に 戻 します。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "田中 さんは 今日 も 元気（もとき）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "田中 さんは 今日 も 元気（げんき）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "田中 さんは 今日 も 元気（がんき）です。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 建物 は 元（がん）は 学校 でした。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 建物 は 元（げん）は 学校 でした。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 建物 は 元（もと）は 学校 でした。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本 では 元日（がんじつ）は 一月一日 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本 では 元日（げんじつ）は 一月一日 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本 では 元日（がんにち）は 一月一日 です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "旅行 から 元気（がんき）に 帰 ってきました。"
+                },
+                {
+                  "id": "B",
+                  "text": "旅行 から 元気（げんき）に 帰 ってきました。"
+                },
+                {
+                  "id": "C",
+                  "text": "旅行 から 元気（もとき）に 帰 ってきました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "椅子 を 元（げん）の 場所 に 戻 してください。"
+                },
+                {
+                  "id": "B",
+                  "text": "椅子 を 元（がん）の 場所 に 戻 してください。"
+                },
+                {
+                  "id": "C",
+                  "text": "椅子 を 元（もと）の 場所 に 戻 してください。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "気",
+      "han_viet": "Khí",
+      "kun_reading": [],
+      "on_reading": [
+        "キ"
+      ],
+      "topic": "けいようし",
+      "examples": [
+        {
+          "sentence": "祖母 は 毎日 元気（げんき）です。",
+          "meaning_vi": "Bà tôi mỗi ngày đều khỏe mạnh.",
+          "vocabulary": [
+            "元気（げんき）= khỏe mạnh, khỏe khoắn"
+          ]
+        },
+        {
+          "sentence": "今日 は 天気（てんき）が いいです。",
+          "meaning_vi": "Hôm nay thời tiết đẹp.",
+          "vocabulary": [
+            "天気（てんき）= thời tiết"
+          ]
+        },
+        {
+          "sentence": "部屋 を 出 る 前 に 電気（でんき）を 消 します。",
+          "meaning_vi": "Trước khi ra khỏi phòng, tôi tắt điện.",
+          "vocabulary": [
+            "電気（でんき）= điện, đèn điện"
+          ]
+        },
+        {
+          "sentence": "この 店 は 若 い 人 に 人気（にんき）が あります。",
+          "meaning_vi": "Cửa hàng này được giới trẻ yêu thích.",
+          "vocabulary": [
+            "人気（にんき）= sự yêu thích, sự nổi tiếng"
+          ]
+        },
+        {
+          "sentence": "今日 は 気分（きぶん）が いいです。",
+          "meaning_vi": "Hôm nay tôi cảm thấy dễ chịu.",
+          "vocabulary": [
+            "気分（きぶん）= tâm trạng, cảm giác"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "元気",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "げんき"
+                },
+                {
+                  "id": "b",
+                  "text": "げんけ"
+                },
+                {
+                  "id": "c",
+                  "text": "もとき"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "天気",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "てんけ"
+                },
+                {
+                  "id": "b",
+                  "text": "てんき"
+                },
+                {
+                  "id": "c",
+                  "text": "てき"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "電気",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "でんき"
+                },
+                {
+                  "id": "b",
+                  "text": "でんけ"
+                },
+                {
+                  "id": "c",
+                  "text": "てんき"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "人気",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じんき"
+                },
+                {
+                  "id": "b",
+                  "text": "にんけ"
+                },
+                {
+                  "id": "c",
+                  "text": "にんき"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "気分",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "けぶん"
+                },
+                {
+                  "id": "b",
+                  "text": "きぶん"
+                },
+                {
+                  "id": "c",
+                  "text": "きふん"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父 は 七十歳 ですが、元気（げんき）です。"
+                },
+                {
+                  "id": "B",
+                  "text": "父 は 七十歳 ですが、元気（げんけ）です。"
+                },
+                {
+                  "id": "C",
+                  "text": "父 は 七十歳 ですが、元気（もとき）です。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "明日 の 天気（てんけ）は どうですか。"
+                },
+                {
+                  "id": "B",
+                  "text": "明日 の 天気（てんき）は どうですか。"
+                },
+                {
+                  "id": "C",
+                  "text": "明日 の 天気（てき）は どうですか。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "寝 る 前 に 電気（でんけ）を 消 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "寝 る 前 に 電気（てんき）を 消 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "寝 る 前 に 電気（でんき）を 消 します。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 歌 は 若 い 人 に 人気（にんき）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 歌 は 若 い 人 に 人気（じんき）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 歌 は 若 い 人 に 人気（にんけ）が あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "今日 は 気分（けぶん）が よく ありません。"
+                },
+                {
+                  "id": "B",
+                  "text": "今日 は 気分（きぶん）が よく ありません。"
+                },
+                {
+                  "id": "C",
+                  "text": "今日 は 気分（きふん）が よく ありません。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日曜日 は 天気（てんき）が よかったので、公園 へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "日曜日 は 天気（てんけ）が よかったので、公園 へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "日曜日 は 天気（てき）が よかったので、公園 へ 行 きました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この レストランは とても 人気（にんけ）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "この レストランは とても 人気（にんき）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "この レストランは とても 人気（じんき）が あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "部屋 が 暗 いので、電気（でんき）を つけます。"
+                },
+                {
+                  "id": "B",
+                  "text": "部屋 が 暗 いので、電気（でんけ）を つけます。"
+                },
+                {
+                  "id": "C",
+                  "text": "部屋 が 暗 いので、電気（てんき）を つけます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "旅行 の 日 は 元気（げんけ）に 朝早 く 起 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "旅行 の 日 は 元気（もとき）に 朝早 く 起 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "旅行 の 日 は 元気（げんき）に 朝早 く 起 きました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "外 を 歩 くと、気分（きふん）が よく なります。"
+                },
+                {
+                  "id": "B",
+                  "text": "外 を 歩 くと、気分（きぶん）が よく なります。"
+                },
+                {
+                  "id": "C",
+                  "text": "外 を 歩 くと、気分（けぶん）が よく なります。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "level": "N5"
+}

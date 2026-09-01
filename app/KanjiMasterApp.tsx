@@ -13,6 +13,7 @@ import verbsThumbnail from "../data/thumbnail/動詞.png";
 import foodThumbnail from "../data/thumbnail/たべもの.png";
 import townThumbnail from "../data/thumbnail/町.png";
 import timeThumbnail from "../data/thumbnail/時間.png";
+import adjectivesThumbnail from "../data/thumbnail/形容詞.png";
 
 export type KanjiExample = {
   sentence: string;
@@ -244,6 +245,12 @@ const TOPIC_META: Record<string, TopicMeta> = {
     title: "時間",
     description: "Thời gian, giờ giấc và cách nói mốc thời gian cơ bản",
     thumbnail: timeThumbnail,
+  },
+  "けいようし": {
+    icon: "KEIYOSHI",
+    title: "形容詞",
+    description: "Tính từ cơ bản, mô tả trạng thái, số lượng và tính chất",
+    thumbnail: adjectivesThumbnail,
   },
 };
 

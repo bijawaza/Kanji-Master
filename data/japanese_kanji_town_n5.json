@@ -1,0 +1,2781 @@
+{
+  "version": "1.0",
+  "language": "ja",
+  "content_type": "kanji",
+  "items": [
+    {
+      "kanji": "町",
+      "han_viet": "Đinh",
+      "kun_reading": [
+        "まち"
+      ],
+      "on_reading": [
+        "チョウ"
+      ],
+      "topic": "町",
+      "examples": [
+        {
+          "sentence": "私 は 小 さい 町（まち）に 住 んでいます。",
+          "meaning_vi": "Tôi sống ở một thị trấn nhỏ.",
+          "vocabulary": [
+            "町（まち）= thị trấn, khu phố"
+          ]
+        },
+        {
+          "sentence": "この 町（まち）は とても 静 かです。",
+          "meaning_vi": "Thị trấn này rất yên tĩnh.",
+          "vocabulary": [
+            "町（まち）= thị trấn, khu phố"
+          ]
+        },
+        {
+          "sentence": "休 みの 日 に 町中（まちなか）を 歩 きました。",
+          "meaning_vi": "Vào ngày nghỉ, tôi đã đi bộ quanh trung tâm thị trấn.",
+          "vocabulary": [
+            "町中（まちなか）= trong phố, trung tâm thị trấn"
+          ]
+        },
+        {
+          "sentence": "町長（ちょうちょう）が 学校 に 来 ました。",
+          "meaning_vi": "Thị trưởng đã đến trường.",
+          "vocabulary": [
+            "町長（ちょうちょう）= thị trưởng, trưởng thị trấn"
+          ]
+        },
+        {
+          "sentence": "この 町（まち）には 大 きな 公園 が あります。",
+          "meaning_vi": "Ở thị trấn này có một công viên lớn.",
+          "vocabulary": [
+            "町（まち）= thị trấn, khu phố"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "町",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "まち"
+                },
+                {
+                  "id": "b",
+                  "text": "ちょう"
+                },
+                {
+                  "id": "c",
+                  "text": "まつ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "この町",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "このちょう"
+                },
+                {
+                  "id": "b",
+                  "text": "このまち"
+                },
+                {
+                  "id": "c",
+                  "text": "このまつ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "町中",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "まちなか"
+                },
+                {
+                  "id": "b",
+                  "text": "ちょうなか"
+                },
+                {
+                  "id": "c",
+                  "text": "まちちゅう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "町長",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "まちなが"
+                },
+                {
+                  "id": "b",
+                  "text": "まちちょう"
+                },
+                {
+                  "id": "c",
+                  "text": "ちょうちょう"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "小さい町",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ちいさい ちょう"
+                },
+                {
+                  "id": "b",
+                  "text": "ちいさい まち"
+                },
+                {
+                  "id": "c",
+                  "text": "ちいさい まつ"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 は 小 さい 町（ちょう）に 住 んでいます。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 は 小 さい 町（まち）に 住 んでいます。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 は 小 さい 町（まつ）に 住 んでいます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 町（まち）は とても 静 かです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 町（ちょう）は とても 静 かです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 町（まつ）は とても 静 かです。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "休 みの 日 に 町中（ちょうなか）を 歩 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "休 みの 日 に 町中（まちちゅう）を 歩 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "休 みの 日 に 町中（まちなか）を 歩 きました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "町長（まちちょう）が 学校 に 来 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "町長（ちょうちょう）が 学校 に 来 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "町長（まちなが）が 学校 に 来 ました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 町（まち）には 大 きな 公園 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 町（ちょう）には 大 きな 公園 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 町（まつ）には 大 きな 公園 が あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 の 町（ちょう）には 駅 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 の 町（まつ）には 駅 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 の 町（まち）には 駅 が あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "町中（まちなか）に 新 しい 店 が できました。"
+                },
+                {
+                  "id": "B",
+                  "text": "町中（ちょうなか）に 新 しい 店 が できました。"
+                },
+                {
+                  "id": "C",
+                  "text": "町中（まちちゅう）に 新 しい 店 が できました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "町長（まちちょう）は 町 の 人 と 話 しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "町長（ちょうちょう）は 町 の 人 と 話 しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "町長（ちょうなが）は 町 の 人 と 話 しました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 町（まつ）で お祭 りが あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 町（まち）で お祭 りが あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 町（ちょう）で お祭 りが あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 から 町中（ちょうなか）まで 歩 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 から 町中（まちなか）まで 歩 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 から 町中（まちちゅう）まで 歩 きます。"
+                }
+              ],
+              "answer": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "寺",
+      "han_viet": "Tự",
+      "kun_reading": [
+        "てら"
+      ],
+      "on_reading": [
+        "ジ"
+      ],
+      "topic": "町",
+      "examples": [
+        {
+          "sentence": "京都 には 古 い 寺（てら）が たくさん あります。",
+          "meaning_vi": "Ở Kyoto có rất nhiều ngôi chùa cổ.",
+          "vocabulary": [
+            "寺（てら）= chùa"
+          ]
+        },
+        {
+          "sentence": "日曜日 に 家族 と お寺（おてら）へ 行 きました。",
+          "meaning_vi": "Chủ nhật tôi đã đi chùa cùng gia đình.",
+          "vocabulary": [
+            "お寺（おてら）= chùa"
+          ]
+        },
+        {
+          "sentence": "この 寺（てら）は とても 有名 です。",
+          "meaning_vi": "Ngôi chùa này rất nổi tiếng.",
+          "vocabulary": [
+            "寺（てら）= chùa"
+          ]
+        },
+        {
+          "sentence": "京都 の 寺院（じいん）を 見学 しました。",
+          "meaning_vi": "Tôi đã tham quan một ngôi chùa ở Kyoto.",
+          "vocabulary": [
+            "寺院（じいん）= chùa, tự viện"
+          ]
+        },
+        {
+          "sentence": "朝、お寺（おてら）の 近 くを 散歩 します。",
+          "meaning_vi": "Buổi sáng tôi đi dạo gần chùa.",
+          "vocabulary": [
+            "お寺（おてら）= chùa"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "寺",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "てら"
+                },
+                {
+                  "id": "b",
+                  "text": "じ"
+                },
+                {
+                  "id": "c",
+                  "text": "でら"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "お寺",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "おじ"
+                },
+                {
+                  "id": "b",
+                  "text": "おてら"
+                },
+                {
+                  "id": "c",
+                  "text": "おでら"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "寺院",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "てらいん"
+                },
+                {
+                  "id": "b",
+                  "text": "じいん"
+                },
+                {
+                  "id": "c",
+                  "text": "じえん"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "古い寺",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ふるい じ"
+                },
+                {
+                  "id": "b",
+                  "text": "ふるい てら"
+                },
+                {
+                  "id": "c",
+                  "text": "ふるい でら"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 5,
+              "question": "京都の寺院",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きょうとの じいん"
+                },
+                {
+                  "id": "b",
+                  "text": "きょうとの てらいん"
+                },
+                {
+                  "id": "c",
+                  "text": "きょうとの じえん"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "京都 には 古 い 寺（じ）が たくさん あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "京都 には 古 い 寺（てら）が たくさん あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "京都 には 古 い 寺（でら）が たくさん あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日曜日 に 家族 と お寺（おてら）へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "日曜日 に 家族 と お寺（おじ）へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "日曜日 に 家族 と お寺（おでら）へ 行 きました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 寺（じ）は とても 有名 です。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 寺（でら）は とても 有名 です。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 寺（てら）は とても 有名 です。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "京都 の 寺院（じいん）を 見学 しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "京都 の 寺院（てらいん）を 見学 しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "京都 の 寺院（じえん）を 見学 しました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "朝、お寺（おじ）の 近 くを 散歩 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "朝、お寺（おてら）の 近 くを 散歩 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "朝、お寺（おでら）の 近 くを 散歩 します。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 近 くに 古 い 寺（てら）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 近 くに 古 い 寺（じ）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 近 くに 古 い 寺（でら）が あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "家族 と 寺院（てらいん）へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "家族 と 寺院（じえん）へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "家族 と 寺院（じいん）へ 行 きました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この お寺（おじ）は とても 静 かです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この お寺（おてら）は とても 静 かです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この お寺（おでら）は とても 静 かです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "日本 には 有名 な 寺（てら）が たくさん あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "日本 には 有名 な 寺（じ）が たくさん あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "日本 には 有名 な 寺（でら）が たくさん あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "京都 で 古 い 寺院（じえん）を 見 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "京都 で 古 い 寺院（てらいん）を 見 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "京都 で 古 い 寺院（じいん）を 見 ました。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "電",
+      "han_viet": "Điện",
+      "kun_reading": [],
+      "on_reading": [
+        "デン"
+      ],
+      "topic": "町",
+      "examples": [
+        {
+          "sentence": "部屋 の 電気（でんき）を つけます。",
+          "meaning_vi": "Tôi bật điện/đèn trong phòng.",
+          "vocabulary": [
+            "電気（でんき）= điện, đèn điện"
+          ]
+        },
+        {
+          "sentence": "毎晩 母 に 電話（でんわ）します。",
+          "meaning_vi": "Mỗi tối tôi gọi điện cho mẹ.",
+          "vocabulary": [
+            "電話（でんわ）= điện thoại, gọi điện"
+          ]
+        },
+        {
+          "sentence": "毎朝 電車（でんしゃ）で 学校 へ 行 きます。",
+          "meaning_vi": "Mỗi sáng tôi đi học bằng tàu điện.",
+          "vocabulary": [
+            "電車（でんしゃ）= tàu điện"
+          ]
+        },
+        {
+          "sentence": "時計 の 電池（でんち）を 交換 しました。",
+          "meaning_vi": "Tôi đã thay pin của đồng hồ.",
+          "vocabulary": [
+            "電池（でんち）= pin"
+          ]
+        },
+        {
+          "sentence": "昨日 の 夜、停電（ていでん）が ありました。",
+          "meaning_vi": "Tối hôm qua đã xảy ra mất điện.",
+          "vocabulary": [
+            "停電（ていでん）= mất điện"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "電気",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "でんき"
+                },
+                {
+                  "id": "b",
+                  "text": "てんき"
+                },
+                {
+                  "id": "c",
+                  "text": "でんぎ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "電話",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "でんご"
+                },
+                {
+                  "id": "b",
+                  "text": "でんわ"
+                },
+                {
+                  "id": "c",
+                  "text": "てんわ"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "電車",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "でんしゃ"
+                },
+                {
+                  "id": "b",
+                  "text": "てんしゃ"
+                },
+                {
+                  "id": "c",
+                  "text": "でんじゃ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "電池",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "でんじ"
+                },
+                {
+                  "id": "b",
+                  "text": "てんち"
+                },
+                {
+                  "id": "c",
+                  "text": "でんち"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "停電",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ていでん"
+                },
+                {
+                  "id": "b",
+                  "text": "ていで"
+                },
+                {
+                  "id": "c",
+                  "text": "てんでん"
+                }
+              ],
+              "answer": "a"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "部屋 の 電気（てんき）を つけます。"
+                },
+                {
+                  "id": "B",
+                  "text": "部屋 の 電気（でんき）を つけます。"
+                },
+                {
+                  "id": "C",
+                  "text": "部屋 の 電気（でんぎ）を つけます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎晩 母 に 電話（でんわ）します。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎晩 母 に 電話（てんわ）します。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎晩 母 に 電話（でんご）します。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎朝 電車（てんしゃ）で 学校 へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎朝 電車（でんじゃ）で 学校 へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎朝 電車（でんしゃ）で 学校 へ 行 きます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "時計 の 電池（てんち）を 交換 しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "時計 の 電池（でんち）を 交換 しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "時計 の 電池（でんじ）を 交換 しました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "昨日 の 夜、停電（ていでん）が ありました。"
+                },
+                {
+                  "id": "B",
+                  "text": "昨日 の 夜、停電（てんでん）が ありました。"
+                },
+                {
+                  "id": "C",
+                  "text": "昨日 の 夜、停電（ていで）が ありました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "電気（でんぎ）を 消 してください。"
+                },
+                {
+                  "id": "B",
+                  "text": "電気（てんき）を 消 してください。"
+                },
+                {
+                  "id": "C",
+                  "text": "電気（でんき）を 消 してください。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 まで 電車（でんしゃ）で 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 まで 電車（てんしゃ）で 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 まで 電車（でんじゃ）で 行 きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "友達 に 電話（てんわ）しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "友達 に 電話（でんわ）しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "友達 に 電話（でんご）しました。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 電池（でんじ）は 古 いです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 電池（てんち）は 古 いです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 電池（でんち）は 古 いです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "台風 で 停電（ていでん）しました。"
+                },
+                {
+                  "id": "B",
+                  "text": "台風 で 停電（てんでん）しました。"
+                },
+                {
+                  "id": "C",
+                  "text": "台風 で 停電（ていで）しました。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "車",
+      "han_viet": "Xa",
+      "kun_reading": [
+        "くるま"
+      ],
+      "on_reading": [
+        "シャ"
+      ],
+      "topic": "町",
+      "examples": [
+        {
+          "sentence": "父 は 車（くるま）で 会社 へ 行 きます。",
+          "meaning_vi": "Bố tôi đi làm bằng ô tô.",
+          "vocabulary": [
+            "車（くるま）= xe, ô tô"
+          ]
+        },
+        {
+          "sentence": "駅 の 前 に 車（くるま）が たくさん あります。",
+          "meaning_vi": "Trước nhà ga có rất nhiều xe.",
+          "vocabulary": [
+            "車（くるま）= xe, ô tô"
+          ]
+        },
+        {
+          "sentence": "毎朝 電車（でんしゃ）で 学校 へ 行 きます。",
+          "meaning_vi": "Mỗi sáng tôi đi học bằng tàu điện.",
+          "vocabulary": [
+            "電車（でんしゃ）= tàu điện"
+          ]
+        },
+        {
+          "sentence": "毎日 自転車（じてんしゃ）で 買 い物 に 行 きます。",
+          "meaning_vi": "Hằng ngày tôi đi mua sắm bằng xe đạp.",
+          "vocabulary": [
+            "自転車（じてんしゃ）= xe đạp"
+          ]
+        },
+        {
+          "sentence": "車 を 駐車場（ちゅうしゃじょう）に 止 めました。",
+          "meaning_vi": "Tôi đã đỗ xe ở bãi đỗ xe.",
+          "vocabulary": [
+            "駐車場（ちゅうしゃじょう）= bãi đỗ xe"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "車",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "くるま"
+                },
+                {
+                  "id": "b",
+                  "text": "しゃ"
+                },
+                {
+                  "id": "c",
+                  "text": "くるめ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "電車",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "でんじゃ"
+                },
+                {
+                  "id": "b",
+                  "text": "でんしゃ"
+                },
+                {
+                  "id": "c",
+                  "text": "でんくるま"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "自転車",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "じてんしゃ"
+                },
+                {
+                  "id": "b",
+                  "text": "じでんしゃ"
+                },
+                {
+                  "id": "c",
+                  "text": "じてんくるま"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "駐車場",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ちゅうくるまじょう"
+                },
+                {
+                  "id": "b",
+                  "text": "ちゅうしゃば"
+                },
+                {
+                  "id": "c",
+                  "text": "ちゅうしゃじょう"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "車で行きます",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "しゃで いきます"
+                },
+                {
+                  "id": "b",
+                  "text": "くるまで いきます"
+                },
+                {
+                  "id": "c",
+                  "text": "くるめで いきます"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "父 は 車（しゃ）で 会社 へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "父 は 車（くるま）で 会社 へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "父 は 車（くるめ）で 会社 へ 行 きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 前 に 車（くるま）が たくさん あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 前 に 車（しゃ）が たくさん あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 前 に 車（くるめ）が たくさん あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎朝 電車（でんじゃ）で 学校 へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎朝 電車（でんくるま）で 学校 へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎朝 電車（でんしゃ）で 学校 へ 行 きます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "毎日 自転車（じてんくるま）で 買 い物 に 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "毎日 自転車（じてんしゃ）で 買 い物 に 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "毎日 自転車（じでんしゃ）で 買 い物 に 行 きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "車 を 駐車場（ちゅうしゃじょう）に 止 めました。"
+                },
+                {
+                  "id": "B",
+                  "text": "車 を 駐車場（ちゅうしゃば）に 止 めました。"
+                },
+                {
+                  "id": "C",
+                  "text": "車 を 駐車場（ちゅうくるまじょう）に 止 めました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "母 は 新 しい 車（しゃ）を 買 いました。"
+                },
+                {
+                  "id": "B",
+                  "text": "母 は 新 しい 車（くるめ）を 買 いました。"
+                },
+                {
+                  "id": "C",
+                  "text": "母 は 新 しい 車（くるま）を 買 いました。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "電車（でんしゃ）で 東京 へ 行 きました。"
+                },
+                {
+                  "id": "B",
+                  "text": "電車（でんじゃ）で 東京 へ 行 きました。"
+                },
+                {
+                  "id": "C",
+                  "text": "電車（でんくるま）で 東京 へ 行 きました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "妹 は 自転車（じでんしゃ）で 学校 へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "妹 は 自転車（じてんしゃ）で 学校 へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "妹 は 自転車（じてんくるま）で 学校 へ 行 きます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 近 くに 駐車場（ちゅうしゃば）が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 近 くに 駐車場（ちゅうくるまじょう）が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 近 くに 駐車場（ちゅうしゃじょう）が あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 車（くるま）は とても 大 きいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 車（しゃ）は とても 大 きいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 車（くるめ）は とても 大 きいです。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "東",
+      "han_viet": "Đông",
+      "kun_reading": [
+        "ひがし"
+      ],
+      "on_reading": [
+        "トウ"
+      ],
+      "topic": "町",
+      "examples": [
+        {
+          "sentence": "駅 の 東（ひがし）に 公園 が あります。",
+          "meaning_vi": "Phía đông của nhà ga có một công viên.",
+          "vocabulary": [
+            "東（ひがし）= phía đông, hướng đông"
+          ]
+        },
+        {
+          "sentence": "私 の 家 は 学校 の 東（ひがし）に あります。",
+          "meaning_vi": "Nhà tôi nằm ở phía đông của trường học.",
+          "vocabulary": [
+            "東（ひがし）= phía đông, hướng đông"
+          ]
+        },
+        {
+          "sentence": "来週 東京（とうきょう）へ 行 きます。",
+          "meaning_vi": "Tuần sau tôi sẽ đi Tokyo.",
+          "vocabulary": [
+            "東京（とうきょう）= Tokyo"
+          ]
+        },
+        {
+          "sentence": "駅 の 東口（ひがしぐち）で 友達 を 待 ちます。",
+          "meaning_vi": "Tôi đợi bạn ở cửa phía đông của nhà ga.",
+          "vocabulary": [
+            "東口（ひがしぐち）= cửa đông, lối ra phía đông"
+          ]
+        },
+        {
+          "sentence": "東京 は 関東（かんとう）に あります。",
+          "meaning_vi": "Tokyo nằm ở vùng Kanto.",
+          "vocabulary": [
+            "関東（かんとう）= vùng Kanto"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "東",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ひがし"
+                },
+                {
+                  "id": "b",
+                  "text": "とう"
+                },
+                {
+                  "id": "c",
+                  "text": "ひがち"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "東京",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ひがしきょう"
+                },
+                {
+                  "id": "b",
+                  "text": "とうきょう"
+                },
+                {
+                  "id": "c",
+                  "text": "とうけい"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "東口",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "とうぐち"
+                },
+                {
+                  "id": "b",
+                  "text": "ひがしくち"
+                },
+                {
+                  "id": "c",
+                  "text": "ひがしぐち"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "関東",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かんとう"
+                },
+                {
+                  "id": "b",
+                  "text": "かんひがし"
+                },
+                {
+                  "id": "c",
+                  "text": "せきとう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "駅の東",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "えきの とう"
+                },
+                {
+                  "id": "b",
+                  "text": "えきの ひがし"
+                },
+                {
+                  "id": "c",
+                  "text": "えきの ひがち"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 東（とう）に 公園 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 東（ひがし）に 公園 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 東（ひがち）に 公園 が あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 の 家 は 学校 の 東（ひがし）に あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 の 家 は 学校 の 東（とう）に あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 の 家 は 学校 の 東（ひがち）に あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来週 東京（ひがしきょう）へ 行 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "来週 東京（とうけい）へ 行 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "来週 東京（とうきょう）へ 行 きます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 東口（とうぐち）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 東口（ひがしぐち）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 東口（ひがしくち）で 友達 を 待 ちます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "東京 は 関東（かんとう）に あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "東京 は 関東（かんひがし）に あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "東京 は 関東（せきとう）に あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "太陽 は 東（とう）から 出 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "太陽 は 東（ひがち）から 出 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "太陽 は 東（ひがし）から 出 ます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "東京（とうきょう）に 友達 が 住 んでいます。"
+                },
+                {
+                  "id": "B",
+                  "text": "東京（とうけい）に 友達 が 住 んでいます。"
+                },
+                {
+                  "id": "C",
+                  "text": "東京（ひがしきょう）に 友達 が 住 んでいます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "東口（とうぐち）から 駅 を 出 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "東口（ひがしぐち）から 駅 を 出 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "東口（ひがしくち）から 駅 を 出 ます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 は 関東（せきとう）に 住 んでいます。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 は 関東（かんひがし）に 住 んでいます。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 は 関東（かんとう）に 住 んでいます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 の 東（ひがし）に 駅 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 の 東（とう）に 駅 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 の 東（ひがち）に 駅 が あります。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "西",
+      "han_viet": "Tây",
+      "kun_reading": [
+        "にし"
+      ],
+      "on_reading": [],
+      "topic": "町",
+      "examples": [
+        {
+          "sentence": "駅 の 西（にし）に 銀行 が あります。",
+          "meaning_vi": "Phía tây của nhà ga có một ngân hàng.",
+          "vocabulary": [
+            "西（にし）= phía tây, hướng tây"
+          ]
+        },
+        {
+          "sentence": "太陽 は 西（にし）に 沈 みます。",
+          "meaning_vi": "Mặt trời lặn ở hướng tây.",
+          "vocabulary": [
+            "西（にし）= phía tây, hướng tây"
+          ]
+        },
+        {
+          "sentence": "駅 の 西口（にしぐち）で 友達 を 待 ちます。",
+          "meaning_vi": "Tôi đợi bạn ở cửa phía tây của nhà ga.",
+          "vocabulary": [
+            "西口（にしぐち）= cửa tây, lối ra phía tây"
+          ]
+        },
+        {
+          "sentence": "大阪 は 関西（かんさい）に あります。",
+          "meaning_vi": "Osaka nằm ở vùng Kansai.",
+          "vocabulary": [
+            "関西（かんさい）= vùng Kansai"
+          ]
+        },
+        {
+          "sentence": "私 は 西洋料理（せいようりょうり）が 好 きです。",
+          "meaning_vi": "Tôi thích món ăn phương Tây.",
+          "vocabulary": [
+            "西洋料理（せいようりょうり）= món ăn phương Tây"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "西",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "にし"
+                },
+                {
+                  "id": "b",
+                  "text": "せい"
+                },
+                {
+                  "id": "c",
+                  "text": "さい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "西口",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "せいぐち"
+                },
+                {
+                  "id": "b",
+                  "text": "にしぐち"
+                },
+                {
+                  "id": "c",
+                  "text": "さいぐち"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "関西",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "かんせい"
+                },
+                {
+                  "id": "b",
+                  "text": "かんさい"
+                },
+                {
+                  "id": "c",
+                  "text": "かんにし"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 4,
+              "question": "西洋",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "せいよう"
+                },
+                {
+                  "id": "b",
+                  "text": "さいよう"
+                },
+                {
+                  "id": "c",
+                  "text": "にしよう"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "西洋料理",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "さいようりょうり"
+                },
+                {
+                  "id": "b",
+                  "text": "にしようりょうり"
+                },
+                {
+                  "id": "c",
+                  "text": "せいようりょうり"
+                }
+              ],
+              "answer": "c"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 西（せい）に 銀行 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 西（にし）に 銀行 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 西（さい）に 銀行 が あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "太陽 は 西（さい）に 沈 みます。"
+                },
+                {
+                  "id": "B",
+                  "text": "太陽 は 西（せい）に 沈 みます。"
+                },
+                {
+                  "id": "C",
+                  "text": "太陽 は 西（にし）に 沈 みます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 西口（にしぐち）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 西口（せいぐち）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 西口（さいぐち）で 友達 を 待 ちます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "大阪 は 関西（かんせい）に あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "大阪 は 関西（かんにし）に あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "大阪 は 関西（かんさい）に あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 は 西洋料理（さいようりょうり）が 好 きです。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 は 西洋料理（せいようりょうり）が 好 きです。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 は 西洋料理（にしようりょうり）が 好 きです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 の 西（にし）に 公園 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 の 西（せい）に 公園 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 の 西（さい）に 公園 が あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "西口（さいぐち）から 駅 を 出 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "西口（にしぐち）から 駅 を 出 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "西口（せいぐち）から 駅 を 出 ます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "京都 は 関西（かんにし）に あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "京都 は 関西（かんさい）に あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "京都 は 関西（かんせい）に あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "西洋（せいよう）の 音楽 を 聞 きます。"
+                },
+                {
+                  "id": "B",
+                  "text": "西洋（さいよう）の 音楽 を 聞 きます。"
+                },
+                {
+                  "id": "C",
+                  "text": "西洋（にしよう）の 音楽 を 聞 きます。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 店 では 西洋料理（にしようりょうり）を 食 べることが できます。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 店 では 西洋料理（さいようりょうり）を 食 べることが できます。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 店 では 西洋料理（せいようりょうり）を 食 べることが できます。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "南",
+      "han_viet": "Nam",
+      "kun_reading": [
+        "みなみ"
+      ],
+      "on_reading": [
+        "ナン"
+      ],
+      "topic": "町",
+      "examples": [
+        {
+          "sentence": "駅 の 南（みなみ）に 公園 が あります。",
+          "meaning_vi": "Phía nam của nhà ga có một công viên.",
+          "vocabulary": [
+            "南（みなみ）= phía nam, hướng nam"
+          ]
+        },
+        {
+          "sentence": "私 の 家 は 学校 の 南（みなみ）に あります。",
+          "meaning_vi": "Nhà tôi nằm ở phía nam của trường học.",
+          "vocabulary": [
+            "南（みなみ）= phía nam, hướng nam"
+          ]
+        },
+        {
+          "sentence": "駅 の 南口（みなみぐち）で 友達 を 待 ちます。",
+          "meaning_vi": "Tôi đợi bạn ở cửa phía nam của nhà ga.",
+          "vocabulary": [
+            "南口（みなみぐち）= cửa nam, lối ra phía nam"
+          ]
+        },
+        {
+          "sentence": "ブラジルは 南米（なんべい）に あります。",
+          "meaning_vi": "Brazil nằm ở Nam Mỹ.",
+          "vocabulary": [
+            "南米（なんべい）= Nam Mỹ"
+          ]
+        },
+        {
+          "sentence": "南国（なんごく）には 暖 かい 場所 が 多 いです。",
+          "meaning_vi": "Ở những vùng phương Nam/nhiệt đới có nhiều nơi ấm áp.",
+          "vocabulary": [
+            "南国（なんごく）= xứ nóng, vùng phương Nam"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "南",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "みなみ"
+                },
+                {
+                  "id": "b",
+                  "text": "なん"
+                },
+                {
+                  "id": "c",
+                  "text": "みなめ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "南口",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "なんぐち"
+                },
+                {
+                  "id": "b",
+                  "text": "みなみぐち"
+                },
+                {
+                  "id": "c",
+                  "text": "みなみくち"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "南米",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "なんべい"
+                },
+                {
+                  "id": "b",
+                  "text": "みなみべい"
+                },
+                {
+                  "id": "c",
+                  "text": "なんまい"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 4,
+              "question": "南国",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "みなみこく"
+                },
+                {
+                  "id": "b",
+                  "text": "なんこく"
+                },
+                {
+                  "id": "c",
+                  "text": "なんごく"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 5,
+              "question": "南側",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "なんがわ"
+                },
+                {
+                  "id": "b",
+                  "text": "みなみがわ"
+                },
+                {
+                  "id": "c",
+                  "text": "みなみかわ"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 南（なん）に 公園 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 南（みなみ）に 公園 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 南（みなめ）に 公園 が あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "南（みなみ）から 暖 かい 風 が 吹 いています。"
+                },
+                {
+                  "id": "B",
+                  "text": "南（なん）から 暖 かい 風 が 吹 いています。"
+                },
+                {
+                  "id": "C",
+                  "text": "南（みなめ）から 暖 かい 風 が 吹 いています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 南口（なんぐち）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 南口（みなみくち）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 南口（みなみぐち）で 友達 を 待 ちます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "ブラジルは 南米（なんべい）に あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "ブラジルは 南米（みなみべい）に あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "ブラジルは 南米（なんまい）に あります。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "南国（なんこく）は 暖 かいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "南国（なんごく）は 暖 かいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "南国（みなみこく）は 暖 かいです。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 の 南側（なんがわ）に 公園 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 の 南側（みなみかわ）に 公園 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 の 南側（みなみがわ）に 公園 が あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 部屋 は 南（なん）を 向 いています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 部屋 は 南（みなみ）を 向 いています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 部屋 は 南（みなめ）を 向 いています。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "南口（みなみぐち）から 駅 を 出 ました。"
+                },
+                {
+                  "id": "B",
+                  "text": "南口（なんぐち）から 駅 を 出 ました。"
+                },
+                {
+                  "id": "C",
+                  "text": "南口（みなみくち）から 駅 を 出 ました。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "川 の 南側（みなみかわ）に 町 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "川 の 南側（なんがわ）に 町 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "川 の 南側（みなみがわ）に 町 が あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "私 の 家 は 駅 の 南（みなめ）に あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "私 の 家 は 駅 の 南（なん）に あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "私 の 家 は 駅 の 南（みなみ）に あります。"
+                }
+              ],
+              "answer": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kanji": "北",
+      "han_viet": "Bắc",
+      "kun_reading": [
+        "きた"
+      ],
+      "on_reading": [
+        "ホク",
+        "（ホッ-）"
+      ],
+      "topic": "町",
+      "examples": [
+        {
+          "sentence": "駅 の 北（きた）に 公園 が あります。",
+          "meaning_vi": "Phía bắc của nhà ga có một công viên.",
+          "vocabulary": [
+            "北（きた）= phía bắc, hướng bắc"
+          ]
+        },
+        {
+          "sentence": "北（きた）から 冷 たい 風 が 吹 いています。",
+          "meaning_vi": "Gió lạnh đang thổi từ phía bắc.",
+          "vocabulary": [
+            "北（きた）= phía bắc, hướng bắc"
+          ]
+        },
+        {
+          "sentence": "駅 の 北口（きたぐち）で 友達 を 待 ちます。",
+          "meaning_vi": "Tôi đợi bạn ở cửa phía bắc của nhà ga.",
+          "vocabulary": [
+            "北口（きたぐち）= cửa bắc, lối ra phía bắc"
+          ]
+        },
+        {
+          "sentence": "来年 北海道（ほっかいどう）へ 旅行 します。",
+          "meaning_vi": "Năm sau tôi sẽ đi du lịch Hokkaido.",
+          "vocabulary": [
+            "北海道（ほっかいどう）= Hokkaido"
+          ]
+        },
+        {
+          "sentence": "東北（とうほく）は 日本 の 北 に あります。",
+          "meaning_vi": "Tohoku nằm ở phía bắc Nhật Bản.",
+          "vocabulary": [
+            "東北（とうほく）= vùng Tohoku"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": 1,
+          "instruction": "Chọn cách đọc đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "北",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "きた"
+                },
+                {
+                  "id": "b",
+                  "text": "ほく"
+                },
+                {
+                  "id": "c",
+                  "text": "きだ"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 2,
+              "question": "北口",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ほくぐち"
+                },
+                {
+                  "id": "b",
+                  "text": "きたぐち"
+                },
+                {
+                  "id": "c",
+                  "text": "きたくち"
+                }
+              ],
+              "answer": "b"
+            },
+            {
+              "id": 3,
+              "question": "北海道",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ほくかいどう"
+                },
+                {
+                  "id": "b",
+                  "text": "きたかいどう"
+                },
+                {
+                  "id": "c",
+                  "text": "ほっかいどう"
+                }
+              ],
+              "answer": "c"
+            },
+            {
+              "id": 4,
+              "question": "東北",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "とうほく"
+                },
+                {
+                  "id": "b",
+                  "text": "とうきた"
+                },
+                {
+                  "id": "c",
+                  "text": "ひがしほく"
+                }
+              ],
+              "answer": "a"
+            },
+            {
+              "id": 5,
+              "question": "北側",
+              "options": [
+                {
+                  "id": "a",
+                  "text": "ほくがわ"
+                },
+                {
+                  "id": "b",
+                  "text": "きたがわ"
+                },
+                {
+                  "id": "c",
+                  "text": "きたかわ"
+                }
+              ],
+              "answer": "b"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction": "Chọn câu đúng",
+          "questions": [
+            {
+              "id": 1,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 北（ほく）に 公園 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 北（きた）に 公園 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 北（きだ）に 公園 が あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 2,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "北（きた）から 冷 たい 風 が 吹 いています。"
+                },
+                {
+                  "id": "B",
+                  "text": "北（ほく）から 冷 たい 風 が 吹 いています。"
+                },
+                {
+                  "id": "C",
+                  "text": "北（きだ）から 冷 たい 風 が 吹 いています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 3,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "駅 の 北口（ほくぐち）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "B",
+                  "text": "駅 の 北口（きたくち）で 友達 を 待 ちます。"
+                },
+                {
+                  "id": "C",
+                  "text": "駅 の 北口（きたぐち）で 友達 を 待 ちます。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 4,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "来年 北海道（ほっかいどう）へ 旅行 します。"
+                },
+                {
+                  "id": "B",
+                  "text": "来年 北海道（ほくかいどう）へ 旅行 します。"
+                },
+                {
+                  "id": "C",
+                  "text": "来年 北海道（きたかいどう）へ 旅行 します。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 5,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "東北（とうきた）は 日本 の 北 に あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "東北（とうほく）は 日本 の 北 に あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "東北（ひがしほく）は 日本 の 北 に あります。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 6,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "学校 の 北側（ほくがわ）に 銀行 が あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "学校 の 北側（きたかわ）に 銀行 が あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "学校 の 北側（きたがわ）に 銀行 が あります。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 7,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "この 部屋 は 北（きた）を 向 いています。"
+                },
+                {
+                  "id": "B",
+                  "text": "この 部屋 は 北（ほく）を 向 いています。"
+                },
+                {
+                  "id": "C",
+                  "text": "この 部屋 は 北（きだ）を 向 いています。"
+                }
+              ],
+              "answer": "A"
+            },
+            {
+              "id": 8,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "北口（きたくち）から 駅 を 出 ます。"
+                },
+                {
+                  "id": "B",
+                  "text": "北口（きたぐち）から 駅 を 出 ます。"
+                },
+                {
+                  "id": "C",
+                  "text": "北口（ほくぐち）から 駅 を 出 ます。"
+                }
+              ],
+              "answer": "B"
+            },
+            {
+              "id": 9,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "冬 に 北海道（ほくかいどう）へ 行 きたいです。"
+                },
+                {
+                  "id": "B",
+                  "text": "冬 に 北海道（きたかいどう）へ 行 きたいです。"
+                },
+                {
+                  "id": "C",
+                  "text": "冬 に 北海道（ほっかいどう）へ 行 きたいです。"
+                }
+              ],
+              "answer": "C"
+            },
+            {
+              "id": 10,
+              "question": "Chọn câu đúng",
+              "options": [
+                {
+                  "id": "A",
+                  "text": "東北（とうほく）には 有名 な お祭 りが あります。"
+                },
+                {
+                  "id": "B",
+                  "text": "東北（とうきた）には 有名 な お祭 りが あります。"
+                },
+                {
+                  "id": "C",
+                  "text": "東北（ひがしほく）には 有名 な お祭 りが あります。"
+                }
+              ],
+              "answer": "A"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "level": "N5"
+}

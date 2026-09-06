@@ -1127,6 +1127,8 @@ export default function KanjiMasterApp({
     JLPT_LEVELS.find((level) => level.key === selectedLevel) || JLPT_LEVELS[0];
 
   function chooseLevel(level: LevelKey) {
+    if (level === selectedLevel && activePage === "dashboard") return;
+
     pushHistoryState({
       page: "dashboard",
       level,
@@ -1193,15 +1195,15 @@ export default function KanjiMasterApp({
   }
 
   function goBack(fallbackPage: ActivePage) {
-    if (typeof window !== "undefined") {
-      const currentState = window.history.state as AppHistoryState | null;
-      if (currentState?.appKey === "kanji-master" && currentState.historyIndex > 0) {
-        window.history.back();
-        return;
-      }
-    }
+    openPage(fallbackPage, "replace", {
+      page: fallbackPage,
+      topicTab: fallbackPage === "dashboard" ? "kanji" : topicTab,
+      kanji: currentKanji?.kanji || topicItems[0]?.kanji || "",
+    });
 
-    openPage(fallbackPage, "replace");
+    if (fallbackPage === "dashboard") {
+      setTopicTab("kanji");
+    }
   }
 
   function selectKanji(index: number) {

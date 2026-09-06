@@ -154,6 +154,17 @@ type ActivePage =
   | "quiz";
 
 type TopicTab = string;
+
+type AppHistoryState = {
+  appKey: "kanji-master";
+  historyIndex: number;
+  page: ActivePage;
+  level: LevelKey;
+  topicKey: string;
+  topicTab: TopicTab;
+  kanji: string;
+};
+
 type PracticeMode = "sequential" | "shuffle";
 type PracticeSource = "kanji" | "supplementary";
 
@@ -297,6 +308,26 @@ function getTopicMeta(topic: string): TopicMeta {
       description: "Chủ đề đang có dữ liệu.",
     }
   );
+}
+
+function groupItemsByTopic(levelItems: KanjiItem[]): TopicGroup[] {
+  return levelItems.reduce<TopicGroup[]>((groups, item) => {
+    const topic = String(item.topic || "").trim();
+    if (!topic) return groups;
+
+    const existing = groups.find((group) => group.key === topic);
+    if (existing) {
+      existing.items.push(item);
+      return groups;
+    }
+
+    groups.push({
+      key: topic,
+      items: [item],
+      ...getTopicMeta(topic),
+    });
+    return groups;
+  }, []);
 }
 
 function getItemLevel(item: KanjiItem): LevelKey {
@@ -707,24 +738,7 @@ export default function KanjiMasterApp({
   );
 
   const topicGroups = useMemo(
-    () =>
-      levelItems.reduce<TopicGroup[]>((groups, item) => {
-        const topic = String(item.topic || "").trim();
-        if (!topic) return groups;
-
-        const existing = groups.find((group) => group.key === topic);
-        if (existing) {
-          existing.items.push(item);
-          return groups;
-        }
-
-        groups.push({
-          key: topic,
-          items: [item],
-          ...getTopicMeta(topic),
-        });
-        return groups;
-      }, []),
+    () => groupItemsByTopic(levelItems),
     [levelItems],
   );
 
@@ -807,6 +821,81 @@ export default function KanjiMasterApp({
   const [choiceOrder, setChoiceOrder] = useState<string[]>([]);
   const [selectedCalendarMonth, setSelectedCalendarMonth] = useState<number | null>(null);
   const [selectedCalendarDay, setSelectedCalendarDay] = useState<number | null>(null);
+  const historyInitialized = useRef(false);
+
+  function buildHistoryState(
+    overrides: Partial<Omit<AppHistoryState, "appKey" | "historyIndex">> = {},
+  ): AppHistoryState {
+    const currentState =
+      typeof window !== "undefined" && window.history.state?.appKey === "kanji-master"
+        ? (window.history.state as AppHistoryState)
+        : null;
+
+    return {
+      appKey: "kanji-master",
+      historyIndex: currentState?.historyIndex ?? 0,
+      page: activePage,
+      level: selectedLevel,
+      topicKey: selectedTopicKey,
+      topicTab,
+      kanji: currentKanji?.kanji || "",
+      ...overrides,
+    };
+  }
+
+  function replaceCurrentHistoryState(
+    overrides: Partial<Omit<AppHistoryState, "appKey" | "historyIndex">> = {},
+  ) {
+    if (typeof window === "undefined") return;
+
+    window.history.replaceState(
+      buildHistoryState(overrides),
+      "",
+      window.location.href,
+    );
+  }
+
+  function pushHistoryState(
+    overrides: Partial<Omit<AppHistoryState, "appKey" | "historyIndex">> = {},
+  ) {
+    if (typeof window === "undefined") return;
+
+    const currentState =
+      window.history.state?.appKey === "kanji-master"
+        ? (window.history.state as AppHistoryState)
+        : null;
+    const nextState = {
+      ...buildHistoryState(overrides),
+      historyIndex: (currentState?.historyIndex ?? 0) + 1,
+    };
+
+    window.history.pushState(nextState, "", window.location.href);
+  }
+
+  function restoreFromHistoryState(nextState: AppHistoryState) {
+    const nextLevel =
+      JLPT_LEVELS.find((level) => level.key === nextState.level)?.key || "N5";
+    const nextTopicGroups = groupItemsByTopic(
+      (items || []).filter((item) => getItemLevel(item) === nextLevel),
+    );
+    const nextTopic =
+      nextTopicGroups.find((group) => group.key === nextState.topicKey) ||
+      nextTopicGroups[0] ||
+      null;
+    const nextKanji =
+      nextTopic?.items.find((item) => item.kanji === nextState.kanji) ||
+      nextTopic?.items[0] ||
+      null;
+
+    setSelectedLevel(nextLevel);
+    setSelectedTopicKey(nextTopic?.key || "");
+    setCurrentKanji(nextKanji);
+    setPracticeScopeKanji(null);
+    setPracticeSequence([]);
+    setPracticePointer(0);
+    setTopicTab(nextState.topicTab || "kanji");
+    setActivePage(nextState.page);
+  }
 
   useEffect(() => {
     if (!selectedTopicKey && topicGroups[0]?.key) {
@@ -968,6 +1057,22 @@ export default function KanjiMasterApp({
   }, []);
 
   useEffect(() => {
+    if (historyInitialized.current) return;
+    historyInitialized.current = true;
+
+    replaceCurrentHistoryState();
+
+    const onPopState = (event: PopStateEvent) => {
+      const nextState = event.state as AppHistoryState | null;
+      if (nextState?.appKey !== "kanji-master") return;
+      restoreFromHistoryState(nextState);
+    };
+
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, []);
+
+  useEffect(() => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }, [activePage]);
 
@@ -1031,6 +1136,13 @@ export default function KanjiMasterApp({
     JLPT_LEVELS.find((level) => level.key === selectedLevel) || JLPT_LEVELS[0];
 
   function chooseLevel(level: LevelKey) {
+    pushHistoryState({
+      page: "dashboard",
+      level,
+      topicKey: "",
+      topicTab: "kanji",
+      kanji: "",
+    });
     setSelectedLevel(level);
     setSelectedTopicKey("");
     setCurrentKanji(null);
@@ -1046,6 +1158,12 @@ export default function KanjiMasterApp({
       topicGroups.find((group) => group.key === topicKey) || topicGroups[0] || null;
     if (!nextTopic) return;
 
+    pushHistoryState({
+      page: "topic",
+      topicKey: nextTopic.key,
+      topicTab: "kanji",
+      kanji: nextTopic.items[0]?.kanji || "",
+    });
     setSelectedTopicKey(nextTopic.key);
     setCurrentKanji(nextTopic.items[0] || null);
     setPracticeScopeKanji(null);
@@ -1055,22 +1173,62 @@ export default function KanjiMasterApp({
     setActivePage("topic");
   }
 
-  function openPage(id: ActivePage) {
-    if (id === "detail" && !currentKanji && topicItems[0]) {
-      setCurrentKanji(topicItems[0]);
+  function openPage(
+    id: ActivePage,
+    historyAction: "push" | "replace" | "none" = "push",
+    overrides: Partial<Omit<AppHistoryState, "appKey" | "historyIndex">> = {},
+  ) {
+    const nextKanji = id === "detail" && !currentKanji ? topicItems[0] || null : currentKanji;
+
+    if (historyAction === "push") {
+      pushHistoryState({
+        page: id,
+        kanji: nextKanji?.kanji || "",
+        ...overrides,
+      });
+    } else if (historyAction === "replace") {
+      replaceCurrentHistoryState({
+        page: id,
+        kanji: nextKanji?.kanji || "",
+        ...overrides,
+      });
+    }
+
+    if (id === "detail" && !currentKanji && nextKanji) {
+      setCurrentKanji(nextKanji);
     }
 
     setActivePage(id);
   }
 
+  function goBack(fallbackPage: ActivePage) {
+    if (typeof window !== "undefined") {
+      const currentState = window.history.state as AppHistoryState | null;
+      if (currentState?.appKey === "kanji-master" && currentState.historyIndex > 0) {
+        window.history.back();
+        return;
+      }
+    }
+
+    openPage(fallbackPage, "replace");
+  }
+
   function selectKanji(index: number) {
     const item = topicItems[index] || topicItems[0];
     if (!item) return;
+    pushHistoryState({
+      page: "detail",
+      kanji: item.kanji,
+    });
     setCurrentKanji(item);
-    openPage("detail");
+    openPage("detail", "none");
   }
 
   function switchTopicTab(tab: TopicTab) {
+    pushHistoryState({
+      page: "topic",
+      topicTab: tab,
+    });
     setTopicTab(tab);
   }
 
@@ -1373,7 +1531,7 @@ export default function KanjiMasterApp({
     return (
       <div className="back-row detail-header">
         {showBackButton ? (
-          <button className="btn" onClick={() => openPage("topic")}>
+          <button className="btn" onClick={() => goBack("topic")}>
             ← Quay lại
           </button>
         ) : (
@@ -1562,7 +1720,7 @@ export default function KanjiMasterApp({
           {activePage === "topic" ? (
             <section className="page active">
               <div className="back-row detail-header">
-                <button className="btn" onClick={() => openPage("dashboard")}>
+                <button className="btn" onClick={() => goBack("dashboard")}>
                   ← Quay lại
                 </button>
                 <h1 className="title detail-title">{`${selectedLevel} · ${selectedTopic?.title || "Chủ đề"}`}</h1>
@@ -1638,7 +1796,7 @@ export default function KanjiMasterApp({
           {activePage === "detail" ? (
             <section className="page active">
               <div className="back-row detail-header">
-                <button className="btn" onClick={() => openPage("topic")}>
+                <button className="btn" onClick={() => goBack("topic")}>
                   ← Quay lại
                 </button>
                 <h1 className="title detail-title">Chi tiết Kanji</h1>

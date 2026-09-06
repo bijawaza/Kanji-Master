@@ -12,7 +12,7 @@ import foodData from "../data/japanese_kanji_food_n5.json";
 import townData from "../data/japanese_kanji_town_n5.json";
 import timeData from "../data/japanese_kanji_time_n5.json";
 import adjectivesData from "../data/japanese_kanji_adjectives_n5.json";
-import pdfKanjiData from "../data/japanese_kanji_pdf_n5.json";
+import pdfKanjiData from "../data/japanese_kanji_pdf_n4.json";
 
 const baseData = numbersData as LearningData;
 const extraCalendarData = calendarData as LearningData;

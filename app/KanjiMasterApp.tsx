@@ -991,9 +991,8 @@ export default function KanjiMasterApp({
   }, [selectedCalendarDay, selectedCalendarMonth, selectedCalendarSection]);
 
   useEffect(() => {
-    let lastTouchToggleAt = 0;
-    let touchStartX = 0;
-    let touchStartY = 0;
+    let pointerStartX = 0;
+    let pointerStartY = 0;
 
     const findWord = (target: EventTarget | null) => {
       if (!target) return null;
@@ -1020,39 +1019,31 @@ export default function KanjiMasterApp({
     };
 
     const onClick = (e: MouseEvent) => {
-      if (Date.now() - lastTouchToggleAt < 500) return;
+      if (window.PointerEvent) return;
       toggleWord(e.target);
     };
 
-    const onTouchStart = (e: TouchEvent) => {
-      const touch = e.changedTouches[0];
-      if (!touch) return;
-      touchStartX = touch.clientX;
-      touchStartY = touch.clientY;
+    const onPointerDown = (e: PointerEvent) => {
+      pointerStartX = e.clientX;
+      pointerStartY = e.clientY;
     };
 
-    const onTouchEnd = (e: TouchEvent) => {
-      const touch = e.changedTouches[0];
-      if (!touch) return;
-
+    const onPointerUp = (e: PointerEvent) => {
       const moved =
-        Math.abs(touch.clientX - touchStartX) > 10 ||
-        Math.abs(touch.clientY - touchStartY) > 10;
+        Math.abs(e.clientX - pointerStartX) > 10 ||
+        Math.abs(e.clientY - pointerStartY) > 10;
       if (moved) return;
 
-      if (toggleWord(e.target)) {
-        lastTouchToggleAt = Date.now();
-        e.preventDefault();
-      }
+      toggleWord(e.target);
     };
 
     document.addEventListener("click", onClick);
-    document.addEventListener("touchstart", onTouchStart, { passive: true });
-    document.addEventListener("touchend", onTouchEnd, { passive: false });
+    document.addEventListener("pointerdown", onPointerDown);
+    document.addEventListener("pointerup", onPointerUp);
     return () => {
       document.removeEventListener("click", onClick);
-      document.removeEventListener("touchstart", onTouchStart);
-      document.removeEventListener("touchend", onTouchEnd);
+      document.removeEventListener("pointerdown", onPointerDown);
+      document.removeEventListener("pointerup", onPointerUp);
     };
   }, []);
 

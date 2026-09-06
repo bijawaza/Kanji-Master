@@ -1317,11 +1317,11 @@ body{
 }
 
 .kanji-word rt{
-  display:none;
+  visibility:hidden;
 }
 
 .kanji-word.show-furigana rt{
-  display:ruby-text;
+  visibility:visible;
 }
 
 @keyframes stroke-draw{

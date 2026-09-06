@@ -585,6 +585,22 @@ function KanjiStrokeAnimator({ kanji }: { kanji: string }) {
       shape.style.strokeLinejoin = "round";
       shape.style.opacity = "1";
     });
+
+    const strokeNumbers = Array.from(
+      svg.querySelectorAll('g[id^="kvg:StrokeNumbers"] text'),
+    ) as SVGTextElement[];
+
+    strokeNumbers.forEach((text, index) => {
+      text.style.fill = strokePalette[index % strokePalette.length];
+      text.style.fontSize = "8px";
+      text.style.fontWeight = "800";
+      text.style.paintOrder = "stroke";
+      text.style.stroke = "rgba(255,255,255,.88)";
+      text.style.strokeWidth = "1.6px";
+      text.style.strokeLinejoin = "round";
+      text.setAttribute("dx", "-2");
+      text.setAttribute("dy", "-2");
+    });
   }, [svgMarkup, status]);
 
   return (

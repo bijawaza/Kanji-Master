@@ -288,12 +288,12 @@ body{
 
 .stroke-svg g[id^="kvg:StrokeNumbers"] text{
   display:block;
-  fill:#1b1f2d;
-  font-size:12px;
+  fill:var(--accent);
+  font-size:8px;
   font-weight:800;
   paint-order:stroke;
-  stroke:rgba(255,255,255,.92);
-  stroke-width:3px;
+  stroke:rgba(255,255,255,.88);
+  stroke-width:1.6px;
   stroke-linejoin:round;
 }
 

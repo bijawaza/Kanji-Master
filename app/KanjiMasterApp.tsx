@@ -14,6 +14,11 @@ import foodThumbnail from "../data/thumbnail/たべもの.png";
 import townThumbnail from "../data/thumbnail/町.png";
 import timeThumbnail from "../data/thumbnail/時間.png";
 import adjectivesThumbnail from "../data/thumbnail/形容詞.png";
+import workThumbnail from "../data/thumbnail/仕事.png";
+import healthThumbnail from "../data/thumbnail/健康.png";
+import societyThumbnail from "../data/thumbnail/社会.png";
+import lifeThumbnail from "../data/thumbnail/くらし.png";
+import abstractThumbnail from "../data/thumbnail/ちゅうしょう.png";
 
 export type KanjiExample = {
   sentence: string;
@@ -251,6 +256,36 @@ const TOPIC_META: Record<string, TopicMeta> = {
     title: "形容詞",
     description: "Tính từ cơ bản, mô tả trạng thái, số lượng và tính chất",
     thumbnail: adjectivesThumbnail,
+  },
+  "仕事": {
+    icon: "WORK",
+    title: "仕事",
+    description: "Công việc, sản xuất và hoạt động nghề nghiệp",
+    thumbnail: workThumbnail,
+  },
+  "健康": {
+    icon: "KENKO",
+    title: "健康",
+    description: "Sức khỏe, y học và cơ thể",
+    thumbnail: healthThumbnail,
+  },
+  "社会": {
+    icon: "SHAKAI",
+    title: "社会",
+    description: "Xã hội, chính trị, kinh tế và tiền tệ",
+    thumbnail: societyThumbnail,
+  },
+  "くらし": {
+    icon: "LIFE",
+    title: "くらし",
+    description: "Đồ vật, nhà cửa và sinh hoạt hằng ngày",
+    thumbnail: lifeThumbnail,
+  },
+  "抽象": {
+    icon: "CHUSHO",
+    title: "抽象",
+    description: "Khái niệm, trạng thái và ý nghĩa trừu tượng",
+    thumbnail: abstractThumbnail,
   },
 };
 

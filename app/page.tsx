@@ -12,6 +12,7 @@ import foodData from "../data/japanese_kanji_food_n5.json";
 import townData from "../data/japanese_kanji_town_n5.json";
 import timeData from "../data/japanese_kanji_time_n5.json";
 import adjectivesData from "../data/japanese_kanji_adjectives_n5.json";
+import pdfKanjiData from "../data/japanese_kanji_pdf_n5.json";
 
 const baseData = numbersData as LearningData;
 const extraCalendarData = calendarData as LearningData;
@@ -25,6 +26,7 @@ const extraFoodData = foodData as LearningData;
 const extraTownData = townData as LearningData;
 const extraTimeData = timeData as LearningData;
 const extraAdjectivesData = adjectivesData as LearningData;
+const extraPdfKanjiData = pdfKanjiData as LearningData;
 const baseSupplementaryLesson = baseData.supplementary_lessons?.[0];
 const numberSection = baseSupplementaryLesson?.sections?.find(
   (section) => section.id === "number_reading",
@@ -92,6 +94,12 @@ const mergedData: LearningData = {
       topic: item.topic || "けいようし",
       jlpt:
         item.jlpt || item.jlpt_level || item.level || extraAdjectivesData.level || "N5",
+    })) || []),
+    ...((extraPdfKanjiData.items || []).map((item) => ({
+      ...item,
+      topic: item.topic || "PDF",
+      jlpt:
+        item.jlpt || item.jlpt_level || item.level || extraPdfKanjiData.level || "N5",
     })) || []),
   ],
   supplementary_lessons: [
